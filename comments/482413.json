@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "268754868",
+    "parent_id": "268752435",
+    "author": "Adriel",
+    "published": "11.29 17:04:54",
+    "depth": 1,
+    "body": "그냥 답만 구하려면 난제라고 하는 수학문제들 다 니가 말한 대로 브루트포스로 풀면되긴함 근데 수학자(수학아스퍼거)들이 원하는건 걍 답만 내는게 아니라서 그래",
+    "body_html": "그냥 답만 구하려면 난제라고 하는 수학문제들 다 니가 말한 대로 브루트포스로 풀면되긴함 근데 수학자(수학아스퍼거)들이 원하는건 걍 답만 내는게 아니라서 그래",
+    "deleted": false
+  },
+  {
+    "id": "268756278",
+    "parent_id": "268752435",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:28:18",
+    "depth": 1,
+    "body": "@Adriel\n저게 적용안되는 하나 찾기중인거 아님? 반대로 없다는걸 찾아내도 똑같긴한데 답만 내도 될거같은데",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@Adriel</a> 저게 적용안되는 하나 찾기중인거 아님? 반대로 없다는걸 찾아내도 똑같긴한데 답만 내도 될거같은데",
+    "deleted": false
+  },
+  {
+    "id": "268756450",
+    "parent_id": "268752435",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:31:34",
+    "depth": 1,
+    "body": "자연수는 무한대로 발산하는데\n저걸 어떻게 브루트포스로 하나하나\n답 구하면서 품?\n그리고 그렇게 해서 현재까지 나온 결론이\n2⁷¹(약 2.36 × 10²¹), 23해6,118경의\n숫자까진 다 성립한다임",
+    "body_html": "자연수는 무한대로 발산하는데\n저걸 어떻게 브루트포스로 하나하나\n답 구하면서 품?\n그리고 그렇게 해서 현재까지 나온 결론이\n2⁷¹(약 2.36 × 10²¹), 23해6,118경의\n숫자까진 다 성립한다임",
+    "deleted": false
+  },
+  {
+    "id": "268757668",
+    "parent_id": "268752435",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:53:24",
+    "depth": 1,
+    "body": "@ㅇㅇ(124.60)\n반대로 없다는 걸 하나 찾아내서 푼 게 gpt가 푼 나비에 스토로크",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(124.60)</a> 반대로 없다는 걸 하나 찾아내서 푼 게 gpt가 푼 나비에 스토로크",
+    "deleted": false
+  },
+  {
+    "id": "268757693",
+    "parent_id": "268752435",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:53:46",
+    "depth": 1,
+    "body": "저게 궁금하기보다 저게 참인 논리를 알아내야 하는 거니깐 ㅋㅋ \n그리고 대부분의 증명 문제가 자연수 전체인데 브루트포스가 안되긴 하겠지",
+    "body_html": "저게 궁금하기보다 저게 참인 논리를 알아내야 하는 거니깐 ㅋㅋ \n그리고 대부분의 증명 문제가 자연수 전체인데 브루트포스가 안되긴 하겠지",
+    "deleted": false
+  },
+  {
+    "id": "268758775",
+    "parent_id": "268752435",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:14:44",
+    "depth": 1,
+    "body": "중학교 수준만 되어도 이딴 노가다하면 된다 같은 개소리는 안할텐데",
+    "body_html": "중학교 수준만 되어도 이딴 노가다하면 된다 같은 개소리는 안할텐데",
+    "deleted": false
+  },
+  {
+    "id": "268759459",
+    "parent_id": "268752435",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:23:25",
+    "depth": 1,
+    "body": "무한히 많은 자연수들을 유한한 시간 안에 노가다하려는 기적의 수학자가 여기있노",
+    "body_html": "무한히 많은 자연수들을 유한한 시간 안에 노가다하려는 기적의 수학자가 여기있노",
+    "deleted": false
+  },
+  {
+    "id": "268752447",
+    "parent_id": "",
+    "author": "어린이사랑",
+    "published": "11.29 16:25:39",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"32\"><source src=\"../assets/comment-media/30309c198a41d9aee6586d43.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "268754635",
+    "parent_id": "268752447",
+    "author": "이모티콘수집",
+    "published": "11.29 17:01:27",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"15\"><source src=\"../assets/comment-media/32fe28b69a2b90df3c316729.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "268757537",
+    "parent_id": "268752447",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:51:05",
+    "depth": 1,
+    "body": "@이모티콘수집\n웃기다 ㅋㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@이모티콘수집</a> 웃기다 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268752458",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:25:55",
+    "depth": 0,
+    "body": "오르막보다 내리막이 훨씬 많아서 1이 될수밖에 없는것같은데",
+    "body_html": "오르막보다 내리막이 훨씬 많아서 1이 될수밖에 없는것같은데",
+    "deleted": false
+  },
+  {
+    "id": "268752481",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:26:33",
+    "depth": 0,
+    "body": "이것도 곧 클로드가 따잇하는 거임?",
+    "body_html": "이것도 곧 클로드가 따잇하는 거임?",
+    "deleted": false
+  },
+  {
+    "id": "268752490",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:26:42",
+    "depth": 0,
+    "body": "방금 오푸스 5.5를 effort xhigh로 하니까 풀렸는데?? \nlean 통과함 github에 올려줘?",
+    "body_html": "방금 오푸스 5.5를 effort xhigh로 하니까 풀렸는데?? \nlean 통과함 github에 올려줘?",
+    "deleted": false
+  },
+  {
+    "id": "268752510",
+    "parent_id": "268752490",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:27:13",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"찐\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/d8a9264a267ae593f50b73d9.png\" title=\"찐\">",
+    "deleted": false
+  },
+  {
+    "id": "268759966",
+    "parent_id": "268752490",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:32:27",
+    "depth": 1,
+    "body": "찐이면 ㄱㄱ",
+    "body_html": "찐이면 ㄱㄱ",
+    "deleted": false
+  },
+  {
+    "id": "268752504",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:27:01",
+    "depth": 0,
+    "body": "노벨과학상 0개따리 국가는 조용히 있자 그냥",
+    "body_html": "노벨과학상 0개따리 국가는 조용히 있자 그냥",
+    "deleted": false
+  },
+  {
+    "id": "268752530",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:27:47",
+    "depth": 0,
+    "body": "문제만 보면 개쉬워 보이는데 안풀렸다니 신기하네. 저런건 건들다간 인생 망함",
+    "body_html": "문제만 보면 개쉬워 보이는데 안풀렸다니 신기하네. 저런건 건들다간 인생 망함",
+    "deleted": false
+  },
+  {
+    "id": "268752543",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:27:55",
+    "depth": 0,
+    "body": "이거 소수랑 연관있지 않을까?",
+    "body_html": "이거 소수랑 연관있지 않을까?",
+    "deleted": false
+  },
+  {
+    "id": "268752665",
+    "parent_id": "",
+    "author": "ㅋㅋ",
+    "published": "11.29 16:31:00",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"2\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/96d2041ef3d2b1264b47d1c6.png\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "268754668",
+    "parent_id": "268752665",
+    "author": "이모티콘수집",
+    "published": "11.29 17:01:54",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"56\"><source src=\"../assets/comment-media/bb75f97c2d95dacc18ed6c4a.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "268754847",
+    "parent_id": "268752665",
+    "author": "ㅋㅋ",
+    "published": "11.29 17:04:33",
+    "depth": 1,
+    "body": "@이모티콘수집",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@이모티콘수집</a> <img alt=\"2\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/1e652cd4b80ae8512f87bfc7.png\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "268752758",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:31:17",
+    "depth": 0,
+    "body": "딱봐도 AI가 뚝딱증명하겠네",
+    "body_html": "딱봐도 AI가 뚝딱증명하겠네",
+    "deleted": false
+  },
+  {
+    "id": "268752799",
+    "parent_id": "",
+    "author": "미쿠닷컴",
+    "published": "11.29 16:32:04",
+    "depth": 0,
+    "body": "이런 쓸데없는 짓거리 하면서 놀던애들 다 ai에 따잇당하고 도태",
+    "body_html": "이런 쓸데없는 짓거리 하면서 놀던애들 다 ai에 따잇당하고 도태",
+    "deleted": false
+  },
+  {
+    "id": "268752836",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:32:42",
+    "depth": 0,
+    "body": "내가이거풀었음 2^69741557587744858585 대입하면 1 안나옴",
+    "body_html": "내가이거풀었음 2^69741557587744858585 대입하면 1 안나옴",
+    "deleted": false
+  },
+  {
+    "id": "268755442",
+    "parent_id": "268752836",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:13:31",
+    "depth": 1,
+    "body": "2^n은 무조건 1나오는데",
+    "body_html": "2^n은 무조건 1나오는데",
+    "deleted": false
+  },
+  {
+    "id": "268759249",
+    "parent_id": "268752836",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:19:39",
+    "depth": 1,
+    "body": "이새끼는 이해를 못했노 ㅋㅋㅋ",
+    "body_html": "이새끼는 이해를 못했노 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268752842",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:32:48",
+    "depth": 0,
+    "body": "이런건 인류발전에도움도안되는데 왜 물고늘어지는거냐",
+    "body_html": "이런건 인류발전에도움도안되는데 왜 물고늘어지는거냐",
+    "deleted": false
+  },
+  {
+    "id": "268752919",
+    "parent_id": "",
+    "author": "한손",
+    "published": "11.29 16:34:10",
+    "depth": 0,
+    "body": "영포티 또 쳐나대네",
+    "body_html": "영포티 또 쳐나대네",
+    "deleted": false
+  },
+  {
+    "id": "268752938",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:34:37",
+    "depth": 0,
+    "body": "수학이 이래서 병신인거임 '이거 왜 이렇게됨?' 이런걸 난제라고 꺼드럭대고 있었던거임 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "수학이 이래서 병신인거임 '이거 왜 이렇게됨?' 이런걸 난제라고 꺼드럭대고 있었던거임 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268753121",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:38:11",
+    "depth": 0,
+    "body": "\"니만-솔로 죄에다-커플 난제\"보다 풀기 어렵겠냐?",
+    "body_html": "\"니만-솔로 죄에다-커플 난제\"보다 풀기 어렵겠냐?",
+    "deleted": false
+  },
+  {
+    "id": "268753163",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "11.29 16:39:11",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "268753356",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:43:37",
+    "depth": 0,
+    "body": "나도 이거 난제 풀 겠다고 ai한테 시키다 못하더라\n진전 안 됨",
+    "body_html": "나도 이거 난제 풀 겠다고 ai한테 시키다 못하더라\n진전 안 됨",
+    "deleted": false
+  },
+  {
+    "id": "268753423",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:45:19",
+    "depth": 0,
+    "body": "수학자들이 하는 일\n‘민지는 똥을 싸고 항상 위에서 아래로 닦는다’ 이거 참인지 증명하고있음. 수십년간 아무도 못하면 밀레니엄 문제라고 이름 붙이고 상금 10억원 걸어서 근들갑 모드 ON.",
+    "body_html": "수학자들이 하는 일\n‘민지는 똥을 싸고 항상 위에서 아래로 닦는다’ 이거 참인지 증명하고있음. 수십년간 아무도 못하면 밀레니엄 문제라고 이름 붙이고 상금 10억원 걸어서 근들갑 모드 ON.",
+    "deleted": false
+  },
+  {
+    "id": "268753631",
+    "parent_id": "268753423",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:48:47",
+    "depth": 1,
+    "body": "그건 조센징들이 붕당정치때 하던짓이고",
+    "body_html": "그건 조센징들이 붕당정치때 하던짓이고",
+    "deleted": false
+  },
+  {
+    "id": "268753562",
+    "parent_id": "",
+    "author": "ㄸㄸ",
+    "published": "11.29 16:47:12",
+    "depth": 0,
+    "body": "아무래도 AI가 조만간 풀어버릴거같아서 미리 내려치는 병신들 ㅋㅋㅋ",
+    "body_html": "아무래도 AI가 조만간 풀어버릴거같아서 미리 내려치는 병신들 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268753606",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:48:07",
+    "depth": 0,
+    "body": "콜라",
+    "body_html": "콜라",
+    "deleted": false
+  },
+  {
+    "id": "268753980",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:54:35",
+    "depth": 0,
+    "body": "니가 자위를 안해봤다는걸 증명해봐 이런거네",
+    "body_html": "니가 자위를 안해봤다는걸 증명해봐 이런거네",
+    "deleted": false
+  },
+  {
+    "id": "268754005",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:54:58",
+    "depth": 0,
+    "body": "그래서 리만가설 이김?",
+    "body_html": "그래서 리만가설 이김?",
+    "deleted": false
+  },
+  {
+    "id": "268754014",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:55:07",
+    "depth": 0,
+    "body": "인간은 결국 죽는거지 ㅇㅇ 1로 간다",
+    "body_html": "인간은 결국 죽는거지 ㅇㅇ 1로 간다",
+    "deleted": false
+  },
+  {
+    "id": "268754060",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:55:53",
+    "depth": 0,
+    "body": "n이 어떤 홀수라도 3n+1로 무조건 짝수 만들수 있고\n\n모든 짝수는 무조건 2를 약수로 가지고 있으니\n\n계속 반복하면 무조건 1 나오는거지 븅신 새끼야\n\n지극히 당연한 사실인데 증명을 왜함? 돌대가린가?",
+    "body_html": "n이 어떤 홀수라도 3n+1로 무조건 짝수 만들수 있고\n\n모든 짝수는 무조건 2를 약수로 가지고 있으니\n\n계속 반복하면 무조건 1 나오는거지 븅신 새끼야\n\n지극히 당연한 사실인데 증명을 왜함? 돌대가린가?",
+    "deleted": false
+  },
+  {
+    "id": "268754165",
+    "parent_id": "268754060",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:57:07",
+    "depth": 1,
+    "body": "n의 일의 자리에 1, 3, 5, 7, 9만 처넣고 \n\n3n+1 처돌리면 무조건 짝수인데\n\n일의 자리 제외한 나머지 숫자 단위가 무슨 의미노?",
+    "body_html": "n의 일의 자리에 1, 3, 5, 7, 9만 처넣고 \n\n3n+1 처돌리면 무조건 짝수인데\n\n일의 자리 제외한 나머지 숫자 단위가 무슨 의미노?",
+    "deleted": false
+  },
+  {
+    "id": "268755365",
+    "parent_id": "268754060",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:12:23",
+    "depth": 1,
+    "body": "3n+1이란 증가분이 일반적으로 1/2라는 감소분보다 큼. 즉 감소하는 방향으로 가려면 3n+1이 최소한 2로 두 번 이상 나뉘어져야 함. 그래서 모든 수에 대해 1로 나누어지는 방향으로 간다는 게 증명이 안되는거. 예를 들어 27에서 시작하면 9232까지 증가했다가 111번의 연산을 거쳐 1에 도달함.",
+    "body_html": "3n+1이란 증가분이 일반적으로 1/2라는 감소분보다 큼. 즉 감소하는 방향으로 가려면 3n+1이 최소한 2로 두 번 이상 나뉘어져야 함. 그래서 모든 수에 대해 1로 나누어지는 방향으로 간다는 게 증명이 안되는거. 예를 들어 27에서 시작하면 9232까지 증가했다가 111번의 연산을 거쳐 1에 도달함.",
+    "deleted": false
+  },
+  {
+    "id": "268756404",
+    "parent_id": "268754060",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:30:45",
+    "depth": 1,
+    "body": "그 지극히 당연한 사실 증명을 해서 프린스턴 교수를 해라 ㅄ아 ㅋㅋㅋㅋ 반례를 찾거나 니 말이 맞다고 증명을 해 ㅄ년아 ㅋㅋㅋ",
+    "body_html": "그 지극히 당연한 사실 증명을 해서 프린스턴 교수를 해라 ㅄ아 ㅋㅋㅋㅋ 반례를 찾거나 니 말이 맞다고 증명을 해 ㅄ년아 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268758029",
+    "parent_id": "268754060",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:00:02",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.121)\n그럼 짝수가 등장할 확률이 홀수보다 1.5배 많으면 되겠네",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.121)</a> 그럼 짝수가 등장할 확률이 홀수보다 1.5배 많으면 되겠네",
+    "deleted": false
+  },
+  {
+    "id": "268760795",
+    "parent_id": "268754060",
+    "author": "킹데스",
+    "published": "11.29 18:46:31",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.121)\n고맙다 홀수+1은 짝수이니 당연히 1이되어야하는게아닌가했는데 덕분에 개안하고 간다 ㄱㅅㄱㅅ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.121)</a> 고맙다 홀수+1은 짝수이니 당연히 1이되어야하는게아닌가했는데 덕분에 개안하고 간다 ㄱㅅㄱㅅ",
+    "deleted": false
+  },
+  {
+    "id": "268762991",
+    "parent_id": "268754060",
+    "author": "ㅇㅇ",
+    "published": "11.29 19:29:30",
+    "depth": 1,
+    "body": "단순히 짝수가 아니라 2의 거듭제곱이 되어야하는데 그건 모르지",
+    "body_html": "단순히 짝수가 아니라 2의 거듭제곱이 되어야하는데 그건 모르지",
+    "deleted": false
+  },
+  {
+    "id": "268754604",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "11.29 17:01:10",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "268754696",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:02:23",
+    "depth": 0,
+    "body": "짝홀 따지면 당연히 다 1로 가는거 아니야라고 상식 적으로 생각하기 쉬운데 숫자가 1로 가는 중에 등락폭과 단계가 너무 제멋대로라서 혹시 위쪽으로 무한하게 발산하는 경우가 있는가 하는 의심이 생김. 그래서 그런 경우가 없다는걸 증명하는게 핵심인데 그걸 아직까지 증명 못하는거",
+    "body_html": "짝홀 따지면 당연히 다 1로 가는거 아니야라고 상식 적으로 생각하기 쉬운데 숫자가 1로 가는 중에 등락폭과 단계가 너무 제멋대로라서 혹시 위쪽으로 무한하게 발산하는 경우가 있는가 하는 의심이 생김. 그래서 그런 경우가 없다는걸 증명하는게 핵심인데 그걸 아직까지 증명 못하는거",
+    "deleted": false
+  },
+  {
+    "id": "268755015",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:06:19",
+    "depth": 0,
+    "body": "한국말로 다시 써와라",
+    "body_html": "한국말로 다시 써와라",
+    "deleted": false
+  },
+  {
+    "id": "268755380",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:12:42",
+    "depth": 0,
+    "body": "콜라츠의 뇌피셜 수학자 씹새기들 뇌피셜을 추측이라고 싸놓는 꼬라지보면 수학자들 진짜 몽둥이로 개잡듯이 잡아야함",
+    "body_html": "콜라츠의 뇌피셜 수학자 씹새기들 뇌피셜을 추측이라고 싸놓는 꼬라지보면 수학자들 진짜 몽둥이로 개잡듯이 잡아야함",
+    "deleted": false
+  },
+  {
+    "id": "268757920",
+    "parent_id": "268755380",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:57:54",
+    "depth": 1,
+    "body": "뇌피셜이니 추측이지 추측이 아니면 정리지",
+    "body_html": "뇌피셜이니 추측이지 추측이 아니면 정리지",
+    "deleted": false
+  },
+  {
+    "id": "268755436",
+    "parent_id": "",
+    "author": "멍청해씨",
+    "published": "11.29 17:13:26",
+    "depth": 0,
+    "body": "니가 만든 문제임?",
+    "body_html": "니가 만든 문제임?",
+    "deleted": false
+  },
+  {
+    "id": "268755457",
+    "parent_id": "",
+    "author": "1음절2으음절3음으절",
+    "published": "11.29 17:13:47",
+    "depth": 0,
+    "body": "말이안되는 숫자에서 얽힌거아님?0.00001",
+    "body_html": "말이안되는 숫자에서 얽힌거아님?0.00001",
+    "deleted": false
+  },
+  {
+    "id": "268755541",
+    "parent_id": "268755457",
+    "author": "1음절2으음절3음으절",
+    "published": "11.29 17:15:43",
+    "depth": 1,
+    "body": "귀찮아..",
+    "body_html": "귀찮아..",
+    "deleted": false
+  },
+  {
+    "id": "268761667",
+    "parent_id": "268755457",
+    "author": "ㅇㅇ",
+    "published": "11.29 19:06:15",
+    "depth": 1,
+    "body": "자연수 씹년아",
+    "body_html": "자연수 씹년아",
+    "deleted": false
+  },
+  {
+    "id": "268755494",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:14:42",
+    "depth": 0,
+    "body": "멍청해서 수학자라는 애들이 수학도 못푸는게 ㅈㄴ 웃김\n이미 수십수백년간 문제가 있으면 답이 안나올수가 없는게 유일하게 수학인데 왜 절대 못푸는 문제가 있는건지 이해가 안됨\n얼마전에도 그런 문제 AI가 몇분만에 풀어버리지 않았나 그냥 풀기위해서 문제를 일부러 만들어내는거 같은게 수학인거같음",
+    "body_html": "멍청해서 수학자라는 애들이 수학도 못푸는게 ㅈㄴ 웃김\n이미 수십수백년간 문제가 있으면 답이 안나올수가 없는게 유일하게 수학인데 왜 절대 못푸는 문제가 있는건지 이해가 안됨\n얼마전에도 그런 문제 AI가 몇분만에 풀어버리지 않았나 그냥 풀기위해서 문제를 일부러 만들어내는거 같은게 수학인거같음",
+    "deleted": false
+  },
+  {
+    "id": "268755850",
+    "parent_id": "",
+    "author": "않되",
+    "published": "11.29 17:20:53",
+    "depth": 0,
+    "body": "저거 유튜브로 봣다 헛고생하지말라는 인터뷰 생각나노ㅋ",
+    "body_html": "저거 유튜브로 봣다 헛고생하지말라는 인터뷰 생각나노ㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268755987",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:22:47",
+    "depth": 0,
+    "body": "If 로 조건분기되는게 명제 자체가 짜침 ㅋㅋ 리만가설은 듣기만 해도 ‘오 뭐지?’ 싶은데 - dc App",
+    "body_html": "If 로 조건분기되는게 명제 자체가 짜침 ㅋㅋ 리만가설은 듣기만 해도 ‘오 뭐지?’ 싶은데 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "268756321",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "11.29 17:29:11",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "268756367",
+    "parent_id": "",
+    "author": "야쿠자2세",
+    "published": "11.29 17:30:06",
+    "depth": 0,
+    "body": "1번 안찍으면 처음으로 돌아간다는거 보면 여론 조작 하는거같노  - dc App",
+    "body_html": "1번 안찍으면 처음으로 돌아간다는거 보면 여론 조작 하는거같노  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "268756392",
+    "parent_id": "",
+    "author": "퀸쥴리",
+    "published": "11.29 17:30:31",
+    "depth": 0,
+    "body": "AI한테 물어봐야지 뭐",
+    "body_html": "AI한테 물어봐야지 뭐",
+    "deleted": false
+  },
+  {
+    "id": "268756718",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:36:12",
+    "depth": 0,
+    "body": "이거 증명하면 머가 좋음?",
+    "body_html": "이거 증명하면 머가 좋음?",
+    "deleted": false
+  },
+  {
+    "id": "268756720",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:36:15",
+    "depth": 0,
+    "body": "리만가설은 풀려고 지랄하다가 정신 나간 애들 좀 있던데 이건 인기 자체가 없는 문제 아닌가",
+    "body_html": "리만가설은 풀려고 지랄하다가 정신 나간 애들 좀 있던데 이건 인기 자체가 없는 문제 아닌가",
+    "deleted": false
+  },
+  {
+    "id": "268757869",
+    "parent_id": "268756720",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:57:03",
+    "depth": 1,
+    "body": "인기가 없는게 아니라 리만 가설은 그래도 원래 있는 정수론 개념들인데 저건 선행 연구가 좆도 없는거 같음. 저것로만 논문 쓰는 애들도 찾아보면 있음.",
+    "body_html": "인기가 없는게 아니라 리만 가설은 그래도 원래 있는 정수론 개념들인데 저건 선행 연구가 좆도 없는거 같음. 저것로만 논문 쓰는 애들도 찾아보면 있음.",
+    "deleted": false
+  },
+  {
+    "id": "268756906",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:39:44",
+    "depth": 0,
+    "body": "근데 저거 풀면 뭐가 좋은거야?",
+    "body_html": "근데 저거 풀면 뭐가 좋은거야?",
+    "deleted": false
+  },
+  {
+    "id": "268757171",
+    "parent_id": "",
+    "author": "오르페옹",
+    "published": "11.29 17:44:22",
+    "depth": 0,
+    "body": "븅신바보들밖에없나?\n그냥 1부터 무한대까지 다 해보면되잖아\n그럼증명끝이잖아",
+    "body_html": "븅신바보들밖에없나?\n그냥 1부터 무한대까지 다 해보면되잖아\n그럼증명끝이잖아",
+    "deleted": false
+  },
+  {
+    "id": "268759319",
+    "parent_id": "268757171",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:20:42",
+    "depth": 1,
+    "body": "무한대는 수가 아니야 저능아야",
+    "body_html": "무한대는 수가 아니야 저능아야",
+    "deleted": false
+  },
+  {
+    "id": "268759381",
+    "parent_id": "268757171",
+    "author": "오르페옹",
+    "published": "11.29 18:21:56",
+    "depth": 1,
+    "body": "@ㅇㅇ(222.232)\n비표분해석학애선 초실수체 아래에서 무한소라고 있던데?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(222.232)</a> 비표분해석학애선 초실수체 아래에서 무한소라고 있던데?",
+    "deleted": false
+  },
+  {
+    "id": "268760476",
+    "parent_id": "268757171",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:41:53",
+    "depth": 1,
+    "body": "@오르페옹\n하나씩 대입해서 확인하면 평생 해야되서 증명이 안됨...",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@오르페옹</a> 하나씩 대입해서 확인하면 평생 해야되서 증명이 안됨...",
+    "deleted": false
+  },
+  {
+    "id": "268760542",
+    "parent_id": "268757171",
+    "author": "오르페옹",
+    "published": "11.29 18:43:11",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.234)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(211.234)</a> <img alt=\"2\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/26fa37feb468849905cdd0b3.png\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "268757199",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:44:58",
+    "depth": 0,
+    "body": "홀수를 무조건 짝수로 만들고 2를 나누니까 뭘 넣든 당연히 마지막엔 1되지",
+    "body_html": "홀수를 무조건 짝수로 만들고 2를 나누니까 뭘 넣든 당연히 마지막엔 1되지",
+    "deleted": false
+  },
+  {
+    "id": "268757361",
+    "parent_id": "268757199",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:47:33",
+    "depth": 1,
+    "body": "n/2는 없어도 됨\n걍 3n+1이 홀수만 나오면 되는데 걍 무조건 나올수가 없는구조임",
+    "body_html": "n/2는 없어도 됨\n걍 3n+1이 홀수만 나오면 되는데 걍 무조건 나올수가 없는구조임",
+    "deleted": false
+  },
+  {
+    "id": "268757472",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:49:38",
+    "depth": 0,
+    "body": "Ai딸깍수준",
+    "body_html": "Ai딸깍수준",
+    "deleted": false
+  },
+  {
+    "id": "268757497",
+    "parent_id": "",
+    "author": "파치카",
+    "published": "11.29 17:50:13",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"16\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/bd3ba3385ec3aefae81cab6d.png\" title=\"16\">",
+    "deleted": false
+  },
+  {
+    "id": "268757858",
+    "parent_id": "268757497",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:56:34",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"중립\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b707186d37bb884216d0c2dd.png\" title=\"중립\">",
+    "deleted": false
+  },
+  {
+    "id": "268757499",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:50:16",
+    "depth": 0,
+    "body": "이제 막 수학 배운 유치원생이 만든 븅신같은 공식이노 ㅋㅋ",
+    "body_html": "이제 막 수학 배운 유치원생이 만든 븅신같은 공식이노 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268757791",
+    "parent_id": "268757499",
+    "author": "뚤따이",
+    "published": "11.29 17:55:14",
+    "depth": 1,
+    "body": "ㅋㅋㄹㅇ",
+    "body_html": "ㅋㅋㄹㅇ",
+    "deleted": false
+  },
+  {
+    "id": "268757626",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:52:45",
+    "depth": 0,
+    "body": "N!A!VE!R  카카!페 ! 사유.  카!카오      c!af!eb!uy    !빼   고 친구 추가 주쎄용",
+    "body_html": "N!A!VE!R  카카!페 ! 사유.  카!카오      c!af!eb!uy    !빼   고 친구 추가 주쎄용",
+    "deleted": false
+  },
+  {
+    "id": "268757809",
+    "parent_id": "",
+    "author": "뚤따이",
+    "published": "11.29 17:55:30",
+    "depth": 0,
+    "body": "그래서 저거 풀면 무슨의미가 있음?",
+    "body_html": "그래서 저거 풀면 무슨의미가 있음?",
+    "deleted": false
+  },
+  {
+    "id": "268757836",
+    "parent_id": "268757809",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:56:04",
+    "depth": 1,
+    "body": "수학퍼거들이 기분좋다고함",
+    "body_html": "수학퍼거들이 기분좋다고함",
+    "deleted": false
+  },
+  {
+    "id": "268757906",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:57:36",
+    "depth": 0,
+    "body": "이거 믿는애들은 경계선임?ㅋㅋㅋㅋㅋ\n홀수에 1더하면 짝수되듯이 ㅈㄴ 당연한건데 ㅋㅋㅋㅋ",
+    "body_html": "이거 믿는애들은 경계선임?ㅋㅋㅋㅋㅋ\n홀수에 1더하면 짝수되듯이 ㅈㄴ 당연한건데 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268757995",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:59:24",
+    "depth": 0,
+    "body": "콜라비가 건강에 좋지",
+    "body_html": "콜라비가 건강에 좋지",
+    "deleted": false
+  },
+  {
+    "id": "268758013",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:59:46",
+    "depth": 0,
+    "body": "내가 AI한테 물어보니까 콜라츠 추측 증명은 기존 수학적 접근이 아닌 아예 새로운 접근이 필요할 가능성이 높다고 하네. 그러면서 자기는 밀레니엄 문제보다 더 어려울 수 있고 어쩌면 영원히 안 풀릴 가능성도 있다고 하더라고.",
+    "body_html": "내가 AI한테 물어보니까 콜라츠 추측 증명은 기존 수학적 접근이 아닌 아예 새로운 접근이 필요할 가능성이 높다고 하네. 그러면서 자기는 밀레니엄 문제보다 더 어려울 수 있고 어쩌면 영원히 안 풀릴 가능성도 있다고 하더라고.",
+    "deleted": false
+  },
+  {
+    "id": "268758098",
+    "parent_id": "",
+    "author": "YasminWijnaldum",
+    "published": "11.29 18:01:09",
+    "depth": 0,
+    "body": "알고보니 리만가설보다 더 어려운 문제였다는게 좀 충격...ㄷㄷ",
+    "body_html": "알고보니 리만가설보다 더 어려운 문제였다는게 좀 충격...ㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "268758101",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:01:12",
+    "depth": 0,
+    "body": "앞으로의 수학 발전이나 응용에 전혀 도움도 안되고 의의도 없는 개 병신문제임. \"한국에 사는 바퀴벌레 한마리랑 중국에 사는 팬더는 서로 만나면 친해질 수 있을까요?\"와 같이 답을 내도 좆도 무의미한 질문이고 아무 영양가도 없는 병신쓰레기질문임.",
+    "body_html": "앞으로의 수학 발전이나 응용에 전혀 도움도 안되고 의의도 없는 개 병신문제임. \"한국에 사는 바퀴벌레 한마리랑 중국에 사는 팬더는 서로 만나면 친해질 수 있을까요?\"와 같이 답을 내도 좆도 무의미한 질문이고 아무 영양가도 없는 병신쓰레기질문임.",
+    "deleted": false
+  },
+  {
+    "id": "268758376",
+    "parent_id": "268758101",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:06:53",
+    "depth": 1,
+    "body": "아무 영양가없는 수학적 가설은 없음",
+    "body_html": "아무 영양가없는 수학적 가설은 없음",
+    "deleted": false
+  },
+  {
+    "id": "268760390",
+    "parent_id": "268758101",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:40:18",
+    "depth": 1,
+    "body": "영양가없는병신쓰레기=너랑니애미",
+    "body_html": "영양가없는병신쓰레기=너랑니애미",
+    "deleted": false
+  },
+  {
+    "id": "268761353",
+    "parent_id": "268758101",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:59:01",
+    "depth": 1,
+    "body": "@ㅇㅇ(124.197)\n124.197 나 송파구 레이크팰리스 121동 8층사는 김형민인데 나 특정해서 욕했네?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(124.197)</a> 124.197 나 송파구 레이크팰리스 121동 8층사는 김형민인데 나 특정해서 욕했네?",
+    "deleted": false
+  },
+  {
+    "id": "268758322",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:05:39",
+    "depth": 0,
+    "body": "길냥이 밥 챙겨주는 캣맘보다 더 할일 없는게 수학자인듯",
+    "body_html": "길냥이 밥 챙겨주는 캣맘보다 더 할일 없는게 수학자인듯",
+    "deleted": false
+  },
+  {
+    "id": "268760369",
+    "parent_id": "268758322",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:39:56",
+    "depth": 1,
+    "body": "그것보다더할일없는게느금마인듯",
+    "body_html": "그것보다더할일없는게느금마인듯",
+    "deleted": false
+  },
+  {
+    "id": "268758390",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "11.29 18:07:14",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "268759084",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:17:10",
+    "depth": 0,
+    "body": "내이@버@캎@페 @ 전부삼. 카@똑 @    c a @f e  bu y  @빼시고 문@ 의@",
+    "body_html": "내이@버@캎@페 @ 전부삼. 카@똑 @    c a @f e  bu y  @빼시고 문@ 의@",
+    "deleted": false
+  },
+  {
+    "id": "268759546",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:25:28",
+    "depth": 0,
+    "body": "그래서 ai는 뭐라고 대답함",
+    "body_html": "그래서 ai는 뭐라고 대답함",
+    "deleted": false
+  },
+  {
+    "id": "268759650",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:27:02",
+    "depth": 0,
+    "body": "네이버카페 (삼.  카카(오      c(af(eb(uy    (빼   고  상담 주쇼",
+    "body_html": "네이버카페 (삼.  카카(오      c(af(eb(uy    (빼   고  상담 주쇼",
+    "deleted": false
+  },
+  {
+    "id": "268762171",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 19:15:26",
+    "depth": 0,
+    "body": "이렇게 간단하면 ai 돌려라 그냥",
+    "body_html": "이렇게 간단하면 ai 돌려라 그냥",
+    "deleted": false
+  },
+  {
+    "id": "268762992",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 19:29:32",
+    "depth": 0,
+    "body": "내후년쯤이면 심심이도 풀어제낄듯",
+    "body_html": "내후년쯤이면 심심이도 풀어제낄듯",
+    "deleted": false
+  },
+  {
+    "id": "268763649",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 19:41:49",
+    "depth": 0,
+    "body": "그냥 재밌는 퍼즐놀이네",
+    "body_html": "그냥 재밌는 퍼즐놀이네",
+    "deleted": false
+  },
+  {
+    "id": "268763806",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 19:44:41",
+    "depth": 0,
+    "body": "배때지불러서 저딴거 하고있음?",
+    "body_html": "배때지불러서 저딴거 하고있음?",
+    "deleted": false
+  },
+  {
+    "id": "268763989",
+    "parent_id": "",
+    "author": "무현메딕",
+    "published": "11.29 19:47:59",
+    "depth": 0,
+    "body": "수학이리는 문법이 자연의 공통되고 획일화된 언어라고 생각했는데, 접근조차 불가능해서 다른 문법이 필요하다니까 신기하네",
+    "body_html": "수학이리는 문법이 자연의 공통되고 획일화된 언어라고 생각했는데, 접근조차 불가능해서 다른 문법이 필요하다니까 신기하네",
+    "deleted": false
+  },
+  {
+    "id": "268765774",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 20:22:03",
+    "depth": 0,
+    "body": "AI 딸깍",
+    "body_html": "AI 딸깍",
+    "deleted": false
+  },
+  {
+    "id": "268753172",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:39:22",
+    "depth": 1,
+    "body": "@시아파\n유대교의 입장에서 예수는 그저 이단일 뿐이니 그건 어쩌면 당연한거고, 기독교와 이슬람은 후에 유대교에서 파생된 종교들이라 어쩌면 예수와 비슷한 처지라 예수를 받아들였겠지",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 유대교의 입장에서 예수는 그저 이단일 뿐이니 그건 어쩌면 당연한거고, 기독교와 이슬람은 후에 유대교에서 파생된 종교들이라 어쩌면 예수와 비슷한 처지라 예수를 받아들였겠지",
+    "deleted": false
+  },
+  {
+    "id": "268753241",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:40:58",
+    "depth": 1,
+    "body": "@ㅇㅇ(180.182)\n오류. 이슬람에서 기독교와 유대교가 파생된 거다.\n참된 유일신앙(이슬람)은 태초부터 존재해왔고, 최초의 인간 아담도 무슬림이었다. 다만 후대에 인간에 의해 교리가 변질(개독, 쥬스 등)되자, 신이 무함마드를 사도로 보내 이를 바로잡은 것.\n다시말해 원조는 이슬람이고, 그것만이 유일하게 진실된 것이다.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(180.182)</a> 오류. 이슬람에서 기독교와 유대교가 파생된 거다.\n참된 유일신앙(이슬람)은 태초부터 존재해왔고, 최초의 인간 아담도 무슬림이었다. 다만 후대에 인간에 의해 교리가 변질(개독, 쥬스 등)되자, 신이 무함마드를 사도로 보내 이를 바로잡은 것.\n다시말해 원조는 이슬람이고, 그것만이 유일하게 진실된 것이다.",
+    "deleted": false
+  },
+  {
+    "id": "268753279",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:41:44",
+    "depth": 1,
+    "body": "@시아파\n그러면 유일신을 이제부터 모하메드 운지 딱 좋다로 부를게  - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 그러면 유일신을 이제부터 모하메드 운지 딱 좋다로 부를게  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "268753383",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:44:22",
+    "depth": 1,
+    "body": "@ㅇㅇ\n신성모독. 그 말을 멈추시오.\n당장.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 신성모독. 그 말을 멈추시오.\n당장.",
+    "deleted": false
+  },
+  {
+    "id": "268753403",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:44:57",
+    "depth": 1,
+    "body": "@시아파\n찾아보니까 역사적으로 유대교 → 기독교 → 이슬람교 순으로 나왔다는데요?\n유대교: 고대 이스라엘 민족의 종교\n기독교: 1세기경 유대교에서 분화\n이슬람교: 7세기경 아라비아반도에서 무함마드에 의해 전파",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 찾아보니까 역사적으로 유대교 → 기독교 → 이슬람교 순으로 나왔다는데요?\n유대교: 고대 이스라엘 민족의 종교\n기독교: 1세기경 유대교에서 분화\n이슬람교: 7세기경 아라비아반도에서 무함마드에 의해 전파",
+    "deleted": false
+  },
+  {
+    "id": "268753637",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:48:52",
+    "depth": 1,
+    "body": "@ㅇㅇ(222.106)\n인간 역사학자들이 신의 말씀인 쿠란에 감히 반박할 수가 있는가?\n이슬람: 천지창조 때부터 존재. 아담은 최초의 무슬림.\n쥬스: 고대 이스라엘이 알라를 유대인만의 신앙으로 왜곡.\n개독: 1세기 경 유대교로부터 분파.\n무함마드: 7세기 경 알라께서 신의 사도로 보내 이단(개독, 쥬스 등)으로부터 태초의 진실(이슬람)을 복원.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(222.106)</a> 인간 역사학자들이 신의 말씀인 쿠란에 감히 반박할 수가 있는가?\n이슬람: 천지창조 때부터 존재. 아담은 최초의 무슬림.\n쥬스: 고대 이스라엘이 알라를 유대인만의 신앙으로 왜곡.\n개독: 1세기 경 유대교로부터 분파.\n무함마드: 7세기 경 알라께서 신의 사도로 보내 이단(개독, 쥬스 등)으로부터 태초의 진실(이슬람)을 복원.",
+    "deleted": false
+  },
+  {
+    "id": "268753704",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:50:09",
+    "depth": 1,
+    "body": "@ㅇㅇ(222.106)\n즉 무함마드께선 이슬람을 창시하신 게 아니라,\n이미 존재하지만 잊혀진 진실을 알리신 것에 불과.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(222.106)</a> 즉 무함마드께선 이슬람을 창시하신 게 아니라,\n이미 존재하지만 잊혀진 진실을 알리신 것에 불과.",
+    "deleted": false
+  },
+  {
+    "id": "268754213",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:57:45",
+    "depth": 1,
+    "body": "@시아파\n병신",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@시아파</a> <div class=\"coment_dccon_txt cbg_ffffff\"><p class=\"txtcon_txt ctxt_333333\">병신</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "268754286",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:58:52",
+    "depth": 1,
+    "body": "@ㅇㅇ(106.101)\n유일신",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(106.101)</a> <div class=\"coment_dccon_txt cbg_ffffff\"><p class=\"txtcon_txt ctxt_333333\">유일신</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "268756306",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:28:56",
+    "depth": 1,
+    "body": "장난으로 치부하고 의미도 없다고 그러니까 조선인은 스스로 근대화 못한거임.",
+    "body_html": "장난으로 치부하고 의미도 없다고 그러니까 조선인은 스스로 근대화 못한거임.",
+    "deleted": false
+  },
+  {
+    "id": "268759256",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:19:44",
+    "depth": 1,
+    "body": "@시아파\n무함마드께선 9살 로리랑 섹스하셨잖아 \n나도 하고 싶어 \n메카 향해서 하루 3번 절하고 \n평생 돼지고기 안 먹을테니까 \n혼전순결한 9살 로리 줘",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 무함마드께선 9살 로리랑 섹스하셨잖아 \n나도 하고 싶어 \n메카 향해서 하루 3번 절하고 \n평생 돼지고기 안 먹을테니까 \n혼전순결한 9살 로리 줘",
+    "deleted": false
+  },
+  {
+    "id": "268759415",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 18:22:37",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.243)\n하루 3번 x 5번 o\n참고로 시아파는 3번이란 낭설이 있는데, 5번을 합쳐서 3회로 하는 거. 처녀는 현세에서가 아니라 천국에서 받는 거임.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.243)</a> 하루 3번 x 5번 o\n참고로 시아파는 3번이란 낭설이 있는데, 5번을 합쳐서 3회로 하는 거. 처녀는 현세에서가 아니라 천국에서 받는 거임.",
+    "deleted": false
+  },
+  {
+    "id": "268763378",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 19:36:42",
+    "depth": 1,
+    "body": "@시아파\n모하마드가 현세에서 혼전순결한 9살 로리랑 섹스했잖아. \n나도 천국 말고 현세에서 할래",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 모하마드가 현세에서 혼전순결한 9살 로리랑 섹스했잖아. \n나도 천국 말고 현세에서 할래",
+    "deleted": false
+  },
+  {
+    "id": "268763431",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 19:37:48",
+    "depth": 1,
+    "body": "@시아파\n무함마드는 현세에서 로리 섹스하는데 \n나는 왜 나중에 천국에서 로리 섹스해야함? \n나도 지금 현세에서 할래",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 무함마드는 현세에서 로리 섹스하는데 \n나는 왜 나중에 천국에서 로리 섹스해야함? \n나도 지금 현세에서 할래",
+    "deleted": false
+  },
+  {
+    "id": "268751715",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:12:21",
+    "depth": 0,
+    "body": "그래서 이거 증명하면 그 다음은 머함?",
+    "body_html": "그래서 이거 증명하면 그 다음은 머함?",
+    "deleted": false
+  },
+  {
+    "id": "268751739",
+    "parent_id": "268751715",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:12:37",
+    "depth": 1,
+    "body": "애도 그냥 기분이 좋아지는 거임?",
+    "body_html": "애도 그냥 기분이 좋아지는 거임?",
+    "deleted": false
+  },
+  {
+    "id": "268752051",
+    "parent_id": "268751715",
+    "author": "시아파",
+    "published": "11.29 16:17:50",
+    "depth": 1,
+    "body": "@ㅇㅇ(180.182)\n쿠란의 진리에 한층 더 가까워지고 알라에 대한 신앙심은 커짐. 그것이 모든 학문의 목적임.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(180.182)</a> 쿠란의 진리에 한층 더 가까워지고 알라에 대한 신앙심은 커짐. 그것이 모든 학문의 목적임.",
+    "deleted": false
+  },
+  {
+    "id": "268752161",
+    "parent_id": "268751715",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:20:01",
+    "depth": 1,
+    "body": "@시아파\n그 종교가 현대 수학 과학에 큰 기여한 부분도 없는데 그런식으로 숫가락 올리는건 너무 염치없지 않노? ㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 그 종교가 현대 수학 과학에 큰 기여한 부분도 없는데 그런식으로 숫가락 올리는건 너무 염치없지 않노? ㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268753375",
+    "parent_id": "268751715",
+    "author": "시아파",
+    "published": "11.29 16:44:08",
+    "depth": 1,
+    "body": "@ㅇㅇ(180.182)\nfact) 종교는 과학의 '전제'가 아니라 '결론'임. 종교로부터 과학적 진실을 도출하는 게 아니라, 과학적 전제로부터 종교적 진리로 귀결된다.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(180.182)</a> fact) 종교는 과학의 '전제'가 아니라 '결론'임. 종교로부터 과학적 진실을 도출하는 게 아니라, 과학적 전제로부터 종교적 진리로 귀결된다.",
+    "deleted": false
+  },
+  {
+    "id": "268754274",
+    "parent_id": "268751715",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:58:46",
+    "depth": 1,
+    "body": "@시아파\n병신",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@시아파</a> <div class=\"coment_dccon_txt cbg_ffffff\"><p class=\"txtcon_txt ctxt_333333\">병신</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "268751722",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:12:24",
+    "depth": 0,
+    "body": "내란우두머리 윤수괴 사형",
+    "body_html": "내란우두머리 윤수괴 사형",
+    "deleted": false
+  },
+  {
+    "id": "268751730",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:12:33",
+    "depth": 0,
+    "body": "베리타시움 영상 재밌더라",
+    "body_html": "베리타시움 영상 재밌더라",
+    "deleted": false
+  },
+  {
+    "id": "268751749",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:12:46",
+    "depth": 0,
+    "body": "그래서 원주율 파이는 언제 끝나는겨?",
+    "body_html": "그래서 원주율 파이는 언제 끝나는겨?",
+    "deleted": false
+  },
+  {
+    "id": "268751776",
+    "parent_id": "268751749",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:13:11",
+    "depth": 1,
+    "body": "원이 완성되면",
+    "body_html": "원이 완성되면",
+    "deleted": false
+  },
+  {
+    "id": "268751918",
+    "parent_id": "268751749",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:15:44",
+    "depth": 1,
+    "body": "특이점이 오면 끝낼듯",
+    "body_html": "특이점이 오면 끝낼듯",
+    "deleted": false
+  },
+  {
+    "id": "268751970",
+    "parent_id": "268751749",
+    "author": "시아파",
+    "published": "11.29 16:16:26",
+    "depth": 1,
+    "body": "알라가 무한하듯이 파이의 자릿수도 무한한 거임.\n이것이야말로 하나님이 유일신이라는 증거다.",
+    "body_html": "알라가 무한하듯이 파이의 자릿수도 무한한 거임.\n이것이야말로 하나님이 유일신이라는 증거다.",
+    "deleted": false
+  },
+  {
+    "id": "268753246",
+    "parent_id": "268751749",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:41:04",
+    "depth": 1,
+    "body": "@시아파\n황제야말로 인류의 유일신이며 인류제국을 이끌 지도자이다. 인퀴지터가 널 찾아갈 것이다. 신-황제의 이름으로 이교도를 몰아내자",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 황제야말로 인류의 유일신이며 인류제국을 이끌 지도자이다. 인퀴지터가 널 찾아갈 것이다. 신-황제의 이름으로 이교도를 몰아내자",
+    "deleted": false
+  },
+  {
+    "id": "268753297",
+    "parent_id": "268751749",
+    "author": "시아파",
+    "published": "11.29 16:42:13",
+    "depth": 1,
+    "body": "@ㅇㅇ(210.219)\n워해머는 미합짱깨가 만든 이교도 허구 게임.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(210.219)</a> 워해머는 미합짱깨가 만든 이교도 허구 게임.",
+    "deleted": false
+  },
+  {
+    "id": "268753428",
+    "parent_id": "268751749",
+    "author": "조아여",
+    "published": "11.29 16:45:21",
+    "depth": 1,
+    "body": "@ㅇㅇ(210.219)\n황제는 신이 아닌데 이새끼 삼십케이 기준 서비터만들어야됨 미개한 기계교새끼",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(210.219)</a> 황제는 신이 아닌데 이새끼 삼십케이 기준 서비터만들어야됨 미개한 기계교새끼",
+    "deleted": false
+  },
+  {
+    "id": "268755141",
+    "parent_id": "268751749",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:08:37",
+    "depth": 1,
+    "body": "이러다 AI가\n원주율 파이도 계산이 틀렸다고 하거나\n어떻게든 끝까지 계산하는 방법 찾아내서\n역사상 처음으로 \"유리수\"로 정의해버리는거 아니냐? ㅋㅋㅋ",
+    "body_html": "이러다 AI가\n원주율 파이도 계산이 틀렸다고 하거나\n어떻게든 끝까지 계산하는 방법 찾아내서\n역사상 처음으로 \"유리수\"로 정의해버리는거 아니냐? ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268756352",
+    "parent_id": "268751749",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:29:52",
+    "depth": 1,
+    "body": "안끝남. 무한하다고 증명됨.",
+    "body_html": "안끝남. 무한하다고 증명됨.",
+    "deleted": false
+  },
+  {
+    "id": "268751762",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:12:55",
+    "depth": 0,
+    "body": "콜라 종류별로 마셔보면 아는데",
+    "body_html": "콜라 종류별로 마셔보면 아는데",
+    "deleted": false
+  },
+  {
+    "id": "268751777",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:13:13",
+    "depth": 0,
+    "body": "저걸 해서 뭐함?",
+    "body_html": "저걸 해서 뭐함?",
+    "deleted": false
+  },
+  {
+    "id": "268751778",
+    "parent_id": "",
+    "author": "백병원스토킹피해자",
+    "published": "11.29 16:13:14",
+    "depth": 0,
+    "body": "인제대 기계자동차공학부 06학번 이재현\n강간범임 서울대 공학전문대학원에서 석사땀\n학교가 자기 보호해줄줄 알고 강간자랑하고 다님 \n백병원 스토킹범죄 피해자임 \n공익목적의 글 시간끌고 사건 뭉갬",
+    "body_html": "인제대 기계자동차공학부 06학번 이재현\n강간범임 서울대 공학전문대학원에서 석사땀\n학교가 자기 보호해줄줄 알고 강간자랑하고 다님 \n백병원 스토킹범죄 피해자임 \n공익목적의 글 시간끌고 사건 뭉갬",
+    "deleted": false
+  },
+  {
+    "id": "268752079",
+    "parent_id": "268751778",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:18:25",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"11\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/dc1ae4f9907401da422cf699.png\" title=\"11\">",
+    "deleted": false
+  },
+  {
+    "id": "268755520",
+    "parent_id": "268751778",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:15:09",
+    "depth": 1,
+    "body": "@ㅇㅇ\n니얼굴좀 그만올려 보기 ㅈ같아 ㅠㅠ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 니얼굴좀 그만올려 보기 ㅈ같아 ㅠㅠ",
+    "deleted": false
+  },
+  {
+    "id": "268751793",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:13:28",
+    "depth": 0,
+    "body": "어차피 ai 딸깍하고 30만장 50만장 검증하는데 30년걸린다하고 난제해결했다하면되는거아님? 인간능지로 검증도못할꺼아니야 ㅅㄱ",
+    "body_html": "어차피 ai 딸깍하고 30만장 50만장 검증하는데 30년걸린다하고 난제해결했다하면되는거아님? 인간능지로 검증도못할꺼아니야 ㅅㄱ",
+    "deleted": false
+  },
+  {
+    "id": "268751797",
+    "parent_id": "",
+    "author": "서서원직",
+    "published": "11.29 16:13:33",
+    "depth": 0,
+    "body": "조선의 성리학 어쩌고 놀릴게 아니네 ㅋㅋ",
+    "body_html": "조선의 성리학 어쩌고 놀릴게 아니네 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268752340",
+    "parent_id": "268751797",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:23:22",
+    "depth": 1,
+    "body": "아무리 뜬구름 잡는 소리같다 해도 근대 자연철학의 근간이 되는 학문이랑 유교 사상 중에서도 가장 변칙적이고 기형적인 쓰레기 학문이랑 비교하는게 말이 되냐",
+    "body_html": "아무리 뜬구름 잡는 소리같다 해도 근대 자연철학의 근간이 되는 학문이랑 유교 사상 중에서도 가장 변칙적이고 기형적인 쓰레기 학문이랑 비교하는게 말이 되냐",
+    "deleted": false
+  },
+  {
+    "id": "268753539",
+    "parent_id": "268751797",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:46:50",
+    "depth": 1,
+    "body": "저능아노 이건",
+    "body_html": "저능아노 이건",
+    "deleted": false
+  },
+  {
+    "id": "268751811",
+    "parent_id": "",
+    "author": "헌트",
+    "published": "11.29 16:13:43",
+    "depth": 0,
+    "body": "존나 큰수까지 안가도 증명이 좆나 쉬울거 같은데 못하는 이유가 뭐지",
+    "body_html": "존나 큰수까지 안가도 증명이 좆나 쉬울거 같은데 못하는 이유가 뭐지",
+    "deleted": false
+  },
+  {
+    "id": "268752600",
+    "parent_id": "268751811",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:29:17",
+    "depth": 1,
+    "body": "수학 증명에선 뭔가 사실이라고 증명할수 도 있지만, 증명할 수 없다는걸 증명하는 경우도 있음. 아마 그런 쪽이 아닐까 싶은데",
+    "body_html": "수학 증명에선 뭔가 사실이라고 증명할수 도 있지만, 증명할 수 없다는걸 증명하는 경우도 있음. 아마 그런 쪽이 아닐까 싶은데",
+    "deleted": false
+  },
+  {
+    "id": "268753438",
+    "parent_id": "268751811",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:45:33",
+    "depth": 1,
+    "body": "저런 병신같은 문제 특이 2에 앰창승만큼 계산해도 개씹앰창승까지 계산해본거 맞음? 아직 모르는 거 아님? ㅇㅈㄹ함 - dc App",
+    "body_html": "저런 병신같은 문제 특이 2에 앰창승만큼 계산해도 개씹앰창승까지 계산해본거 맞음? 아직 모르는 거 아님? ㅇㅈㄹ함 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "268753965",
+    "parent_id": "268751811",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:54:22",
+    "depth": 1,
+    "body": "@ㅇㅇ\n당연히 그건 일반화된 증명이 아니지\n무슨 개병신 같이 설명을 써 놨나 했는데 정리 자체를 이해를 못한 거노",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 당연히 그건 일반화된 증명이 아니지\n무슨 개병신 같이 설명을 써 놨나 했는데 정리 자체를 이해를 못한 거노",
+    "deleted": false
+  },
+  {
+    "id": "268756555",
+    "parent_id": "268751811",
+    "author": "ㅇ",
+    "published": "11.29 17:33:23",
+    "depth": 1,
+    "body": "수학적증명은 시발아\n이거 해봤는데 안되더라..여기 내 노트 증거임\n이게 아니라 시발아\n논리적인 반박 및 증거를 찾는거임 병신아",
+    "body_html": "수학적증명은 시발아\n이거 해봤는데 안되더라..여기 내 노트 증거임\n이게 아니라 시발아\n논리적인 반박 및 증거를 찾는거임 병신아",
+    "deleted": false
+  },
+  {
+    "id": "268751818",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:13:47",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"68\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a7fd8efda6f9f1880c6e6378.png\" title=\"68\">",
+    "deleted": false
+  },
+  {
+    "id": "268751821",
+    "parent_id": "",
+    "author": "상용로그",
+    "published": "11.29 16:13:50",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"29\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/1a89b242ade52a4c94da4f6a.png\" title=\"29\">",
+    "deleted": false
+  },
+  {
+    "id": "268751844",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:14:19",
+    "depth": 0,
+    "body": "이런 거 궁금하면 veritasium 채널로",
+    "body_html": "이런 거 궁금하면 veritasium 채널로",
+    "deleted": false
+  },
+  {
+    "id": "268751878",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:14:59",
+    "depth": 0,
+    "body": "당연한걸 뭐하러 증명함 참 할짓없다",
+    "body_html": "당연한걸 뭐하러 증명함 참 할짓없다",
+    "deleted": false
+  },
+  {
+    "id": "268751879",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:14:59",
+    "depth": 0,
+    "body": "찢",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">찢</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "268751888",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "11.29 16:15:10",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "268751902",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:15:27",
+    "depth": 0,
+    "body": "잘봤제?",
+    "body_html": "잘봤제?",
+    "deleted": false
+  },
+  {
+    "id": "268751928",
+    "parent_id": "268751902",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:15:52",
+    "depth": 1,
+    "body": "수학적 난제라는게 다 지들끼리 쫑알대는것들 뿐임 풀어봐야 이익도 없고 별로 성취도 없어서 안하는것일 뿐이지",
+    "body_html": "수학적 난제라는게 다 지들끼리 쫑알대는것들 뿐임 풀어봐야 이익도 없고 별로 성취도 없어서 안하는것일 뿐이지",
+    "deleted": false
+  },
+  {
+    "id": "268754195",
+    "parent_id": "268751902",
+    "author": "fancyha0102",
+    "published": "11.29 16:57:35",
+    "depth": 1,
+    "body": "ㅋㅋㅋㅋㅋ",
+    "body_html": "ㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268751936",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:15:57",
+    "depth": 0,
+    "body": "골때리는건 음수는 또 루프가 5개임ㅋㅋㅋㅋ",
+    "body_html": "골때리는건 음수는 또 루프가 5개임ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268751940",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:16:01",
+    "depth": 0,
+    "body": "어떻게 추측이름이 콜라 ㅋㅋㅋ",
+    "body_html": "어떻게 추측이름이 콜라 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268751958",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:16:15",
+    "depth": 0,
+    "body": "고작 2의 84승까지 해보고 안되니 뭐니 노력도 안해보고 포기하는게 요즘 애들 특징이라더니 에휴",
+    "body_html": "고작 2의 84승까지 해보고 안되니 뭐니 노력도 안해보고 포기하는게 요즘 애들 특징이라더니 에휴",
+    "deleted": false
+  },
+  {
+    "id": "268751978",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:16:33",
+    "depth": 0,
+    "body": "뭔 소리냐?",
+    "body_html": "뭔 소리냐?",
+    "deleted": false
+  },
+  {
+    "id": "268751995",
+    "parent_id": "268751978",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:16:51",
+    "depth": 1,
+    "body": "글을 읽어도 도통 뭔 소린지 모르겠네?",
+    "body_html": "글을 읽어도 도통 뭔 소린지 모르겠네?",
+    "deleted": false
+  },
+  {
+    "id": "268752009",
+    "parent_id": "268751978",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:17:06",
+    "depth": 1,
+    "body": "gpt한테 요약해달라하셈",
+    "body_html": "gpt한테 요약해달라하셈",
+    "deleted": false
+  },
+  {
+    "id": "268752011",
+    "parent_id": "268751978",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:17:06",
+    "depth": 1,
+    "body": "누가 알기 쉽게 설명 좀 해다오?",
+    "body_html": "누가 알기 쉽게 설명 좀 해다오?",
+    "deleted": false
+  },
+  {
+    "id": "268752066",
+    "parent_id": "268751978",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:18:12",
+    "depth": 1,
+    "body": "이런문제는 님이 1부터 10까지 직접 해보면서 느끼는거임",
+    "body_html": "이런문제는 님이 1부터 10까지 직접 해보면서 느끼는거임",
+    "deleted": false
+  },
+  {
+    "id": "268753046",
+    "parent_id": "268751978",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:36:33",
+    "depth": 1,
+    "body": "n이 1이 아닌 자연수라고 했을 때\nn이 짝수면 n나누기 2를 함\nn이 홀수면 3×n 더하기 1을 함\n이걸 반복하면 결국 1에 도착한다라는 이야기\n예를 들어 3이면 홀수니까 3 × 3 +1 = 10이고\n10은 짝수니까 10 ÷ 2 = 5가 됨\n다시 5는 홀수니까 3 × 5 + 1 = 16이 되고\n16은 짝수니까 2로 나누면 8, 계속해서\n짝수니 2로 나누면 4, 2, 1이렇게 된다라는거\n1보다 큰 모든 n에 대해 이 규칙이 적용됨",
+    "body_html": "n이 1이 아닌 자연수라고 했을 때\nn이 짝수면 n나누기 2를 함\nn이 홀수면 3×n 더하기 1을 함\n이걸 반복하면 결국 1에 도착한다라는 이야기\n예를 들어 3이면 홀수니까 3 × 3 +1 = 10이고\n10은 짝수니까 10 ÷ 2 = 5가 됨\n다시 5는 홀수니까 3 × 5 + 1 = 16이 되고\n16은 짝수니까 2로 나누면 8, 계속해서\n짝수니 2로 나누면 4, 2, 1이렇게 된다라는거\n1보다 큰 모든 n에 대해 이 규칙이 적용됨",
+    "deleted": false
+  },
+  {
+    "id": "268753349",
+    "parent_id": "268751978",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:43:32",
+    "depth": 1,
+    "body": "이게 그 어떤 1보다 큰 자연수도\n예외없이 적용이 되다보니 \"어 이거 뭔가\n왜 그런지 증명 가능할 거 같은데?\"\n싶은데 단계수도 지멋대로임\n예를 들어 26은 10단계만에 1로 가지만\n27은 111단계를 거쳐야 1이 됨\n심지어 무한으로 발산하다보니 상상도\n못 할 큰 수중에는 저게 적용이 안 될 \n가능성을 부정할 수가 없음",
+    "body_html": "이게 그 어떤 1보다 큰 자연수도\n예외없이 적용이 되다보니 \"어 이거 뭔가\n왜 그런지 증명 가능할 거 같은데?\"\n싶은데 단계수도 지멋대로임\n예를 들어 26은 10단계만에 1로 가지만\n27은 111단계를 거쳐야 1이 됨\n심지어 무한으로 발산하다보니 상상도\n못 할 큰 수중에는 저게 적용이 안 될 \n가능성을 부정할 수가 없음",
+    "deleted": false
+  },
+  {
+    "id": "268752036",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:17:37",
+    "depth": 0,
+    "body": "이제 저런 개쓸데없는 난제로 먹고 사는 수학자(웃음)은 없어질 것",
+    "body_html": "이제 저런 개쓸데없는 난제로 먹고 사는 수학자(웃음)은 없어질 것",
+    "deleted": false
+  },
+  {
+    "id": "268752065",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:18:12",
+    "depth": 0,
+    "body": "저거 베리타시움 한국어판 채널 보면 됨. 근데 이거 번역,더빙하는 인간이 지 목소리에 자부심이 상당해서 개찐따같은 목소리임에도 꾸역꾸역 넣는지라 견디기 힘들 수 있음.좆노잼 드립 난발하는 건 덤이고",
+    "body_html": "저거 베리타시움 한국어판 채널 보면 됨. 근데 이거 번역,더빙하는 인간이 지 목소리에 자부심이 상당해서 개찐따같은 목소리임에도 꾸역꾸역 넣는지라 견디기 힘들 수 있음.좆노잼 드립 난발하는 건 덤이고",
+    "deleted": false
+  },
+  {
+    "id": "268757518",
+    "parent_id": "268752065",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:50:37",
+    "depth": 1,
+    "body": "걔는 목소리가 문제가 아니야. 나는 원본 영상을 우리말로 보고 싶은건데, 자기 마음대로 요약/편집함. 보는 사람이 이해를 못할거라고 생각하고 부연설명 오지게 집어넣음. 자기언어로 원본영상을 보는 사람들은 이해할 수준이 안된다고 생각해본적 있는지 물어보고 싶을정도임.",
+    "body_html": "걔는 목소리가 문제가 아니야. 나는 원본 영상을 우리말로 보고 싶은건데, 자기 마음대로 요약/편집함. 보는 사람이 이해를 못할거라고 생각하고 부연설명 오지게 집어넣음. 자기언어로 원본영상을 보는 사람들은 이해할 수준이 안된다고 생각해본적 있는지 물어보고 싶을정도임.",
+    "deleted": false
+  },
+  {
+    "id": "268752068",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:18:14",
+    "depth": 0,
+    "body": "이게 증명할 정도인거임? 1) 홀수 ×3+1은 항상 짝수고 2) 짝수를 반으로 계속 나누면 2의 배수가 언젠가 출현할테니 결국은 1이 되는 메커니즘 아닌가",
+    "body_html": "이게 증명할 정도인거임? 1) 홀수 ×3+1은 항상 짝수고 2) 짝수를 반으로 계속 나누면 2의 배수가 언젠가 출현할테니 결국은 1이 되는 메커니즘 아닌가",
+    "deleted": false
+  },
+  {
+    "id": "268752231",
+    "parent_id": "268752068",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:21:21",
+    "depth": 1,
+    "body": "10을 반으로 나누면 2의 배수가 나옴?",
+    "body_html": "10을 반으로 나누면 2의 배수가 나옴?",
+    "deleted": false
+  },
+  {
+    "id": "268757432",
+    "parent_id": "268752068",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:49:01",
+    "depth": 1,
+    "body": "@ㅇㅇ\n홀수면 또 짝수 나올때까지 하잖아\n결국 저걸 끊어내는 방법이 없음\n인디언 기우제를 비가 올때까지 쳐 하는데 당연히 비가 내리지",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 홀수면 또 짝수 나올때까지 하잖아\n결국 저걸 끊어내는 방법이 없음\n인디언 기우제를 비가 올때까지 쳐 하는데 당연히 비가 내리지",
+    "deleted": false
+  },
+  {
+    "id": "268757619",
+    "parent_id": "268752068",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:52:38",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.235)\n걍 콜라츠 추측이 뭔지 찾아봐라 백문이 불여일견이니",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.235)</a> 걍 콜라츠 추측이 뭔지 찾아봐라 백문이 불여일견이니",
+    "deleted": false
+  },
+  {
+    "id": "268757838",
+    "parent_id": "268752068",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:56:07",
+    "depth": 1,
+    "body": "@ㅇㅇ\n대학 때 저거 단순 루프문 돌리는 거 레포트 써오라해서 그래프 그리는 시뮬레이션도 만들었었음",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 대학 때 저거 단순 루프문 돌리는 거 레포트 써오라해서 그래프 그리는 시뮬레이션도 만들었었음",
+    "deleted": false
+  },
+  {
+    "id": "268760725",
+    "parent_id": "268752068",
+    "author": "ㅇㅇ",
+    "published": "11.29 18:45:08",
+    "depth": 1,
+    "body": "짝수가 2의배수란다",
+    "body_html": "짝수가 2의배수란다",
+    "deleted": false
+  },
+  {
+    "id": "268752078",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:18:23",
+    "depth": 0,
+    "body": "팩트는 숫자도 인간이 만들어낸 소꿉놀이지 수학으로 무슨 우주를 알고 지랄염병을 떨어요",
+    "body_html": "팩트는 숫자도 인간이 만들어낸 소꿉놀이지 수학으로 무슨 우주를 알고 지랄염병을 떨어요",
+    "deleted": false
+  },
+  {
+    "id": "268752187",
+    "parent_id": "268752078",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:20:33",
+    "depth": 1,
+    "body": "숫자는 필요에 의한 발명임",
+    "body_html": "숫자는 필요에 의한 발명임",
+    "deleted": false
+  },
+  {
+    "id": "268752229",
+    "parent_id": "268752078",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:21:20",
+    "depth": 1,
+    "body": "@ㅇㅇ(180.69)\nㄹㅇ 숫자는 필요에 의한 발명이지 수치화가 되는 것들은 보기가 쉬우니깐",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(180.69)</a> ㄹㅇ 숫자는 필요에 의한 발명이지 수치화가 되는 것들은 보기가 쉬우니깐",
+    "deleted": false
+  },
+  {
+    "id": "268752111",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:18:56",
+    "depth": 0,
+    "body": "근데 저런거 증명하는게 무슨 의미가 있냐?",
+    "body_html": "근데 저런거 증명하는게 무슨 의미가 있냐?",
+    "deleted": false
+  },
+  {
+    "id": "268752118",
+    "parent_id": "268752111",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:19:11",
+    "depth": 1,
+    "body": "저런거 증명하면 뭐가 좋은거임?",
+    "body_html": "저런거 증명하면 뭐가 좋은거임?",
+    "deleted": false
+  },
+  {
+    "id": "268752127",
+    "parent_id": "268752111",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:19:15",
+    "depth": 1,
+    "body": "@ㅇㅇ(1.240)\n기분이",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(1.240)</a> 기분이",
+    "deleted": false
+  },
+  {
+    "id": "268752132",
+    "parent_id": "268752111",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:19:24",
+    "depth": 1,
+    "body": "그냥 기분이 좋은거 아니냐?",
+    "body_html": "그냥 기분이 좋은거 아니냐?",
+    "deleted": false
+  },
+  {
+    "id": "268752156",
+    "parent_id": "268752111",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:19:56",
+    "depth": 1,
+    "body": "ㅇㅇ 뇌 오르가즘 느끼려고 푸는거",
+    "body_html": "ㅇㅇ 뇌 오르가즘 느끼려고 푸는거",
+    "deleted": false
+  },
+  {
+    "id": "268752165",
+    "parent_id": "268752111",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:20:03",
+    "depth": 1,
+    "body": "딱히 의미를 파악할필요 없지 이제. 그냥 저런건 ai가 일단 증명해놓고 볼테니까.",
+    "body_html": "딱히 의미를 파악할필요 없지 이제. 그냥 저런건 ai가 일단 증명해놓고 볼테니까.",
+    "deleted": false
+  },
+  {
+    "id": "268752844",
+    "parent_id": "268752111",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:32:48",
+    "depth": 1,
+    "body": "무슨 의미가 있는지 몰라서 증명하는거임. 전혀 엉뚱한 곳에서 사용될 수 있거든. 수십년 수백년 후에",
+    "body_html": "무슨 의미가 있는지 몰라서 증명하는거임. 전혀 엉뚱한 곳에서 사용될 수 있거든. 수십년 수백년 후에",
+    "deleted": false
+  },
+  {
+    "id": "268756395",
+    "parent_id": "268752111",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:30:33",
+    "depth": 1,
+    "body": "그러니까 조선인이 스스로 근대화 못한거. 저런거에도 의미부여하고 연구한 애들은 스스로 근대화 해서 조선같은 미개인들을 따먹은거고.",
+    "body_html": "그러니까 조선인이 스스로 근대화 못한거. 저런거에도 의미부여하고 연구한 애들은 스스로 근대화 해서 조선같은 미개인들을 따먹은거고.",
+    "deleted": false
+  },
+  {
+    "id": "268756868",
+    "parent_id": "268752111",
+    "author": "ㅇㅇ",
+    "published": "11.29 17:39:02",
+    "depth": 1,
+    "body": "@ㅇㅇ(220.89)\nㅋㅋㅋ ㄹㅇ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(220.89)</a> ㅋㅋㅋ ㄹㅇ",
+    "deleted": false
+  },
+  {
+    "id": "268757951",
+    "parent_id": "268752111",
+    "author": "リメ",
+    "published": "11.29 17:58:38",
+    "depth": 1,
+    "body": "수학은 언어임. 너가 단어하나 배우듯이 수학도 새로운 단어를 배우게되면 그걸로 얻을수있는 정보량이 많아지겠지",
+    "body_html": "수학은 언어임. 너가 단어하나 배우듯이 수학도 새로운 단어를 배우게되면 그걸로 얻을수있는 정보량이 많아지겠지",
+    "deleted": false
+  },
+  {
+    "id": "268752159",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:19:58",
+    "depth": 0,
+    "body": "콜라츤지 코카콜란지 모르겠고 알바새끼야 이딴거 올리지마라",
+    "body_html": "콜라츤지 코카콜란지 모르겠고 알바새끼야 이딴거 올리지마라",
+    "deleted": false
+  },
+  {
+    "id": "268752167",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:20:06",
+    "depth": 0,
+    "body": "그냥 숫자가지고 장난질 치는거 아니냐",
+    "body_html": "그냥 숫자가지고 장난질 치는거 아니냐",
+    "deleted": false
+  },
+  {
+    "id": "268752207",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:20:57",
+    "depth": 0,
+    "body": "저런거 다 풀면 어케하냐 ;;;",
+    "body_html": "저런거 다 풀면 어케하냐 ;;;",
+    "deleted": false
+  },
+  {
+    "id": "268752243",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:21:32",
+    "depth": 0,
+    "body": "저런 쓰잘데기 없는 문제 푼다고 지원받아처먹는 수학자들이 적폐다",
+    "body_html": "저런 쓰잘데기 없는 문제 푼다고 지원받아처먹는 수학자들이 적폐다",
+    "deleted": false
+  },
+  {
+    "id": "268752249",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:21:37",
+    "depth": 0,
+    "body": "AI가 하면 된잖아",
+    "body_html": "AI가 하면 된잖아",
+    "deleted": false
+  },
+  {
+    "id": "268752270",
+    "parent_id": "",
+    "author": "DC전사쿠루미쨩",
+    "published": "11.29 16:21:57",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"댄스4\"><source src=\"../assets/comment-media/0cdf4aedf56a240173fa81fe.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"댄스4\"><source src=\"../assets/comment-media/a05df090f46c19734683e0a9.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "268752294",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:22:18",
+    "depth": 0,
+    "body": "증명하려는 노력이 부족한 거 아님?",
+    "body_html": "증명하려는 노력이 부족한 거 아님?",
+    "deleted": false
+  },
+  {
+    "id": "268752328",
+    "parent_id": "268752294",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:23:10",
+    "depth": 1,
+    "body": "체벌이 없으니까 저런걸 100년이나 못 풀지.",
+    "body_html": "체벌이 없으니까 저런걸 100년이나 못 풀지.",
+    "deleted": false
+  },
+  {
+    "id": "268752380",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:24:14",
+    "depth": 0,
+    "body": "앉아서 저딴거나 중얼중얼 연구하는놈들 밥줄 다 끊어버려라. 인간이 땀을 흘려서 돈을 벌어야 정신을 차리지",
+    "body_html": "앉아서 저딴거나 중얼중얼 연구하는놈들 밥줄 다 끊어버려라. 인간이 땀을 흘려서 돈을 벌어야 정신을 차리지",
+    "deleted": false
+  },
+  {
+    "id": "268752405",
+    "parent_id": "268752380",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:24:43",
+    "depth": 1,
+    "body": "이미 노동의 가치가 많이 상실되긴 했음 최근들어",
+    "body_html": "이미 노동의 가치가 많이 상실되긴 했음 최근들어",
+    "deleted": false
+  },
+  {
+    "id": "268752381",
+    "parent_id": "",
+    "author": "Adriel",
+    "published": "11.29 16:24:15",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"016\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/c9c1006cf67639ee3df4d97b.png\" title=\"016\">",
+    "deleted": false
+  },
+  {
+    "id": "268754608",
+    "parent_id": "268752381",
+    "author": "이모티콘수집",
+    "published": "11.29 17:01:11",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"34\"><source src=\"../assets/comment-media/3f7bdb09fa920f647d3a6155.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "268752391",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:24:28",
+    "depth": 0,
+    "body": "클로드 오퍼스로 풀면 ㅈ밥임 - dc App",
+    "body_html": "클로드 오퍼스로 풀면 ㅈ밥임 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "268752435",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:25:21",
+    "depth": 0,
+    "body": "그냥 숫자 하나하나 노가다하면 되겠구만 이딴걸로 대학교수하고 꺼드럭거리는거임? 존나 한심하노",
+    "body_html": "그냥 숫자 하나하나 노가다하면 되겠구만 이딴걸로 대학교수하고 꺼드럭거리는거임? 존나 한심하노",
+    "deleted": false
+  },
+  {
+    "id": "268751607",
+    "parent_id": "",
+    "author": "방귀진동연구원수석박사",
+    "published": "11.29 01:48:01",
+    "depth": 0,
+    "body": "콜라 추측 하는거 존나 쉬운데 탄산 쎄면 코카콜라고 라임맛 약간 나몀 펩시임",
+    "body_html": "콜라 추측 하는거 존나 쉬운데 탄산 쎄면 코카콜라고 라임맛 약간 나몀 펩시임",
+    "deleted": false
+  },
+  {
+    "id": "268751624",
+    "parent_id": "268751607",
+    "author": "몽이유랑단",
+    "published": "11.29 02:04:27",
+    "depth": 1,
+    "body": "그건 디스펜서로 뽑아주는 콜라는 시럽,탄산가스 잔량에 따라 미묘하게 맛과 탄산이 변하는 반례가 있어서 증명 실패임",
+    "body_html": "그건 디스펜서로 뽑아주는 콜라는 시럽,탄산가스 잔량에 따라 미묘하게 맛과 탄산이 변하는 반례가 있어서 증명 실패임",
+    "deleted": false
+  },
+  {
+    "id": "268752226",
+    "parent_id": "268751607",
+    "author": "좋아요근데문제가있아여ㅛ",
+    "published": "11.29 16:21:18",
+    "depth": 1,
+    "body": "박사값 하네",
+    "body_html": "박사값 하네",
+    "deleted": false
+  },
+  {
+    "id": "268751608",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 01:48:01",
+    "depth": 0,
+    "body": "이거 아직 ai가 못푼거냐? 라만가설인가 그거 미제인데 풀엇다매",
+    "body_html": "이거 아직 ai가 못푼거냐? 라만가설인가 그거 미제인데 풀엇다매",
+    "deleted": false
+  },
+  {
+    "id": "268751618",
+    "parent_id": "268751608",
+    "author": "dc인이되겠소",
+    "published": "11.29 01:50:11",
+    "depth": 1,
+    "body": "리만가설은 그래도 수학자들이 온갖 삽질해가면서 어느정도 어딜 파야하는지 가닥은 잡힌상태에서 ai로 돌린건데, 이새낀 문제가 나온지 거의 100년됐는데도 어디서부터 파야할지도 감이 안잡히는 수준이라 ai를 쓴다해도 방향이 안잡히면 빌빌댈 가능성이 매우높음",
+    "body_html": "리만가설은 그래도 수학자들이 온갖 삽질해가면서 어느정도 어딜 파야하는지 가닥은 잡힌상태에서 ai로 돌린건데, 이새낀 문제가 나온지 거의 100년됐는데도 어디서부터 파야할지도 감이 안잡히는 수준이라 ai를 쓴다해도 방향이 안잡히면 빌빌댈 가능성이 매우높음",
+    "deleted": false
+  },
+  {
+    "id": "268751620",
+    "parent_id": "268751608",
+    "author": "ㅇㅇ",
+    "published": "11.29 01:54:57",
+    "depth": 1,
+    "body": "리만가설 풀었다는거 아직 확정난건 아니고 위에말대로 리만가설이나 나비에스토크 방정식 같은것들은 현제 어느정도 진척도 있고 어느부분을 얼만큼 파해칠지 대략적인 방향성은 크게 잡히고 실적도 있는 상태임.\n\n저 콜라츠추측이랑 p=np는 지금 방향성조차 전혀 안잡혀있고 진척된게 거의없는 난감한 상황임.  - dc App",
+    "body_html": "리만가설 풀었다는거 아직 확정난건 아니고 위에말대로 리만가설이나 나비에스토크 방정식 같은것들은 현제 어느정도 진척도 있고 어느부분을 얼만큼 파해칠지 대략적인 방향성은 크게 잡히고 실적도 있는 상태임.\n\n저 콜라츠추측이랑 p=np는 지금 방향성조차 전혀 안잡혀있고 진척된게 거의없는 난감한 상황임.  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "268751622",
+    "parent_id": "268751608",
+    "author": "이성아",
+    "published": "11.29 01:56:52",
+    "depth": 1,
+    "body": "ai 한테 1 안되는 수 나올때 까지 계속 풀어보라고 하면 안되낭",
+    "body_html": "ai 한테 1 안되는 수 나올때 까지 계속 풀어보라고 하면 안되낭",
+    "deleted": false
+  },
+  {
+    "id": "268751623",
+    "parent_id": "268751608",
+    "author": "torus",
+    "published": "11.29 02:00:12",
+    "depth": 1,
+    "body": "리만가설은 조만간 풀릴거라는 예측이 많았음",
+    "body_html": "리만가설은 조만간 풀릴거라는 예측이 많았음",
+    "deleted": false
+  },
+  {
+    "id": "268751626",
+    "parent_id": "268751608",
+    "author": "ㅇㅇ",
+    "published": "11.29 02:10:27",
+    "depth": 1,
+    "body": "현대 수학이 가진 도구로는 못풀거란 얘기도 있고 순도 100% 숫자놀음이라 저걸 풀려는 노력을 쏟아서 얻을 것도 없음",
+    "body_html": "현대 수학이 가진 도구로는 못풀거란 얘기도 있고 순도 100% 숫자놀음이라 저걸 풀려는 노력을 쏟아서 얻을 것도 없음",
+    "deleted": false
+  },
+  {
+    "id": "268751632",
+    "parent_id": "268751608",
+    "author": "ㅇㅇ",
+    "published": "11.29 04:01:46",
+    "depth": 1,
+    "body": "@이성아\n저건 기계적으로도 가능한거라 단순대입으로 AI한테 풀라고 하기엔 컴퓨팅 연산 능력이 아까움",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@이성아</a> 저건 기계적으로도 가능한거라 단순대입으로 AI한테 풀라고 하기엔 컴퓨팅 연산 능력이 아까움",
+    "deleted": false
+  },
+  {
+    "id": "268752586",
+    "parent_id": "268751608",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:28:57",
+    "depth": 1,
+    "body": "@이성아\n어떤 새로운 방법론을 찾아내는 게 아니라 단순 계산만 시키는거면 계산기 수준의 인공지능만 있어도 됨 거기에 컴퓨팅만 잔뜩 때려박아도 됨 근데 답이 나올 건덕지조차 안보인다는거임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@이성아</a> 어떤 새로운 방법론을 찾아내는 게 아니라 단순 계산만 시키는거면 계산기 수준의 인공지능만 있어도 됨 거기에 컴퓨팅만 잔뜩 때려박아도 됨 근데 답이 나올 건덕지조차 안보인다는거임",
+    "deleted": false
+  },
+  {
+    "id": "268752592",
+    "parent_id": "268751608",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:29:09",
+    "depth": 1,
+    "body": "이게 진짜 질알 맞은게 3n-1 도 그런거 아냐?\n하고 해보면 다른 것들은 죄다 순환루프에\n빠짐 근데 3n-1만 멀쩡\n리만처럼 무한대의 정수를 유한대로\n끌어내리지 않는 한은 현재로썬 규명불가",
+    "body_html": "이게 진짜 질알 맞은게 3n-1 도 그런거 아냐?\n하고 해보면 다른 것들은 죄다 순환루프에\n빠짐 근데 3n-1만 멀쩡\n리만처럼 무한대의 정수를 유한대로\n끌어내리지 않는 한은 현재로썬 규명불가",
+    "deleted": false
+  },
+  {
+    "id": "268751609",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 01:48:53",
+    "depth": 0,
+    "body": "사이다도 잇음?",
+    "body_html": "사이다도 잇음?",
+    "deleted": false
+  },
+  {
+    "id": "268751610",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 01:49:02",
+    "depth": 0,
+    "body": "정수론처럼보이지만 대수기하로 불릴듯",
+    "body_html": "정수론처럼보이지만 대수기하로 불릴듯",
+    "deleted": false
+  },
+  {
+    "id": "268751617",
+    "parent_id": "268751610",
+    "author": "ㅇㅇ",
+    "published": "11.29 01:49:08",
+    "depth": 1,
+    "body": "풀",
+    "body_html": "풀",
+    "deleted": false
+  },
+  {
+    "id": "268751611",
+    "parent_id": "",
+    "author": "삭제됨",
+    "published": "11.29 01:50:21",
+    "depth": 0,
+    "body": "삭제된 댓글입니다.",
+    "body_html": "삭제된 댓글입니다.",
+    "deleted": true
+  },
+  {
+    "id": "268751625",
+    "parent_id": "268751611",
+    "author": "ㅇㅅㅇ",
+    "published": "11.29 02:09:34",
+    "depth": 1,
+    "body": "ㅋㅋㅋㅋ",
+    "body_html": "ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "268751612",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 01:50:35",
+    "depth": 0,
+    "body": "뭐라는거요?",
+    "body_html": "뭐라는거요?",
+    "deleted": false
+  },
+  {
+    "id": "268751613",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 01:51:01",
+    "depth": 0,
+    "body": "어떤수를 생각해보고 그 수에서 5를 더하고 3을 뺀다음에 어떤수를 빼면 뭘 생각했든 무조건 2가 된답니다 신기하죠? 이지랄하는거랑 뭐가다름",
+    "body_html": "어떤수를 생각해보고 그 수에서 5를 더하고 3을 뺀다음에 어떤수를 빼면 뭘 생각했든 무조건 2가 된답니다 신기하죠? 이지랄하는거랑 뭐가다름",
+    "deleted": false
+  },
+  {
+    "id": "268751619",
+    "parent_id": "268751613",
+    "author": "dc인이되겠소",
+    "published": "11.29 01:54:24",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"8\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/9ac5cd493bca0dfdbd2eadb5.png\" title=\"8\">",
+    "deleted": false
+  },
+  {
+    "id": "268751621",
+    "parent_id": "268751613",
+    "author": "ㅇㅇ",
+    "published": "11.29 01:56:17",
+    "depth": 1,
+    "body": "제프리 교수는 2010년에 이 문제에 대한 알려진 정보만을 토대로 \"이것은 현재의 수학에서 완전히 벗어난 매우 어려운 문제입니다\"라고 주장했다. 또한 저명한 수학자 에르되시 팔은 그 당시 \"수학은 아직 이런 문제를 풀 준비가 되어 있지 않다.\"라고 말하였다.",
+    "body_html": "제프리 교수는 2010년에 이 문제에 대한 알려진 정보만을 토대로 \"이것은 현재의 수학에서 완전히 벗어난 매우 어려운 문제입니다\"라고 주장했다. 또한 저명한 수학자 에르되시 팔은 그 당시 \"수학은 아직 이런 문제를 풀 준비가 되어 있지 않다.\"라고 말하였다.",
+    "deleted": false
+  },
+  {
+    "id": "268751629",
+    "parent_id": "268751613",
+    "author": "ㅇㅇ",
+    "published": "11.29 02:14:09",
+    "depth": 1,
+    "body": "너가 존나 유명해진 다음에 그걸 발표하면 싱붕이 추측 되는거임",
+    "body_html": "너가 존나 유명해진 다음에 그걸 발표하면 싱붕이 추측 되는거임",
+    "deleted": false
+  },
+  {
+    "id": "268751614",
+    "parent_id": "",
+    "author": "삭제됨",
+    "published": "11.29 02:01:46",
+    "depth": 0,
+    "body": "삭제된 댓글입니다.",
+    "body_html": "삭제된 댓글입니다.",
+    "deleted": true
+  },
+  {
+    "id": "268751627",
+    "parent_id": "268751614",
+    "author": "ㅇㅅㅇ",
+    "published": "11.29 02:11:03",
+    "depth": 1,
+    "body": "숫자라는 문자는 인간이 만든거지 그 법칙은 우주에 내재하는거지 병신아 뭔소리하노",
+    "body_html": "숫자라는 문자는 인간이 만든거지 그 법칙은 우주에 내재하는거지 병신아 뭔소리하노",
+    "deleted": false
+  },
+  {
+    "id": "268751633",
+    "parent_id": "268751614",
+    "author": "무삭제요리",
+    "published": "11.29 05:04:43",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.193)\n리만 가설과 전자 에너지 준위 보면 관련있을지도? — 북괴군참수후머리가죽벗긴뒤두개골프레데터처럼가지고다니기",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.193)</a> 리만 가설과 전자 에너지 준위 보면 관련있을지도? — 북괴군참수후머리가죽벗긴뒤두개골프레데터처럼가지고다니기",
+    "deleted": false
+  },
+  {
+    "id": "268751615",
+    "parent_id": "",
+    "author": "ㅇㅅㅇ",
+    "published": "11.29 02:10:11",
+    "depth": 0,
+    "body": "근데 저거를 증명하면 이 세상에 도움이 됨? 수학난제 지금 뭐 미친듯이 해결하고있는데 아무일도 안일어나잖아",
+    "body_html": "근데 저거를 증명하면 이 세상에 도움이 됨? 수학난제 지금 뭐 미친듯이 해결하고있는데 아무일도 안일어나잖아",
+    "deleted": false
+  },
+  {
+    "id": "268751757",
+    "parent_id": "268751615",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:12:51",
+    "depth": 1,
+    "body": "없음 ㅋㅋ 근데 뭐라도 보여줘야 하니까 수학자들 개껌뺏는거지",
+    "body_html": "없음 ㅋㅋ 근데 뭐라도 보여줘야 하니까 수학자들 개껌뺏는거지",
+    "deleted": false
+  },
+  {
+    "id": "268753212",
+    "parent_id": "268751615",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:40:13",
+    "depth": 1,
+    "body": "풍선을 처음부터 불면 금방금방 커지지만 다 커진 뒤에는 불어도 티가 안 나는거임 니가 지금 나뭇잎으로 똥 안 닦는거도 과거부터 열심히 풍선을 불어와서 이리 된거다",
+    "body_html": "풍선을 처음부터 불면 금방금방 커지지만 다 커진 뒤에는 불어도 티가 안 나는거임 니가 지금 나뭇잎으로 똥 안 닦는거도 과거부터 열심히 풍선을 불어와서 이리 된거다",
+    "deleted": false
+  },
+  {
+    "id": "268751616",
+    "parent_id": "",
+    "author": "단간론파",
+    "published": "11.29 08:34:34",
+    "depth": 0,
+    "body": "난 제로만 마심  - dc App",
+    "body_html": "난 제로만 마심  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "268751666",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:11:30",
+    "depth": 0,
+    "body": "근데 이딴 숫자가지고 장난치는건 왜 하는거임? 의미도 없는거같은데",
+    "body_html": "근데 이딴 숫자가지고 장난치는건 왜 하는거임? 의미도 없는거같은데",
+    "deleted": false
+  },
+  {
+    "id": "268751702",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:12:08",
+    "depth": 1,
+    "body": "왜냐하면 하나님께서 인간에게 남겨주신 숙제거든.",
+    "body_html": "왜냐하면 하나님께서 인간에게 남겨주신 숙제거든.",
+    "deleted": false
+  },
+  {
+    "id": "268751734",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:12:34",
+    "depth": 1,
+    "body": "@시아파\n예? 하나님은 소설속 인물인데 뭔소리하시는거예요",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 예? 하나님은 소설속 인물인데 뭔소리하시는거예요",
+    "deleted": false
+  },
+  {
+    "id": "268751770",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:13:04",
+    "depth": 1,
+    "body": "알라는 우주의 창조주임.\n우주의 진리를 깨닫는 것=쿠란의 의미를 깨닫고 이슬람을 이해하며 유일신 알라에게 복종하는 것. 알함두릴라.",
+    "body_html": "알라는 우주의 창조주임.\n우주의 진리를 깨닫는 것=쿠란의 의미를 깨닫고 이슬람을 이해하며 유일신 알라에게 복종하는 것. 알함두릴라.",
+    "deleted": false
+  },
+  {
+    "id": "268751784",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:13:20",
+    "depth": 1,
+    "body": "@시아파\n헉",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 헉",
+    "deleted": false
+  },
+  {
+    "id": "268751789",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:13:24",
+    "depth": 1,
+    "body": "그야...재미있으니까...\nㄹㅇ 재미로 시작하는게 과학수학인데 실용적 쓸모가 생기니까 나라에서 돈주고 연구하게 해주는거",
+    "body_html": "그야...재미있으니까...\nㄹㅇ 재미로 시작하는게 과학수학인데 실용적 쓸모가 생기니까 나라에서 돈주고 연구하게 해주는거",
+    "deleted": false
+  },
+  {
+    "id": "268751791",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:13:28",
+    "depth": 1,
+    "body": "@ㅇㅇ(222.106)\n쿠란이 소설이라면, 프린키피아와 유클리드의 원론도 소설임.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(222.106)</a> 쿠란이 소설이라면, 프린키피아와 유클리드의 원론도 소설임.",
+    "deleted": false
+  },
+  {
+    "id": "268751837",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:14:11",
+    "depth": 1,
+    "body": "@ㅇㅇ(114.206)\n오호",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(114.206)</a> 오호",
+    "deleted": false
+  },
+  {
+    "id": "268751919",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:15:44",
+    "depth": 1,
+    "body": "@ㅇㅇ(114.206)\n자연철학(수학, 과학) 연구의 사적인 동기는 유희일지 몰라도, 난제 존재의 근본적 목적은 하나님에 대한 경배에 있음.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(114.206)</a> 자연철학(수학, 과학) 연구의 사적인 동기는 유희일지 몰라도, 난제 존재의 근본적 목적은 하나님에 대한 경배에 있음.",
+    "deleted": false
+  },
+  {
+    "id": "268752070",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:18:16",
+    "depth": 1,
+    "body": "@시아파\n프린키피아 지은 새끼가 개독인데 거기다가 알라랑 소아성애자를 가져다 대노?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 프린키피아 지은 새끼가 개독인데 거기다가 알라랑 소아성애자를 가져다 대노?",
+    "deleted": false
+  },
+  {
+    "id": "268752117",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:19:10",
+    "depth": 1,
+    "body": "@시아파\n쿠란 = 사막잡신 믿는 샌드니거들이 정신승리하기 위해 만든 소설",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 쿠란 = 사막잡신 믿는 샌드니거들이 정신승리하기 위해 만든 소설",
+    "deleted": false
+  },
+  {
+    "id": "268752179",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:20:27",
+    "depth": 1,
+    "body": "@ㅇㅇ(39.7)\n뉴턴도 개독이었지만, 그는 삼위일체를 거부하고 예수를 단지 선지자로 보았으며, 유일신앙을 고수했다는 점에서 사실 개독보단 이슬람 교리와 유사함.\n참고로 알라는 고유명사가 아니라 보통명사임. 하나님을 아랍어로 알라로 발음할 뿐이고, 알라는 중동 사막의 신이 아니라 전인류의 오직 한분이신 하나님이심.\n비록 뉴턴이 무함마드를 신의 사도로 받아들이진 않았지만, 나는 그를 사실상 무슬림으로 보고 천국에 갈 수 있다고 생각함. 물론 심판은 철저히 신의 뜻. 인샬라.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(39.7)</a> 뉴턴도 개독이었지만, 그는 삼위일체를 거부하고 예수를 단지 선지자로 보았으며, 유일신앙을 고수했다는 점에서 사실 개독보단 이슬람 교리와 유사함.\n참고로 알라는 고유명사가 아니라 보통명사임. 하나님을 아랍어로 알라로 발음할 뿐이고, 알라는 중동 사막의 신이 아니라 전인류의 오직 한분이신 하나님이심.\n비록 뉴턴이 무함마드를 신의 사도로 받아들이진 않았지만, 나는 그를 사실상 무슬림으로 보고 천국에 갈 수 있다고 생각함. 물론 심판은 철저히 신의 뜻. 인샬라.",
+    "deleted": false
+  },
+  {
+    "id": "268752263",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:21:51",
+    "depth": 1,
+    "body": "@ㅇㅇ(39.7)\n알라≠사막잡신\n알라=하나님=유일신",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(39.7)</a> 알라≠사막잡신\n알라=하나님=유일신",
+    "deleted": false
+  },
+  {
+    "id": "268752343",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:23:23",
+    "depth": 1,
+    "body": "@시아파\n지랄 ㅋㅋㅋ 그리 따지면 유대교는 아리우스파보다 더 강경하게 예수를 부인하니까 유대교 = 사실상 개슬람?\n그럼 이스라엘하고 개슬람하고 왜 쳐 싸우는거ㅋㅋㅋㅋㅋ?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 지랄 ㅋㅋㅋ 그리 따지면 유대교는 아리우스파보다 더 강경하게 예수를 부인하니까 유대교 = 사실상 개슬람?\n그럼 이스라엘하고 개슬람하고 왜 쳐 싸우는거ㅋㅋㅋㅋㅋ?",
+    "deleted": false
+  },
+  {
+    "id": "268752344",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:23:24",
+    "depth": 1,
+    "body": "@시아파\n나는 알라로 안부를건데?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 나는 알라로 안부를건데?",
+    "deleted": false
+  },
+  {
+    "id": "268752666",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:31:00",
+    "depth": 1,
+    "body": "@시아파\n난 모하메드 살라로 부를레  - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 난 모하메드 살라로 부를레  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "268752812",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:32:25",
+    "depth": 1,
+    "body": "오로지 여호와 하나님만이 유일신입니다.\n하나님만이 참 진리이고 그 가르침이 든 것이 성경입니다.\n또한 우리의 유일한 구원자가 예수님 그리스도입니다.\n아무리 돌을 던지고 성경에 침을 뱉어도 그 사실은 변하지 않으며, 그렇게 욕한 이들마저 예수님께서는 사랑하십니다.",
+    "body_html": "오로지 여호와 하나님만이 유일신입니다.\n하나님만이 참 진리이고 그 가르침이 든 것이 성경입니다.\n또한 우리의 유일한 구원자가 예수님 그리스도입니다.\n아무리 돌을 던지고 성경에 침을 뱉어도 그 사실은 변하지 않으며, 그렇게 욕한 이들마저 예수님께서는 사랑하십니다.",
+    "deleted": false
+  },
+  {
+    "id": "268753006",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:35:50",
+    "depth": 1,
+    "body": "@ㅇㅇ(39.7)\n유대교는 이사(예수)님을 선지자로 인정하지 않음.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(39.7)</a> 유대교는 이사(예수)님을 선지자로 인정하지 않음.",
+    "deleted": false
+  },
+  {
+    "id": "268753073",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:37:05",
+    "depth": 1,
+    "body": "@시아파\n무함마드는 동성애자입니다.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 무함마드는 동성애자입니다.",
+    "deleted": false
+  },
+  {
+    "id": "268753086",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:37:25",
+    "depth": 1,
+    "body": "@ㅇㅇ(118.235)\n여호와 하나님만이 유일신입니다.\n그런데 인간이신 예수님도 신이라는 건 유일신앙과 모순되는 어불성설입니다.\n기독교는 일신교를 자칭하지만 실은 삼신론에 불과합니다. 예수께서 인간이요 선지자임을 받아들이고, 유일신 하나님만이 참된 신임을 인정하시오.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> 여호와 하나님만이 유일신입니다.\n그런데 인간이신 예수님도 신이라는 건 유일신앙과 모순되는 어불성설입니다.\n기독교는 일신교를 자칭하지만 실은 삼신론에 불과합니다. 예수께서 인간이요 선지자임을 받아들이고, 유일신 하나님만이 참된 신임을 인정하시오.",
+    "deleted": false
+  },
+  {
+    "id": "268753109",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:37:55",
+    "depth": 1,
+    "body": "@ㅇㅇ(210.219)\n무함마드께선 이성애자셨고, 동성애자를 죽이라고 명령하셨습니다.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(210.219)</a> 무함마드께선 이성애자셨고, 동성애자를 죽이라고 명령하셨습니다.",
+    "deleted": false
+  },
+  {
+    "id": "268753128",
+    "parent_id": "268751666",
+    "author": "ㅇㅇ",
+    "published": "11.29 16:38:22",
+    "depth": 1,
+    "body": "@시아파\n알라",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@시아파</a> 알라",
+    "deleted": false
+  },
+  {
+    "id": "268753170",
+    "parent_id": "268751666",
+    "author": "시아파",
+    "published": "11.29 16:39:18",
+    "depth": 1,
+    "body": "@ㅇㅇ\n유일신께선 이름이 없으시고, 모하메드(무함마드)는 신의 사도이지 신의 이름이 아님.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 유일신께선 이름이 없으시고, 모하메드(무함마드)는 신의 사도이지 신의 이름이 아님.",
+    "deleted": false
+  }
+]
