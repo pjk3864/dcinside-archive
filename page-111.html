@@ -16,7 +16,13 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 3575개 · 111/179 페이지 · 마지막 수집 2026-12-03 08:41 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="478303" href="posts/478303.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 3578개 · 111/179 페이지 · 마지막 수집 2026-12-03 08:41 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="478311" href="posts/478311.html">
+  <span class="row-title">열받은 리센느 영역전개 근황 ㄷ</span>
+</a><a class="post-row" data-post-id="478309" href="posts/478309.html">
+  <span class="row-title">조예진 - 11/12 YTN 뉴스퀘어 10AM</span>
+</a><a class="post-row" data-post-id="478306" href="posts/478306.html">
+  <span class="row-title">똥폴드8에 영혼까지 갈아넣은 개좆성 근황ㅋㅋㅋ</span>
+</a><a class="post-row" data-post-id="478303" href="posts/478303.html">
   <span class="row-title">솔직히 이새ㄲ1 막차타서 존나 부러우면 갸추 ㅋㅋ</span>
 </a><a class="post-row" data-post-id="478299" href="posts/478299.html">
   <span class="row-title">싱글벙글 ai 세무사게이가 초천재였으면 하는 이유.eu</span>
@@ -50,12 +56,6 @@
   <span class="row-title">하늘로 3화</span>
 </a><a class="post-row" data-post-id="478266" href="posts/478266.html">
   <span class="row-title">얼탱얼탱 조선시대 암행어사 사칭 보이스피싱 사건들..</span>
-</a><a class="post-row" data-post-id="478264" href="posts/478264.html">
-  <span class="row-title">긁) 부산 여탕 외국인 촬영 사건</span>
-</a><a class="post-row" data-post-id="478260" href="posts/478260.html">
-  <span class="row-title">1784년 조선시대 명동 영끌족의 최후</span>
-</a><a class="post-row" data-post-id="478258" href="posts/478258.html">
-  <span class="row-title">역사상 가장 뛰어난 천재성을 지닌 물리학자 순위 TOP 10...</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-110.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link current" href="page-111.html" aria-current="page">111</a><a class="page-link" href="page-112.html">112</a><a class="page-link" href="page-113.html">113</a><a class="page-link" href="page-114.html">114</a><a class="page-link" href="page-115.html">115</a><a class="page-link" href="page-116.html">116</a><a class="page-link" href="page-117.html">117</a><a class="page-link" href="page-118.html">118</a><a class="page-link" href="page-119.html">119</a><a class="page-link" href="page-120.html">120</a><a class="page-link page-shift" href="page-121.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b949a8befbcc5c61", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=215fc2dea37220ab", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

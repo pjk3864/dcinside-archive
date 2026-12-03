@@ -16,7 +16,13 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 3575개 · 114/179 페이지 · 마지막 수집 2026-12-03 08:41 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="478177" href="posts/478177.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 3578개 · 114/179 페이지 · 마지막 수집 2026-12-03 08:41 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="478183" href="posts/478183.html">
+  <span class="row-title">황우석 박사 근황</span>
+</a><a class="post-row" data-post-id="478180" href="posts/478180.html">
+  <span class="row-title">안싱글벙글 다카이치가 최근 욕먹고 있는 것(feat. APEC 2026)</span>
+</a><a class="post-row" data-post-id="478179" href="posts/478179.html">
+  <span class="row-title">JTBC) 서울역 금주구역 밖은 술 노터치 해방구</span>
+</a><a class="post-row" data-post-id="478177" href="posts/478177.html">
   <span class="row-title">헤그세스 탄핵 무산…공화당에서 메시만 반란표</span>
 </a><a class="post-row" data-post-id="478176" href="posts/478176.html">
   <span class="row-title">싱글벙글 2026년을 빛낸 RPG들의 유저 연령대.jpg</span>
@@ -50,12 +56,6 @@
   <span class="row-title">각자 알아서 판단해라</span>
 </a><a class="post-row" data-post-id="478147" href="posts/478147.html">
   <span class="row-title">메랍 raf 인터뷰 중 우스만한테 린치당함</span>
-</a><a class="post-row" data-post-id="478145" href="posts/478145.html">
-  <span class="row-title">싱글벙글 실시간 동양인 여성들 sns 근황</span>
-</a><a class="post-row" data-post-id="478141" href="posts/478141.html">
-  <span class="row-title">&#x27;숨진 사람 책임&#x27; 망언‥비난 커지자 사과</span>
-</a><a class="post-row" data-post-id="478139" href="posts/478139.html">
-  <span class="row-title">세무사회...ai 안경 논란 입장문 입갤 ㄹㅇ...jpg</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-110.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-111.html">111</a><a class="page-link" href="page-112.html">112</a><a class="page-link" href="page-113.html">113</a><a class="page-link current" href="page-114.html" aria-current="page">114</a><a class="page-link" href="page-115.html">115</a><a class="page-link" href="page-116.html">116</a><a class="page-link" href="page-117.html">117</a><a class="page-link" href="page-118.html">118</a><a class="page-link" href="page-119.html">119</a><a class="page-link" href="page-120.html">120</a><a class="page-link page-shift" href="page-121.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b949a8befbcc5c61", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=215fc2dea37220ab", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

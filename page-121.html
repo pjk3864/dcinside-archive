@@ -16,7 +16,13 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 3575개 · 121/179 페이지 · 마지막 수집 2026-12-03 08:41 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="477861" href="posts/477861.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 3578개 · 121/179 페이지 · 마지막 수집 2026-12-03 08:41 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="477869" href="posts/477869.html">
+  <span class="row-title">싱글벙글 요즘 대유행하는 한정선 근황</span>
+</a><a class="post-row" data-post-id="477865" href="posts/477865.html">
+  <span class="row-title">시프트업 멸망 주식 14퍼 하락</span>
+</a><a class="post-row" data-post-id="477863" href="posts/477863.html">
+  <span class="row-title">의외로 공중파 먹방은 이경규가 찍어야하는 이유</span>
+</a><a class="post-row" data-post-id="477861" href="posts/477861.html">
   <span class="row-title">“전세사기” 당해도 국가가 1/3 준다… ”국민세금으로“ 논란</span>
 </a><a class="post-row" data-post-id="477859" href="posts/477859.html">
   <span class="row-title">ㅅㅂㅅㅂ ㅈ돼지들 통계 근황</span>
@@ -50,12 +56,6 @@
   <span class="row-title">애플이 미인계로 안전한 이유,,,,</span>
 </a><a class="post-row" data-post-id="477827" href="posts/477827.html">
   <span class="row-title">그 가챠샵 레전드네ㅋㅋ</span>
-</a><a class="post-row" data-post-id="477825" href="posts/477825.html">
-  <span class="row-title">젠슨황 내연녀 앨리스 황 근황</span>
-</a><a class="post-row" data-post-id="477821" href="posts/477821.html">
-  <span class="row-title">디시 대승리. 말 많던 초코·딸기우유 결국.</span>
-</a><a class="post-row" data-post-id="477819" href="posts/477819.html">
-  <span class="row-title">싱글벙글 교환학생이 외국인친구들과 노는 이야기</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-120.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link current" href="page-121.html" aria-current="page">121</a><a class="page-link" href="page-122.html">122</a><a class="page-link" href="page-123.html">123</a><a class="page-link" href="page-124.html">124</a><a class="page-link" href="page-125.html">125</a><a class="page-link" href="page-126.html">126</a><a class="page-link" href="page-127.html">127</a><a class="page-link" href="page-128.html">128</a><a class="page-link" href="page-129.html">129</a><a class="page-link" href="page-130.html">130</a><a class="page-link page-shift" href="page-131.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b949a8befbcc5c61", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=215fc2dea37220ab", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });
