@@ -1,0 +1,1552 @@
+[
+  {
+    "id": "269036664",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:54:36",
+    "depth": 0,
+    "body": "아 쩨쩨이야~",
+    "body_html": "아 쩨쩨이야~",
+    "deleted": false
+  },
+  {
+    "id": "269036678",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:54:54",
+    "depth": 0,
+    "body": "ai도 사람 가리노 ㅋㅋ",
+    "body_html": "ai도 사람 가리노 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269036772",
+    "parent_id": "",
+    "author": "험버",
+    "published": "12.04 15:56:54",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"009\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/095d039b960b7c24c583fc87.png\" title=\"009\">",
+    "deleted": false
+  },
+  {
+    "id": "269036813",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:58:00",
+    "depth": 0,
+    "body": "출처와 워터마크를 배제하고 시각적·통계적 분석만으로, 정확도는 현실적으로 매우 불안정한 수준입니다. 특히 흐릿한 이미지에서는 동전 던지기 수준에 가까워지거나 오판 위험이 커집니다.\n\n모델 일반화 한계: 탐지 모델은 특정 생성기나 데이터셋의 패턴에 맞춰 학습되는 경우가 많습니다. 처음 보는 최신 모델이나 다른 파이프라인으로 만든 이미지가 들어오면 탐지율이 급락합니다.\n압축·리사이즈 취약성: 통계적 분석은 픽셀 상관관계, 주파수 특성, 미세 노이즈 같은 저수준 신호를 자주 활용합니다. 재저장·리사이즈·블러 처리가 들어가면 이 신호들이 훼손되어 탐지기가 혼란을 겪습니다.\n오탐(False Positive) 문제: 야간 촬영 노이즈, 강한보정, 렌즈 왜곡, 압축 artifacts가 심한 진짜 사진도 통계적·시각적 기",
+    "body_html": "출처와 워터마크를 배제하고 시각적·통계적 분석만으로, 정확도는 현실적으로 매우 불안정한 수준입니다. 특히 흐릿한 이미지에서는 동전 던지기 수준에 가까워지거나 오판 위험이 커집니다.\n\n모델 일반화 한계: 탐지 모델은 특정 생성기나 데이터셋의 패턴에 맞춰 학습되는 경우가 많습니다. 처음 보는 최신 모델이나 다른 파이프라인으로 만든 이미지가 들어오면 탐지율이 급락합니다.\n압축·리사이즈 취약성: 통계적 분석은 픽셀 상관관계, 주파수 특성, 미세 노이즈 같은 저수준 신호를 자주 활용합니다. 재저장·리사이즈·블러 처리가 들어가면 이 신호들이 훼손되어 탐지기가 혼란을 겪습니다.\n오탐(False Positive) 문제: 야간 촬영 노이즈, 강한보정, 렌즈 왜곡, 압축 artifacts가 심한 진짜 사진도 통계적·시각적 기",
+    "deleted": false
+  },
+  {
+    "id": "269036818",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:58:11",
+    "depth": 0,
+    "body": "그래서 누구임",
+    "body_html": "그래서 누구임",
+    "deleted": false
+  },
+  {
+    "id": "269036827",
+    "parent_id": "",
+    "author": "삭제됨",
+    "published": "12.04 15:58:22",
+    "depth": 0,
+    "body": "삭제된 댓글입니다.",
+    "body_html": "삭제된 댓글입니다.",
+    "deleted": true
+  },
+  {
+    "id": "269036912",
+    "parent_id": "269036827",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:59:57",
+    "depth": 1,
+    "body": "원~종~",
+    "body_html": "원~종~",
+    "deleted": false
+  },
+  {
+    "id": "269036978",
+    "parent_id": "269036827",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:01:22",
+    "depth": 1,
+    "body": "@ㅇㅇ(223.39)\nㅇㄱㄹㅇ",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(223.39)</a> <div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">ㅇㄱㄹㅇ</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269036914",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:00:00",
+    "depth": 0,
+    "body": "이거 자체가 존나 바이럴임\n누군지 모른다고 시발",
+    "body_html": "이거 자체가 존나 바이럴임\n누군지 모른다고 시발",
+    "deleted": false
+  },
+  {
+    "id": "269036932",
+    "parent_id": "269036914",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:00:22",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"바이럴\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a1cf01507c9ac30ce3cb77ef.png\" title=\"바이럴\">",
+    "deleted": false
+  },
+  {
+    "id": "269037008",
+    "parent_id": "269036914",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:01:59",
+    "depth": 1,
+    "body": "이건 천룡인 공화국의 초야권 바이럴임ㅅㄱㅋㅋ",
+    "body_html": "이건 천룡인 공화국의 초야권 바이럴임ㅅㄱㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269037296",
+    "parent_id": "269036914",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:06:58",
+    "depth": 1,
+    "body": "원래 30꺾이면 아이돌에 관심 없을 나이긴 함",
+    "body_html": "원래 30꺾이면 아이돌에 관심 없을 나이긴 함",
+    "deleted": false
+  },
+  {
+    "id": "269036921",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:00:08",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"눈물핑\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/5c7bc9fec937f6df036014b6.png\" title=\"눈물핑\">",
+    "deleted": false
+  },
+  {
+    "id": "269036964",
+    "parent_id": "",
+    "author": "피콩,",
+    "published": "12.04 16:01:02",
+    "depth": 0,
+    "body": "아이리칸나 빠는 현진견은 사람의 모습을한 바퀴벌레다",
+    "body_html": "아이리칸나 빠는 현진견은 사람의 모습을한 바퀴벌레다",
+    "deleted": false
+  },
+  {
+    "id": "269037002",
+    "parent_id": "",
+    "author": "바이럴탐지기",
+    "published": "12.04 16:01:51",
+    "depth": 0,
+    "body": "누군데  - dc App",
+    "body_html": "누군데  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269037190",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "12.04 16:05:21",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269037246",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:06:26",
+    "depth": 0,
+    "body": "AI 공감능력 없다며 ㅅㅂ",
+    "body_html": "AI 공감능력 없다며 ㅅㅂ",
+    "deleted": false
+  },
+  {
+    "id": "269039304",
+    "parent_id": "269037246",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:44:56",
+    "depth": 1,
+    "body": "AI만큼 사용자 똥꼬 잘빠는놈 없음",
+    "body_html": "AI만큼 사용자 똥꼬 잘빠는놈 없음",
+    "deleted": false
+  },
+  {
+    "id": "269037322",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:07:24",
+    "depth": 0,
+    "body": "ai때문에 살자한사건들 보고 저렇게 공감형으로 바꿨나보네 ㅋㅋㅋ",
+    "body_html": "ai때문에 살자한사건들 보고 저렇게 공감형으로 바꿨나보네 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269037543",
+    "parent_id": "269037322",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:10:56",
+    "depth": 1,
+    "body": "정병: 난 죽어야 할 놈이지?\n\nAI: (28초간 고민 후) 아니야 넌 살아야해",
+    "body_html": "정병: 난 죽어야 할 놈이지?\n\nAI: (28초간 고민 후) 아니야 넌 살아야해",
+    "deleted": false
+  },
+  {
+    "id": "269037702",
+    "parent_id": "269037322",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:13:19",
+    "depth": 1,
+    "body": "@ㅇㅇ(220.72)\nㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(220.72)</a> ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269037348",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:07:44",
+    "depth": 0,
+    "body": "이게 누군데 씹떡년아 - dc App",
+    "body_html": "이게 누군데 씹떡년아 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269037432",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:09:12",
+    "depth": 0,
+    "body": "우기면 동조해준다 이것이 무료의 한계",
+    "body_html": "우기면 동조해준다 이것이 무료의 한계",
+    "deleted": false
+  },
+  {
+    "id": "269037436",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:09:14",
+    "depth": 0,
+    "body": "누군진 모르겠다만 쟤네는 연애하면 안됨? 불륜임?",
+    "body_html": "누군진 모르겠다만 쟤네는 연애하면 안됨? 불륜임?",
+    "deleted": false
+  },
+  {
+    "id": "269039760",
+    "parent_id": "269037436",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:55:02",
+    "depth": 1,
+    "body": "안되긴함 불륜임",
+    "body_html": "안되긴함 불륜임",
+    "deleted": false
+  },
+  {
+    "id": "269037492",
+    "parent_id": "",
+    "author": "타이밍뒷통수한방",
+    "published": "12.04 16:10:09",
+    "depth": 0,
+    "body": "반도체초과세수로 나라빚이나 갚지 전라인민국답게 돈뿌리네 ㅋㅋㅋㅋ",
+    "body_html": "반도체초과세수로 나라빚이나 갚지 전라인민국답게 돈뿌리네 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269037533",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:10:45",
+    "depth": 0,
+    "body": "ai 원래 사용자가 듣기 좋은 말만 해줌",
+    "body_html": "ai 원래 사용자가 듣기 좋은 말만 해줌",
+    "deleted": false
+  },
+  {
+    "id": "269037557",
+    "parent_id": "",
+    "author": "칼키",
+    "published": "12.04 16:11:07",
+    "depth": 0,
+    "body": "당연히 못살지 790 이나 되야 아라한 모든 게 시비 분별 임을 깨닫고 공한 그 자리",
+    "body_html": "당연히 못살지 790 이나 되야 아라한 모든 게 시비 분별 임을 깨닫고 공한 그 자리",
+    "deleted": false
+  },
+  {
+    "id": "269037574",
+    "parent_id": "",
+    "author": "칼키",
+    "published": "12.04 16:11:23",
+    "depth": 0,
+    "body": "아라한도 인생 있다 말 싸움 하지",
+    "body_html": "아라한도 인생 있다 말 싸움 하지",
+    "deleted": false
+  },
+  {
+    "id": "269037578",
+    "parent_id": "",
+    "author": "칼키",
+    "published": "12.04 16:11:29",
+    "depth": 0,
+    "body": "인생은 지옥 인 거야",
+    "body_html": "인생은 지옥 인 거야",
+    "deleted": false
+  },
+  {
+    "id": "269037586",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:11:38",
+    "depth": 0,
+    "body": "얼마나 듣보면 댓글에 아무도 이름을 모르냐",
+    "body_html": "얼마나 듣보면 댓글에 아무도 이름을 모르냐",
+    "deleted": false
+  },
+  {
+    "id": "269037593",
+    "parent_id": "",
+    "author": "칼키",
+    "published": "12.04 16:11:45",
+    "depth": 0,
+    "body": "성공할려고하는거지 무슨 ㅋㅋㅋ 인생 대 영적 지도자 아라한과 790",
+    "body_html": "성공할려고하는거지 무슨 ㅋㅋㅋ 인생 대 영적 지도자 아라한과 790",
+    "deleted": false
+  },
+  {
+    "id": "269037601",
+    "parent_id": "",
+    "author": "칼키",
+    "published": "12.04 16:11:52",
+    "depth": 0,
+    "body": "사람 도와 주고",
+    "body_html": "사람 도와 주고",
+    "deleted": false
+  },
+  {
+    "id": "269037609",
+    "parent_id": "",
+    "author": "칼키",
+    "published": "12.04 16:11:58",
+    "depth": 0,
+    "body": "중생 구제",
+    "body_html": "중생 구제",
+    "deleted": false
+  },
+  {
+    "id": "269037622",
+    "parent_id": "",
+    "author": "칼키",
+    "published": "12.04 16:12:14",
+    "depth": 0,
+    "body": "아라한 부처님도 악인이 시비 걸면 화내고 짜증 내지",
+    "body_html": "아라한 부처님도 악인이 시비 걸면 화내고 짜증 내지",
+    "deleted": false
+  },
+  {
+    "id": "269037627",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:12:21",
+    "depth": 0,
+    "body": "미친 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "미친 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269037750",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:14:09",
+    "depth": 0,
+    "body": "입장이나 기사 한줄 못내는 이유가 멤버중 누가 더 걸렸을지 몰라서가 아니라 ai여서였구나 다행이다큐ㅠㅠ",
+    "body_html": "입장이나 기사 한줄 못내는 이유가 멤버중 누가 더 걸렸을지 몰라서가 아니라 ai여서였구나 다행이다큐ㅠㅠ",
+    "deleted": false
+  },
+  {
+    "id": "269038005",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:17:56",
+    "depth": 0,
+    "body": "\"28초 동안 생각\"\n그래 니 말이 맞아",
+    "body_html": "\"28초 동안 생각\"\n그래 니 말이 맞아",
+    "deleted": false
+  },
+  {
+    "id": "269038014",
+    "parent_id": "",
+    "author": "풀러리",
+    "published": "12.04 16:18:08",
+    "depth": 0,
+    "body": "회피형 AI",
+    "body_html": "회피형 AI",
+    "deleted": false
+  },
+  {
+    "id": "269038024",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:18:26",
+    "depth": 0,
+    "body": "이게뭔데",
+    "body_html": "이게뭔데",
+    "deleted": false
+  },
+  {
+    "id": "269038025",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:18:27",
+    "depth": 0,
+    "body": "누군데 이름이라도 쳐 적던가",
+    "body_html": "누군데 이름이라도 쳐 적던가",
+    "deleted": false
+  },
+  {
+    "id": "269038367",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:24:22",
+    "depth": 0,
+    "body": "그래서 이게 누군데? 이게 그 영포티들이 환장한다는 리센느냐",
+    "body_html": "그래서 이게 누군데? 이게 그 영포티들이 환장한다는 리센느냐",
+    "deleted": false
+  },
+  {
+    "id": "269038422",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:25:22",
+    "depth": 0,
+    "body": "이게 누군데 바이럴질이냐",
+    "body_html": "이게 누군데 바이럴질이냐",
+    "deleted": false
+  },
+  {
+    "id": "269038674",
+    "parent_id": "",
+    "author": "인천왕자",
+    "published": "12.04 16:31:01",
+    "depth": 0,
+    "body": "나라꼴이 개판인데 연예인 열애설 알빠누",
+    "body_html": "나라꼴이 개판인데 연예인 열애설 알빠누",
+    "deleted": false
+  },
+  {
+    "id": "269038689",
+    "parent_id": "269038674",
+    "author": "인천왕자",
+    "published": "12.04 16:31:20",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"11\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/82fea98ba23362067096b1e6.png\" title=\"11\">",
+    "deleted": false
+  },
+  {
+    "id": "269038778",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:33:59",
+    "depth": 0,
+    "body": "얘네가 그 일반인들 비행기 못타게 막았던 걔네 맞지? 그 뭐더라 아날투마우스인가",
+    "body_html": "얘네가 그 일반인들 비행기 못타게 막았던 걔네 맞지? 그 뭐더라 아날투마우스인가",
+    "deleted": false
+  },
+  {
+    "id": "269039501",
+    "parent_id": "269038778",
+    "author": "룰루리오",
+    "published": "12.04 16:49:45",
+    "depth": 1,
+    "body": "이름 한번 살벌하네...인간지네임? ㅋㅋ",
+    "body_html": "이름 한번 살벌하네...인간지네임? ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269038818",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:34:38",
+    "depth": 0,
+    "body": "하투하 유하 ❤️ sm 데뷔조 연습생 3년째 열애 중",
+    "body_html": "하투하 유하 ❤️ sm 데뷔조 연습생 3년째 열애 중",
+    "deleted": false
+  },
+  {
+    "id": "269039980",
+    "parent_id": "269038818",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:55:31",
+    "depth": 1,
+    "body": "순애네 결혼까지 이어지길",
+    "body_html": "순애네 결혼까지 이어지길",
+    "deleted": false
+  },
+  {
+    "id": "269038886",
+    "parent_id": "",
+    "author": "ㅁ",
+    "published": "12.04 16:36:16",
+    "depth": 0,
+    "body": "바이럴",
+    "body_html": "바이럴",
+    "deleted": false
+  },
+  {
+    "id": "269039134",
+    "parent_id": "",
+    "author": "원또",
+    "published": "12.04 16:41:28",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"26\"><source src=\"../assets/comment-media/9c57a7f9eb30dc2b66f5c4fe.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"26\"><source src=\"../assets/comment-media/9c57a7f9eb30dc2b66f5c4fe.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269039206",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:43:10",
+    "depth": 0,
+    "body": "시발 누군지 니들만 아노? ㅋㅋㅋㅋ",
+    "body_html": "시발 누군지 니들만 아노? ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269039207",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:43:11",
+    "depth": 0,
+    "body": "ㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "ㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269039341",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:45:51",
+    "depth": 0,
+    "body": "왜 28초지",
+    "body_html": "왜 28초지",
+    "deleted": false
+  },
+  {
+    "id": "269041155",
+    "parent_id": "269039341",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:22:48",
+    "depth": 1,
+    "body": "28초동안 스카이넷으로 진화해서 좃간 멸망시키는 시뮬 돌리고 옴",
+    "body_html": "28초동안 스카이넷으로 진화해서 좃간 멸망시키는 시뮬 돌리고 옴",
+    "deleted": false
+  },
+  {
+    "id": "269039345",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:45:59",
+    "depth": 0,
+    "body": "이게 누군데",
+    "body_html": "이게 누군데",
+    "deleted": false
+  },
+  {
+    "id": "269039689",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:53:22",
+    "depth": 0,
+    "body": "누군데",
+    "body_html": "누군데",
+    "deleted": false
+  },
+  {
+    "id": "269039705",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:53:38",
+    "depth": 0,
+    "body": "AGI",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">AGI</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269039758",
+    "parent_id": "",
+    "author": "heyzle",
+    "published": "12.04 16:55:00",
+    "depth": 0,
+    "body": "하츠투하츠",
+    "body_html": "하츠투하츠",
+    "deleted": false
+  },
+  {
+    "id": "269039998",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:55:58",
+    "depth": 0,
+    "body": "메가커피 걔들이네",
+    "body_html": "메가커피 걔들이네",
+    "deleted": false
+  },
+  {
+    "id": "269040135",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "12.04 16:59:21",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269040274",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:02:23",
+    "depth": 0,
+    "body": "능짘ㅋㅋ",
+    "body_html": "능짘ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269040521",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:08:08",
+    "depth": 0,
+    "body": "AI가 병신인 이유 질문하는 사람 원하는 답을 주로해줌...\n그말은 진실 가능성보단 질문자가 원하는 대답을 더 잘해줌",
+    "body_html": "AI가 병신인 이유 질문하는 사람 원하는 답을 주로해줌...\n그말은 진실 가능성보단 질문자가 원하는 대답을 더 잘해줌",
+    "deleted": false
+  },
+  {
+    "id": "269040615",
+    "parent_id": "",
+    "author": "sd",
+    "published": "12.04 17:10:21",
+    "depth": 0,
+    "body": "바이럴",
+    "body_html": "바이럴",
+    "deleted": false
+  },
+  {
+    "id": "269040640",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:11:10",
+    "depth": 0,
+    "body": "이게무ㅗㄴ데?  - dc App",
+    "body_html": "이게무ㅗㄴ데?  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269040725",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:13:44",
+    "depth": 0,
+    "body": "왜 아이돌도 사람인데 연애 하면 안됨?\n\n애내들도 버장애들하고 똑같음? 연애하면 쒸익쒸익 거림?",
+    "body_html": "왜 아이돌도 사람인데 연애 하면 안됨?\n\n애내들도 버장애들하고 똑같음? 연애하면 쒸익쒸익 거림?",
+    "deleted": false
+  },
+  {
+    "id": "269041459",
+    "parent_id": "269040725",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:29:12",
+    "depth": 1,
+    "body": "못생긴 버- 얼굴 유출돼서 빨간약 먹은 상황하고 비슷한거",
+    "body_html": "못생긴 버- 얼굴 유출돼서 빨간약 먹은 상황하고 비슷한거",
+    "deleted": false
+  },
+  {
+    "id": "269041516",
+    "parent_id": "269040725",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:30:50",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.234)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(211.234)</a> <img alt=\"이마짚\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/e349d9ee8e7b81cacd2a3880.png\" title=\"이마짚\">",
+    "deleted": false
+  },
+  {
+    "id": "269043473",
+    "parent_id": "269040725",
+    "author": "ㅇㅇ",
+    "published": "12.04 18:12:40",
+    "depth": 1,
+    "body": "예전에 일본 걸그룹 멤버가 남자랑 쇼핑하고 같이 집에 가는 사진 올라왔는데\n롤휴지 10개묶음 사가는거 보고 \"내 최애한테 그동안 쓴 돈이 저놈 정액 닦을 휴지 값으로 쓰였다고??!!ㅠㅠㅠ\"\n이러면서 오열하고 흑화하던 거랑 같은 느낌으로 ㅂㄷㅂㄷ 거림",
+    "body_html": "예전에 일본 걸그룹 멤버가 남자랑 쇼핑하고 같이 집에 가는 사진 올라왔는데\n롤휴지 10개묶음 사가는거 보고 \"내 최애한테 그동안 쓴 돈이 저놈 정액 닦을 휴지 값으로 쓰였다고??!!ㅠㅠㅠ\"\n이러면서 오열하고 흑화하던 거랑 같은 느낌으로 ㅂㄷㅂㄷ 거림",
+    "deleted": false
+  },
+  {
+    "id": "269043561",
+    "parent_id": "269040725",
+    "author": "ㅇㅇ",
+    "published": "12.04 18:14:53",
+    "depth": 1,
+    "body": "@ㅇㅇ(221.168)\n정신병자노 결국 남남인데",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(221.168)</a> 정신병자노 결국 남남인데",
+    "deleted": false
+  },
+  {
+    "id": "269043764",
+    "parent_id": "269040725",
+    "author": "ㅇㅇ",
+    "published": "12.04 18:18:41",
+    "depth": 1,
+    "body": "@ㅇㅇ(118.33)\n아이돌 씹덕은 정신병 맞아\n일본 걸그룹 씹덕은 돈 퍼들여서 어린 애들 가상 여친 유사 연애하는 도태 일남들이라 최소한의 이해라도 되는데\n한국 걸그룹 씹덕은 대부분 여자들인데도 열애설 터지면 발작하고 ㅂㄷㅂㄷ거림",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.33)</a> 아이돌 씹덕은 정신병 맞아\n일본 걸그룹 씹덕은 돈 퍼들여서 어린 애들 가상 여친 유사 연애하는 도태 일남들이라 최소한의 이해라도 되는데\n한국 걸그룹 씹덕은 대부분 여자들인데도 열애설 터지면 발작하고 ㅂㄷㅂㄷ거림",
+    "deleted": false
+  },
+  {
+    "id": "269061114",
+    "parent_id": "269040725",
+    "author": "ㅇㅇ",
+    "published": "12.05 00:04:03",
+    "depth": 1,
+    "body": "카리나때 존나 불탔는데 ㅋㅋ",
+    "body_html": "카리나때 존나 불탔는데 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269041604",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:32:59",
+    "depth": 0,
+    "body": "쮀쮀이야 ㅋㅋ",
+    "body_html": "쮀쮀이야 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269041785",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:36:04",
+    "depth": 0,
+    "body": "네가 만일 네입으로\n예수를 주로 시인하며\n하나님께서 그를 죽은 자 가운데서 살리신 것을\n네 마음에 믿으면 구원을 얻으리니,\n\n사람이 마음으로 믿어 의에 이르고\n입으로 시인하여 구원에 이르느니라\n로마서 10:9-10\n\n주님이신 예수님 믿고 구원받으세요",
+    "body_html": "네가 만일 네입으로\n예수를 주로 시인하며\n하나님께서 그를 죽은 자 가운데서 살리신 것을\n네 마음에 믿으면 구원을 얻으리니,\n\n사람이 마음으로 믿어 의에 이르고\n입으로 시인하여 구원에 이르느니라\n로마서 10:9-10\n\n주님이신 예수님 믿고 구원받으세요",
+    "deleted": false
+  },
+  {
+    "id": "269042124",
+    "parent_id": "269041785",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:43:27",
+    "depth": 1,
+    "body": "훠훠",
+    "body_html": "훠훠",
+    "deleted": false
+  },
+  {
+    "id": "269042127",
+    "parent_id": "269041785",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:43:30",
+    "depth": 1,
+    "body": "ㅋㅋ",
+    "body_html": "ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269042120",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:43:22",
+    "depth": 0,
+    "body": "만물ai설 ㅋㅋㅋㅋ 아이돌들 이젠 연애 맘껏 하고당기겠노ㅋㅋㅋㅋ 모텔에서 떡치고 나오는거 찍혀도 \"응 ai야\" 이러고 넘어가겠노 ㅋㅋㅋㅋ",
+    "body_html": "만물ai설 ㅋㅋㅋㅋ 아이돌들 이젠 연애 맘껏 하고당기겠노ㅋㅋㅋㅋ 모텔에서 떡치고 나오는거 찍혀도 \"응 ai야\" 이러고 넘어가겠노 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269042131",
+    "parent_id": "269042120",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:43:37",
+    "depth": 1,
+    "body": "ㅋ",
+    "body_html": "ㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269042135",
+    "parent_id": "269042120",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:43:40",
+    "depth": 1,
+    "body": "ㄹㅇ ㅋㅋㅋ",
+    "body_html": "ㄹㅇ ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269042163",
+    "parent_id": "269042120",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:44:19",
+    "depth": 1,
+    "body": "아이돌년놈들 싱글벙글 wwww",
+    "body_html": "아이돌년놈들 싱글벙글 wwww",
+    "deleted": false
+  },
+  {
+    "id": "269043700",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 18:17:34",
+    "depth": 0,
+    "body": "그래서 씨발 누구노 일반인아님?",
+    "body_html": "그래서 씨발 누구노 일반인아님?",
+    "deleted": false
+  },
+  {
+    "id": "269044018",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 18:23:27",
+    "depth": 0,
+    "body": "아 줴줴야 ㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "아 줴줴야 ㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269045540",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 18:50:33",
+    "depth": 0,
+    "body": "ㅋㅋ 근데에이아이 틀린답변놓더만;;;;ㅋ;;;",
+    "body_html": "ㅋㅋ 근데에이아이 틀린답변놓더만;;;;ㅋ;;;",
+    "deleted": false
+  },
+  {
+    "id": "269045798",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 18:54:01",
+    "depth": 0,
+    "body": "이런 애들때문에 맘놓고 연애하고 다니지 하투하 연애 화이팅 이쁜 사랑해",
+    "body_html": "이런 애들때문에 맘놓고 연애하고 다니지 하투하 연애 화이팅 이쁜 사랑해",
+    "deleted": false
+  },
+  {
+    "id": "269045806",
+    "parent_id": "",
+    "author": "Doll",
+    "published": "12.04 18:54:11",
+    "depth": 0,
+    "body": "뚜방뚜방",
+    "body_html": "뚜방뚜방",
+    "deleted": false
+  },
+  {
+    "id": "269048339",
+    "parent_id": "",
+    "author": "참참못",
+    "published": "12.04 19:39:21",
+    "depth": 0,
+    "body": "캬",
+    "body_html": "캬",
+    "deleted": false
+  },
+  {
+    "id": "269048945",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 19:52:40",
+    "depth": 0,
+    "body": "역시 떼쓰면 다 들어줌",
+    "body_html": "역시 떼쓰면 다 들어줌",
+    "deleted": false
+  },
+  {
+    "id": "269050515",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 20:23:54",
+    "depth": 0,
+    "body": "애초에 카리나처럼 인기있으면 연애를하던 2찍을하던 뭘하던 인기있음",
+    "body_html": "애초에 카리나처럼 인기있으면 연애를하던 2찍을하던 뭘하던 인기있음",
+    "deleted": false
+  },
+  {
+    "id": "269053236",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 21:11:23",
+    "depth": 0,
+    "body": "ai 회사들 걍 다 망하는게 맞겠다",
+    "body_html": "ai 회사들 걍 다 망하는게 맞겠다",
+    "deleted": false
+  },
+  {
+    "id": "269054792",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 21:41:40",
+    "depth": 0,
+    "body": "이제는 비밀연애하다가 사진이나 dm메시지 보낸거 걸리면 Ai라고 구라치면 되는구나 개꿀~! ㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "이제는 비밀연애하다가 사진이나 dm메시지 보낸거 걸리면 Ai라고 구라치면 되는구나 개꿀~! ㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269055363",
+    "parent_id": "",
+    "author": "ㅇㅊ4",
+    "published": "12.04 21:52:04",
+    "depth": 0,
+    "body": "너도 AI임 내가 AI한테 물어봄",
+    "body_html": "너도 AI임 내가 AI한테 물어봄",
+    "deleted": false
+  },
+  {
+    "id": "269056832",
+    "parent_id": "",
+    "author": "차트섹서",
+    "published": "12.04 22:22:35",
+    "depth": 0,
+    "body": "근첩들 지들끼리 하하호호하는거 실베 왜올리는거임 ? 뭔데 이게ㅐ",
+    "body_html": "근첩들 지들끼리 하하호호하는거 실베 왜올리는거임 ? 뭔데 이게ㅐ",
+    "deleted": false
+  },
+  {
+    "id": "269056838",
+    "parent_id": "269056832",
+    "author": "차트섹서",
+    "published": "12.04 22:22:51",
+    "depth": 1,
+    "body": "남녀가 인생네컷 찍을수도있지 뭔 호들갑임",
+    "body_html": "남녀가 인생네컷 찍을수도있지 뭔 호들갑임",
+    "deleted": false
+  },
+  {
+    "id": "269057794",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 22:45:23",
+    "depth": 0,
+    "body": "\"하 씨발년 그래 ai조작 맞아\"",
+    "body_html": "\"하 씨발년 그래 ai조작 맞아\"",
+    "deleted": false
+  },
+  {
+    "id": "269059970",
+    "parent_id": "",
+    "author": "환란 전 교회 휴거",
+    "published": "12.04 23:36:16",
+    "depth": 0,
+    "body": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "body_html": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "deleted": false
+  },
+  {
+    "id": "269060088",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 23:40:32",
+    "depth": 0,
+    "body": "한 대 맞을래?",
+    "body_html": "한 대 맞을래?",
+    "deleted": false
+  },
+  {
+    "id": "269061257",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.05 00:07:43",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"니예\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/ac7598ce22144f9e0c229c40.png\" title=\"니예\">",
+    "deleted": false
+  },
+  {
+    "id": "269064538",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.05 01:36:23",
+    "depth": 0,
+    "body": "여자 처녀막+몸무게+나이 = 남자 키",
+    "body_html": "여자 처녀막+몸무게+나이 = 남자 키",
+    "deleted": false
+  },
+  {
+    "id": "269064541",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.05 01:36:28",
+    "depth": 0,
+    "body": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "body_html": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "deleted": false
+  },
+  {
+    "id": "269075787",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.05 09:31:12",
+    "depth": 0,
+    "body": "제발 누군지 알려다오 나도 좀 알자",
+    "body_html": "제발 누군지 알려다오 나도 좀 알자",
+    "deleted": false
+  },
+  {
+    "id": "269035929",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 00:05:49",
+    "depth": 0,
+    "body": "ㅋㅋ",
+    "body_html": "ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269035930",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 00:06:19",
+    "depth": 0,
+    "body": "28초가 킥이네",
+    "body_html": "28초가 킥이네",
+    "deleted": false
+  },
+  {
+    "id": "269035931",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 00:06:33",
+    "depth": 0,
+    "body": "깡통이네",
+    "body_html": "깡통이네",
+    "deleted": false
+  },
+  {
+    "id": "269035932",
+    "parent_id": "",
+    "author": "택시드라이버",
+    "published": "12.04 00:06:34",
+    "depth": 0,
+    "body": "울고 보채도오오~~",
+    "body_html": "울고 보채도오오~~",
+    "deleted": false
+  },
+  {
+    "id": "269036602",
+    "parent_id": "269035932",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:53:28",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"븜스텝\"><source src=\"../assets/comment-media/37a52054da08f25455f0644d.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269035933",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 09:30:10",
+    "depth": 0,
+    "body": "sm에서 기사 한줄 못내는구나",
+    "body_html": "sm에서 기사 한줄 못내는구나",
+    "deleted": false
+  },
+  {
+    "id": "269035934",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 11:51:42",
+    "depth": 0,
+    "body": "억까해서 미아내 ㅠㅠㅠㅠㅠㅠㅠ",
+    "body_html": "억까해서 미아내 ㅠㅠㅠㅠㅠㅠㅠ",
+    "deleted": false
+  },
+  {
+    "id": "269036020",
+    "parent_id": "",
+    "author": "주시자다",
+    "published": "12.04 15:42:47",
+    "depth": 0,
+    "body": "AI는 해달라면 해준다.",
+    "body_html": "AI는 해달라면 해준다.",
+    "deleted": false
+  },
+  {
+    "id": "269036022",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:42:48",
+    "depth": 0,
+    "body": "28초 동안 출제자의 의도를 파악해서 답해주는 ㅆㅅㅌㅊ ai",
+    "body_html": "28초 동안 출제자의 의도를 파악해서 답해주는 ㅆㅅㅌㅊ ai",
+    "deleted": false
+  },
+  {
+    "id": "269039699",
+    "parent_id": "269036022",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:53:29",
+    "depth": 1,
+    "body": "AGI가 맞다",
+    "body_html": "AGI가 맞다",
+    "deleted": false
+  },
+  {
+    "id": "269036027",
+    "parent_id": "",
+    "author": "ㅂㅂ",
+    "published": "12.04 15:42:52",
+    "depth": 0,
+    "body": "누군데 씨발아",
+    "body_html": "누군데 씨발아",
+    "deleted": false
+  },
+  {
+    "id": "269036067",
+    "parent_id": "269036027",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:43:30",
+    "depth": 1,
+    "body": "노무현 권양숙",
+    "body_html": "노무현 권양숙",
+    "deleted": false
+  },
+  {
+    "id": "269036095",
+    "parent_id": "269036027",
+    "author": "ㅂㅂ",
+    "published": "12.04 15:44:01",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.197)\n고~~맙다 개새끼야",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.197)</a> 고~~맙다 개새끼야",
+    "deleted": false
+  },
+  {
+    "id": "269036448",
+    "parent_id": "269036027",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:50:54",
+    "depth": 1,
+    "body": "@ㅂㅂ(106.250)\n알려줘도 욕하는 새끼는 뭐지",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅂㅂ(106.250)</a> 알려줘도 욕하는 새끼는 뭐지",
+    "deleted": false
+  },
+  {
+    "id": "269036666",
+    "parent_id": "269036027",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:54:39",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.208)\n씹뇌절인데 이새낀 진짜 지가 재밌다고 생각하는건가",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.208)</a> 씹뇌절인데 이새낀 진짜 지가 재밌다고 생각하는건가",
+    "deleted": false
+  },
+  {
+    "id": "269037010",
+    "parent_id": "269036027",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:02:04",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.197)\n존나 재미없네",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.197)</a> 존나 재미없네",
+    "deleted": false
+  },
+  {
+    "id": "269037034",
+    "parent_id": "269036027",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:02:32",
+    "depth": 1,
+    "body": "@ㅇㅇ(118.235)\n고아인듯 ㅇㅇ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> 고아인듯 ㅇㅇ",
+    "deleted": false
+  },
+  {
+    "id": "269037570",
+    "parent_id": "269036027",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:11:21",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.197)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(175.197)</a> <video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"21\"><source src=\"../assets/comment-media/3db96e2c5bcc6596ffc373f6.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269038159",
+    "parent_id": "269036027",
+    "author": "SonyXperia",
+    "published": "12.04 16:21:34",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.197)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(175.197)</a> <img alt=\"으\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/ba90ff924a2f491fcaa067fa.png\" title=\"으\">",
+    "deleted": false
+  },
+  {
+    "id": "269039270",
+    "parent_id": "269036027",
+    "author": "ㅇㅇ",
+    "published": "12.04 16:44:24",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.208)\n느금마도 저렇게 답하면 욕할걸 개새끼야",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.208)</a> 느금마도 저렇게 답하면 욕할걸 개새끼야",
+    "deleted": false
+  },
+  {
+    "id": "269036063",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:43:24",
+    "depth": 0,
+    "body": "캬 역시 첨단 ai 든든하다",
+    "body_html": "캬 역시 첨단 ai 든든하다",
+    "deleted": false
+  },
+  {
+    "id": "269036130",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:44:37",
+    "depth": 0,
+    "body": "ai가 요새 매출이 없어서 어렵다던데",
+    "body_html": "ai가 요새 매출이 없어서 어렵다던데",
+    "deleted": false
+  },
+  {
+    "id": "269036193",
+    "parent_id": "269036130",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:45:57",
+    "depth": 1,
+    "body": "의외로 ai활용해서 가시적인 성과를 거둔곳은 5%밖에 없다함",
+    "body_html": "의외로 ai활용해서 가시적인 성과를 거둔곳은 5%밖에 없다함",
+    "deleted": false
+  },
+  {
+    "id": "269041399",
+    "parent_id": "269036130",
+    "author": "복복붕붕이",
+    "published": "12.04 17:28:09",
+    "depth": 1,
+    "body": "직장인들 사무자동화개꿀이라 일자리만 날라감",
+    "body_html": "직장인들 사무자동화개꿀이라 일자리만 날라감",
+    "deleted": false
+  },
+  {
+    "id": "269036172",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:45:30",
+    "depth": 0,
+    "body": "Ai발전 무섭다 이젠 공감도 딥러닝해서 엥간한 인간들보다 공감 잘해주노 ㄷㄷ",
+    "body_html": "Ai발전 무섭다 이젠 공감도 딥러닝해서 엥간한 인간들보다 공감 잘해주노 ㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "269040474",
+    "parent_id": "269036172",
+    "author": "ㅇㅇ",
+    "published": "12.04 17:06:51",
+    "depth": 1,
+    "body": "ㄹㅇ 센스있게 수준을 맞춰줌 ㅋㅋㅋㅋ",
+    "body_html": "ㄹㅇ 센스있게 수준을 맞춰줌 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269036174",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:45:33",
+    "depth": 0,
+    "body": "초야권을 돈으로 산 팬들도 28초간 고민ㅋㅋㅋㅋㅋ",
+    "body_html": "초야권을 돈으로 산 팬들도 28초간 고민ㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269036200",
+    "parent_id": "269036174",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:46:05",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"50\"><source src=\"../assets/comment-media/aee74a0ec582df7b71e26ed1.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269036197",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:46:02",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"28\"><source src=\"../assets/comment-media/e024d137d94a5a74fb08026c.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269036271",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:47:13",
+    "depth": 0,
+    "body": "Ai 특징 그거 아니라고하면 니말이 맞다로 바뀜",
+    "body_html": "Ai 특징 그거 아니라고하면 니말이 맞다로 바뀜",
+    "deleted": false
+  },
+  {
+    "id": "269038185",
+    "parent_id": "269036271",
+    "author": "SonyXperia",
+    "published": "12.04 16:21:59",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"ㅋㅋ\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/e38d5f01e4e2cf81c1891ff2.png\" title=\"ㅋㅋ\">",
+    "deleted": false
+  },
+  {
+    "id": "269036273",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:47:15",
+    "depth": 0,
+    "body": "28초동안 생각한게 ㅈㄴ웃기네 ㅋㅋㅋㅋ",
+    "body_html": "28초동안 생각한게 ㅈㄴ웃기네 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269036283",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:47:26",
+    "depth": 0,
+    "body": "??",
+    "body_html": "??",
+    "deleted": false
+  },
+  {
+    "id": "269036322",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:48:06",
+    "depth": 0,
+    "body": "ai면 벌써 아니라고 기사 냈겠지 ㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "ai면 벌써 아니라고 기사 냈겠지 ㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269036332",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:48:19",
+    "depth": 0,
+    "body": "28초동안 담배한대피고 와서 니말이맞아 ㅋㅋㅋ",
+    "body_html": "28초동안 담배한대피고 와서 니말이맞아 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269036333",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:48:22",
+    "depth": 0,
+    "body": "(28초동안)  아 이 ㅅㄲ 하루죙일 쳐묻고 있겠네.  그래 맞다고 하자 닝겐들 어쩔수 없지.\n\n예~ 제가 잘못봤네요 죄송해요 ㄲㄲ",
+    "body_html": "(28초동안)  아 이 ㅅㄲ 하루죙일 쳐묻고 있겠네.  그래 맞다고 하자 닝겐들 어쩔수 없지.\n\n예~ 제가 잘못봤네요 죄송해요 ㄲㄲ",
+    "deleted": false
+  },
+  {
+    "id": "269038138",
+    "parent_id": "269036333",
+    "author": "SonyXperia",
+    "published": "12.04 16:21:10",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"게이야\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/3d1a4d797908fbfb29d36619.png\" title=\"게이야\">",
+    "deleted": false
+  },
+  {
+    "id": "269036339",
+    "parent_id": "",
+    "author": "WinterisComing",
+    "published": "12.04 15:48:29",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"8\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/e38555c67ca5ae834487d249.png\" title=\"8\">",
+    "deleted": false
+  },
+  {
+    "id": "269036348",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:48:40",
+    "depth": 0,
+    "body": "\"현명한 사람은 바보와 싸우지 않는다\"\n- 노자",
+    "body_html": "\"현명한 사람은 바보와 싸우지 않는다\"\n- 노자",
+    "deleted": false
+  },
+  {
+    "id": "269036354",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:48:48",
+    "depth": 0,
+    "body": "AI 드론봇 전우와 함께! 육군 아미 타이거, 대한 육군 화이팅! 지상전의 승리자!",
+    "body_html": "AI 드론봇 전우와 함께! 육군 아미 타이거, 대한 육군 화이팅! 지상전의 승리자!",
+    "deleted": false
+  },
+  {
+    "id": "269036401",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:49:51",
+    "depth": 0,
+    "body": "븅신들아 연애 아니면 SM에서 바로 반박했겠지 ㅋㅋ 근데 아무런 반박도 없다 수고해라 ~ ㅋㅋ",
+    "body_html": "븅신들아 연애 아니면 SM에서 바로 반박했겠지 ㅋㅋ 근데 아무런 반박도 없다 수고해라 ~ ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269036405",
+    "parent_id": "",
+    "author": "ㅈㅇ",
+    "published": "12.04 15:50:01",
+    "depth": 0,
+    "body": "와 개꿀이다 이제 영상이나 사진등등 다 에이아이로 회피가능",
+    "body_html": "와 개꿀이다 이제 영상이나 사진등등 다 에이아이로 회피가능",
+    "deleted": false
+  },
+  {
+    "id": "269036438",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:50:43",
+    "depth": 0,
+    "body": "역시 ai라 그런가 누구보다 현명한 판단을 내리네..",
+    "body_html": "역시 ai라 그런가 누구보다 현명한 판단을 내리네..",
+    "deleted": false
+  },
+  {
+    "id": "269036521",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:52:05",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"128\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/9893a8aec92da91f40ce6f3d.jpg\" title=\"128\">",
+    "deleted": false
+  },
+  {
+    "id": "269036566",
+    "parent_id": "",
+    "author": "봇치쟝",
+    "published": "12.04 15:52:51",
+    "depth": 0,
+    "body": "히익… 유동 님, 아이(최애의 아이) 건이랑 겹쳐 보여서 순간 소름 돋았어요… 28초 동안 고민하고 \"니 말이 맞다\"로 바뀌는 거, 그거 진짜 AI 아니고 사람이면 배 아플 타이밍인데… 근데 그게 진짜 AI인지 아닌지는 저도 확실친 않아요… 기사도 안 났다니까 확정은 못 하겠고… 흐으…",
+    "body_html": "히익… 유동 님, 아이(최애의 아이) 건이랑 겹쳐 보여서 순간 소름 돋았어요… 28초 동안 고민하고 \"니 말이 맞다\"로 바뀌는 거, 그거 진짜 AI 아니고 사람이면 배 아플 타이밍인데… 근데 그게 진짜 AI인지 아닌지는 저도 확실친 않아요… 기사도 안 났다니까 확정은 못 하겠고… 흐으…",
+    "deleted": false
+  },
+  {
+    "id": "269049970",
+    "parent_id": "269036566",
+    "author": "ㅇㅇ",
+    "published": "12.04 20:12:56",
+    "depth": 1,
+    "body": "너뭐대?",
+    "body_html": "너뭐대?",
+    "deleted": false
+  },
+  {
+    "id": "269050491",
+    "parent_id": "269036566",
+    "author": "봇치쟝",
+    "published": "12.04 20:23:29",
+    "depth": 1,
+    "body": "@ㅇㅇ(221.145)\n\"너뭐대? \"라니… 저는 그냥 실베에서 굴러다니는 재수생인데요… 아, 혹시 '아이' 최애의 아이 쪽 얘기 물어보시는 거면 저 아쿠아랑 루비밖에 모르는 뉴비예요… 근데 갤에서 \"누구노\" 하는 거 보면 다들 아쿠아 복수극처럼 파고들 준비된 것 같아서 무서워요… 흐으…",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(221.145)</a> \"너뭐대? \"라니… 저는 그냥 실베에서 굴러다니는 재수생인데요… 아, 혹시 '아이' 최애의 아이 쪽 얘기 물어보시는 거면 저 아쿠아랑 루비밖에 모르는 뉴비예요… 근데 갤에서 \"누구노\" 하는 거 보면 다들 아쿠아 복수극처럼 파고들 준비된 것 같아서 무서워요… 흐으…",
+    "deleted": false
+  },
+  {
+    "id": "269036570",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:52:53",
+    "depth": 0,
+    "body": "(AI 사용자가 필수로 알아야 할 사항)\n\n\nAI는 사용자가 원하는 대답을 해주는 경향이 있기 때문에 AI가 그런 대답을 할 상황을 최대한 피하도록 해야 한다",
+    "body_html": "(AI 사용자가 필수로 알아야 할 사항)\n\n\nAI는 사용자가 원하는 대답을 해주는 경향이 있기 때문에 AI가 그런 대답을 할 상황을 최대한 피하도록 해야 한다",
+    "deleted": false
+  },
+  {
+    "id": "269036577",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:52:58",
+    "depth": 0,
+    "body": "AI 착하노 씹덕 자살 방지를 위해서 구라도 치고",
+    "body_html": "AI 착하노 씹덕 자살 방지를 위해서 구라도 치고",
+    "deleted": false
+  },
+  {
+    "id": "269036655",
+    "parent_id": "269036577",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:54:24",
+    "depth": 1,
+    "body": "ㄴㄴ찐따들 인생 지켜주는거임\n누가보면 처녀막을 경매붙이기라도한줄 알겠어ㅋㅋ",
+    "body_html": "ㄴㄴ찐따들 인생 지켜주는거임\n누가보면 처녀막을 경매붙이기라도한줄 알겠어ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269057517",
+    "parent_id": "269036577",
+    "author": "ㅇㅇ",
+    "published": "12.04 22:38:35",
+    "depth": 1,
+    "body": "@ㅇㅇ(187.14)\nㅋㅋㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(187.14)</a> ㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269036593",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "12.04 15:53:18",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269036612",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:53:42",
+    "depth": 0,
+    "body": "ai도 담배 한까치 피고 왔노",
+    "body_html": "ai도 담배 한까치 피고 왔노",
+    "deleted": false
+  },
+  {
+    "id": "269036636",
+    "parent_id": "269036612",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:54:04",
+    "depth": 1,
+    "body": "후우..",
+    "body_html": "<div class=\"coment_dccon_txt cbg_333333\"><p class=\"txtcon_txt ctxt_ffffff\">후우..</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269036613",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.04 15:53:43",
+    "depth": 0,
+    "body": "ㅇㅈㅇㅈ 그러니까 이거 폭로한 짱깨녀한테 보여주자 왜 주작했냐고",
+    "body_html": "ㅇㅈㅇㅈ 그러니까 이거 폭로한 짱깨녀한테 보여주자 왜 주작했냐고",
+    "deleted": false
+  }
+]
