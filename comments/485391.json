@@ -1,0 +1,582 @@
+[
+  {
+    "id": "269303470",
+    "parent_id": "",
+    "author": "ㅇㅇ1",
+    "published": "12.09 08:51:37",
+    "depth": 0,
+    "body": "NDSR 역시 있었군 근데 fsr1기반이면 없느니 못한건데",
+    "body_html": "NDSR 역시 있었군 근데 fsr1기반이면 없느니 못한건데",
+    "deleted": false
+  },
+  {
+    "id": "269303478",
+    "parent_id": "269303470",
+    "author": "닌붕",
+    "published": "12.09 08:52:49",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"9\"><source src=\"../assets/comment-media/5a71370d9ac1a8498514bfd0.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269303471",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 08:53:29",
+    "depth": 0,
+    "body": "왜 dlss를 냅두고",
+    "body_html": "왜 dlss를 냅두고",
+    "deleted": false
+  },
+  {
+    "id": "269303472",
+    "parent_id": "",
+    "author": "돌르방",
+    "published": "12.09 08:56:12",
+    "depth": 0,
+    "body": "점마가 임의로 갖다 붙인 명칭임 아니면 진짜로 내부에서 쓰는 명칭임",
+    "body_html": "점마가 임의로 갖다 붙인 명칭임 아니면 진짜로 내부에서 쓰는 명칭임",
+    "deleted": false
+  },
+  {
+    "id": "269303473",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 08:57:16",
+    "depth": 0,
+    "body": "제노블x 슻2디션 그래픽 버그 심해서 결국 삼부작은 일반 dlss 쓰지 않았나? 게임이 옛날꺼라 안맞는건지 ndsr이 문제인건지",
+    "body_html": "제노블x 슻2디션 그래픽 버그 심해서 결국 삼부작은 일반 dlss 쓰지 않았나? 게임이 옛날꺼라 안맞는건지 ndsr이 문제인건지",
+    "deleted": false
+  },
+  {
+    "id": "269303479",
+    "parent_id": "269303473",
+    "author": "돌르방",
+    "published": "12.09 08:59:29",
+    "depth": 1,
+    "body": "이번에 디파에서 나온 분석 보면 혼용해서 쓰는 거 같음. 720p -> 1080p에서 dlss 한 번, 1080p->4K에서 NDSR 한번.",
+    "body_html": "이번에 디파에서 나온 분석 보면 혼용해서 쓰는 거 같음. 720p -&gt; 1080p에서 dlss 한 번, 1080p-&gt;4K에서 NDSR 한번.",
+    "deleted": false
+  },
+  {
+    "id": "269303474",
+    "parent_id": "",
+    "author": "ㅇㅇ2",
+    "published": "12.09 09:01:35",
+    "depth": 0,
+    "body": "가만보면 dlss4까진 fsr이랑 큰차이도 없는데 둘 다 안써본 사람들이 fsr 썼다고 하면 경기를 일으키는게 신기함 어차피 엔비디아가 못쓰게 하면 fsr기반이든 뭐든 써야한다구",
+    "body_html": "가만보면 dlss4까진 fsr이랑 큰차이도 없는데 둘 다 안써본 사람들이 fsr 썼다고 하면 경기를 일으키는게 신기함 어차피 엔비디아가 못쓰게 하면 fsr기반이든 뭐든 써야한다구",
+    "deleted": false
+  },
+  {
+    "id": "269303480",
+    "parent_id": "269303474",
+    "author": "돌르방",
+    "published": "12.09 09:06:21",
+    "depth": 1,
+    "body": "차이...가 없을수가 없는데\n\nfsr4에서 장족의 발전을 이루긴 했지만 여전히 dlss 4에 비하면 밀리고\n\n스위치와 대부분 범용 기기들이 사용하는 3버전대는 걍 dlss 압살임",
+    "body_html": "차이...가 없을수가 없는데\n\nfsr4에서 장족의 발전을 이루긴 했지만 여전히 dlss 4에 비하면 밀리고\n\n스위치와 대부분 범용 기기들이 사용하는 3버전대는 걍 dlss 압살임",
+    "deleted": false
+  },
+  {
+    "id": "269303481",
+    "parent_id": "269303474",
+    "author": "ㅇㅇ2",
+    "published": "12.09 09:13:54",
+    "depth": 1,
+    "body": "@돌르방\n4 전까진 aaa 겜마다 dlss랑 fsr 권장하는게 달랐는데? 그리고 4전 이야기를 하잖아 지금이야 풀rt박고 최신 dlss쓰는게 압살이긴 하지만 엔비디아가 못쓰게 하면 어쩔수가 없는건데 그런걸로 꿍시렁대는게 이해가 안돼서 그럼",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@돌르방</a> 4 전까진 aaa 겜마다 dlss랑 fsr 권장하는게 달랐는데? 그리고 4전 이야기를 하잖아 지금이야 풀rt박고 최신 dlss쓰는게 압살이긴 하지만 엔비디아가 못쓰게 하면 어쩔수가 없는건데 그런걸로 꿍시렁대는게 이해가 안돼서 그럼",
+    "deleted": false
+  },
+  {
+    "id": "269303482",
+    "parent_id": "269303474",
+    "author": "ㅇㅇ",
+    "published": "12.09 09:17:52",
+    "depth": 1,
+    "body": "먼소리야 dlss3시절에도 업스케일 성능 dlss가 압도적이라고 존나 쳐빨리고있었는데 fsr4가 꽤 좋아진거지",
+    "body_html": "먼소리야 dlss3시절에도 업스케일 성능 dlss가 압도적이라고 존나 쳐빨리고있었는데 fsr4가 꽤 좋아진거지",
+    "deleted": false
+  },
+  {
+    "id": "269303483",
+    "parent_id": "269303474",
+    "author": "ㅇㅇ2",
+    "published": "12.09 09:23:40",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.226)\n그렇게 압도적이지 않았는데? 생각보다 fsr 버전업이 빨라서 fsr4가 나온후에 dlss4가 나온거고 fsr이 초기에 쓰레기니까 그런소리 나오고 주목 못받은거라 그때 듣기만 한 사람들이 잘못아는거임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.226)</a> 그렇게 압도적이지 않았는데? 생각보다 fsr 버전업이 빨라서 fsr4가 나온후에 dlss4가 나온거고 fsr이 초기에 쓰레기니까 그런소리 나오고 주목 못받은거라 그때 듣기만 한 사람들이 잘못아는거임",
+    "deleted": false
+  },
+  {
+    "id": "269303484",
+    "parent_id": "269303474",
+    "author": "세계연오위원회",
+    "published": "12.09 09:25:40",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.226)\ndlss 초기엔 fsr보다 후달린다고 욕많이먹은걸로 기억하는데",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.226)</a> dlss 초기엔 fsr보다 후달린다고 욕많이먹은걸로 기억하는데",
+    "deleted": false
+  },
+  {
+    "id": "269303485",
+    "parent_id": "269303474",
+    "author": "ㅇㅇ2",
+    "published": "12.09 09:26:54",
+    "depth": 1,
+    "body": "@세계연오위원회\n의외로 생각보다 엄대엄 타이밍이 존재하긴 했음 dlss4전까진 한쪽이 엄청 월등하진 않았다",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@세계연오위원회</a> 의외로 생각보다 엄대엄 타이밍이 존재하긴 했음 dlss4전까진 한쪽이 엄청 월등하진 않았다",
+    "deleted": false
+  },
+  {
+    "id": "269303486",
+    "parent_id": "269303474",
+    "author": "ㅇㅇ1",
+    "published": "12.09 09:38:33",
+    "depth": 1,
+    "body": "Fsr 4이전엔 AI코어 안써서 인텔보다 좆구린거 맞음 ㅇㅇ",
+    "body_html": "Fsr 4이전엔 AI코어 안써서 인텔보다 좆구린거 맞음 ㅇㅇ",
+    "deleted": false
+  },
+  {
+    "id": "269303487",
+    "parent_id": "269303474",
+    "author": "ㅇㅇ1",
+    "published": "12.09 09:42:09",
+    "depth": 1,
+    "body": "4이전이니까 dlss가 압승이고 4이후에서야 fsr이 비비는거지 ㅉㅉ",
+    "body_html": "4이전이니까 dlss가 압승이고 4이후에서야 fsr이 비비는거지 ㅉㅉ",
+    "deleted": false
+  },
+  {
+    "id": "269303490",
+    "parent_id": "269303474",
+    "author": "ㅇㅇ",
+    "published": "12.09 10:31:36",
+    "depth": 1,
+    "body": "경기 일으킬 정도는 아니지만 dlss만 못한건 맞음\n4전에는 훨씬 차이가 컸고 솔직히 저때 fsr 체감이 진짜 좆병신같았음 그나마 둘다 4 나온 이후에 쓸만해졌다 소리가 나오는거지",
+    "body_html": "경기 일으킬 정도는 아니지만 dlss만 못한건 맞음\n4전에는 훨씬 차이가 컸고 솔직히 저때 fsr 체감이 진짜 좆병신같았음 그나마 둘다 4 나온 이후에 쓸만해졌다 소리가 나오는거지",
+    "deleted": false
+  },
+  {
+    "id": "269303977",
+    "parent_id": "269303474",
+    "author": "ㅇㅇ",
+    "published": "12.09 10:45:26",
+    "depth": 1,
+    "body": "@ㅇㅇ2(61.82)\nDLSS4는 작년 초에 나왔고 FSR4는 최초적용이 작년 여름인데 뭔 FSR4가 나오고 DLSS4가 나와 병신련아 그나마 나온것도 FSR4는 쓸수있는 글카도 한정돼서 실제로 쓰는 체감자체가 훨씬 적었는데 뭔 개헛소리를 쳐하고 있냐",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ2(61.82)</a> DLSS4는 작년 초에 나왔고 FSR4는 최초적용이 작년 여름인데 뭔 FSR4가 나오고 DLSS4가 나와 병신련아 그나마 나온것도 FSR4는 쓸수있는 글카도 한정돼서 실제로 쓰는 체감자체가 훨씬 적었는데 뭔 개헛소리를 쳐하고 있냐",
+    "deleted": false
+  },
+  {
+    "id": "269304272",
+    "parent_id": "269303474",
+    "author": "ㅇㅇ",
+    "published": "12.09 10:52:03",
+    "depth": 1,
+    "body": "그리고 애초에 본문의 업스케일러는 fsr1 수준이라니까 말나오는건데 내용파악도 못하고 자폐아처럼 fsr좋은데 이지랄로 지 하고 싶은 말만 쳐하면서 염병떨고있노 한심한 새끼",
+    "body_html": "그리고 애초에 본문의 업스케일러는 fsr1 수준이라니까 말나오는건데 내용파악도 못하고 자폐아처럼 fsr좋은데 이지랄로 지 하고 싶은 말만 쳐하면서 염병떨고있노 한심한 새끼",
+    "deleted": false
+  },
+  {
+    "id": "269303475",
+    "parent_id": "",
+    "author": "세계연오위원회",
+    "published": "12.09 09:24:54",
+    "depth": 0,
+    "body": "Nintendo DS Rite ㅋㅋ",
+    "body_html": "Nintendo DS Rite ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269303476",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 09:44:32",
+    "depth": 0,
+    "body": "제노크 찐빠난거 언제 고쳐주냐",
+    "body_html": "제노크 찐빠난거 언제 고쳐주냐",
+    "deleted": false
+  },
+  {
+    "id": "269303488",
+    "parent_id": "269303476",
+    "author": "킹똘",
+    "published": "12.09 09:47:22",
+    "depth": 1,
+    "body": "이것땜에 사놓고 하지도 못하고 있음ㅋㅋ  - dc App",
+    "body_html": "이것땜에 사놓고 하지도 못하고 있음ㅋㅋ  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269303477",
+    "parent_id": "",
+    "author": "젤스퍼거",
+    "published": "12.09 09:49:05",
+    "depth": 0,
+    "body": "걍 dlss나 쓰지 쓸데없이 삽질을 하고 앉았노",
+    "body_html": "걍 dlss나 쓰지 쓸데없이 삽질을 하고 앉았노",
+    "deleted": false
+  },
+  {
+    "id": "269303489",
+    "parent_id": "269303477",
+    "author": "ㅇㅇ",
+    "published": "12.09 10:12:35",
+    "depth": 1,
+    "body": "회사내에서 공용으로 쓸 기술 개발이 삽질은 아니지",
+    "body_html": "회사내에서 공용으로 쓸 기술 개발이 삽질은 아니지",
+    "deleted": false
+  },
+  {
+    "id": "269304466",
+    "parent_id": "269303477",
+    "author": "ㅇㅇ",
+    "published": "12.09 10:56:22",
+    "depth": 1,
+    "body": "일본 게임회사들 로열티 안주려고 죄다 자체엔진 만들더라 - dc App",
+    "body_html": "일본 게임회사들 로열티 안주려고 죄다 자체엔진 만들더라 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269303546",
+    "parent_id": "",
+    "author": "제변소",
+    "published": "12.09 10:37:44",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"33\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/1c589646f101833423fb71c2.png\" title=\"33\">",
+    "deleted": false
+  },
+  {
+    "id": "269304294",
+    "parent_id": "269303546",
+    "author": "ㅇㅇ",
+    "published": "12.09 10:52:40",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"3\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/cc9c466e5939e368a745f5b3.png\" title=\"3\">",
+    "deleted": false
+  },
+  {
+    "id": "269303548",
+    "parent_id": "",
+    "author": "제변소",
+    "published": "12.09 10:37:46",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"34\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/377b41d456d730dbe23c9901.png\" title=\"34\">",
+    "deleted": false
+  },
+  {
+    "id": "269304089",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 10:47:52",
+    "depth": 0,
+    "body": "그러니까 고전게임들 다시 우려먹겠다?",
+    "body_html": "그러니까 고전게임들 다시 우려먹겠다?",
+    "deleted": false
+  },
+  {
+    "id": "269304094",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 10:48:02",
+    "depth": 0,
+    "body": "이딴 개병신 게임기가 100만원 근접한다는게 말이됨? ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 용량도 뭔 개쥐좆만한데 죄다 키카드 쳐넣어서 서드파티 게임하나 하려면 겜 다지워야함 스트리밍을 지원하는것도 아니고 시발ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "이딴 개병신 게임기가 100만원 근접한다는게 말이됨? ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 용량도 뭔 개쥐좆만한데 죄다 키카드 쳐넣어서 서드파티 게임하나 하려면 겜 다지워야함 스트리밍을 지원하는것도 아니고 시발ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269305071",
+    "parent_id": "269304094",
+    "author": "ㅇㅇ",
+    "published": "12.09 11:10:36",
+    "depth": 1,
+    "body": "어떤 병신이 이걸 백만원주고 삼? 할인때 사면 70언더인데",
+    "body_html": "어떤 병신이 이걸 백만원주고 삼? 할인때 사면 70언더인데",
+    "deleted": false
+  },
+  {
+    "id": "269307741",
+    "parent_id": "269304094",
+    "author": "ㅇㅇ",
+    "published": "12.09 11:56:37",
+    "depth": 1,
+    "body": "@ㅇㅇ(121.174)\n70은 정상이냐 병신아 ㅋㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(121.174)</a> 70은 정상이냐 병신아 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269308038",
+    "parent_id": "269304094",
+    "author": "ㅁㅌ.",
+    "published": "12.09 12:02:16",
+    "depth": 1,
+    "body": "@ㅇㅇ(121.174)\n정가 80에 혼자 게임 하나에 10만원쳐받는걸 쉴드치는거 보면 닌스퍼거는 진짜 대단함 \n당장 스위치 이전까지만해도 한국시장 그냥 버려서 정발조차 안하던 새끼들인데 ㅋㅋㅋㅋ 한글화 안해도 참고하라는 저능아새끼들 답노",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(121.174)</a> 정가 80에 혼자 게임 하나에 10만원쳐받는걸 쉴드치는거 보면 닌스퍼거는 진짜 대단함 \n당장 스위치 이전까지만해도 한국시장 그냥 버려서 정발조차 안하던 새끼들인데 ㅋㅋㅋㅋ 한글화 안해도 참고하라는 저능아새끼들 답노",
+    "deleted": false
+  },
+  {
+    "id": "269313734",
+    "parent_id": "269304094",
+    "author": "ㅇㅇ",
+    "published": "12.09 13:42:59",
+    "depth": 1,
+    "body": "@ㅁㅌ.\n다른 umpc 가격좀 보고와 그리고 게임은 이제 그냥 10만원 시대가 열린건데 뭐 때문에 화가난거임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅁㅌ.</a> 다른 umpc 가격좀 보고와 그리고 게임은 이제 그냥 10만원 시대가 열린건데 뭐 때문에 화가난거임",
+    "deleted": false
+  },
+  {
+    "id": "269319380",
+    "parent_id": "269304094",
+    "author": "ㅁㅌ.",
+    "published": "12.09 15:34:27",
+    "depth": 1,
+    "body": "@ㅇㅇ(124.57)\n스위치가 UMPC성능의 반은됨? 뭔 미친소리노 ㅋㅋㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(124.57)</a> 스위치가 UMPC성능의 반은됨? 뭔 미친소리노 ㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269322009",
+    "parent_id": "269304094",
+    "author": "ㅇㅇ",
+    "published": "12.09 16:25:48",
+    "depth": 1,
+    "body": "스위치2 65만원 시절에 잘나온거 맞음 무게도 그렇지만 하이브리드 기믹도 꽤 알뜰하게 쓰이고 무엇보다 온갖 게임사에서 팔려면 강제로 최적화를 해야하기때문에 나름 쾌적하게 할 수 있는게 제일 큼 umpc는 그런거 없더라",
+    "body_html": "스위치2 65만원 시절에 잘나온거 맞음 무게도 그렇지만 하이브리드 기믹도 꽤 알뜰하게 쓰이고 무엇보다 온갖 게임사에서 팔려면 강제로 최적화를 해야하기때문에 나름 쾌적하게 할 수 있는게 제일 큼 umpc는 그런거 없더라",
+    "deleted": false
+  },
+  {
+    "id": "269329889",
+    "parent_id": "269304094",
+    "author": "ㅇㅇ",
+    "published": "12.09 18:40:45",
+    "depth": 1,
+    "body": "@ㅇㅇ(124.57)\n이게 umpc냐 씨발아 성능 개쓰레기니까 욕 계속 먹는거지 독점게임 인질잡고 쓰레기기기 쳐파는데",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(124.57)</a> 이게 umpc냐 씨발아 성능 개쓰레기니까 욕 계속 먹는거지 독점게임 인질잡고 쓰레기기기 쳐파는데",
+    "deleted": false
+  },
+  {
+    "id": "269304140",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 10:49:11",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"1\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b66658934d60448212960692.png\" title=\"1\">",
+    "deleted": false
+  },
+  {
+    "id": "269304328",
+    "parent_id": "269304140",
+    "author": "제변소",
+    "published": "12.09 10:53:26",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"15\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/a36927af6c8f0f073d11292a.png\" title=\"15\">",
+    "deleted": false
+  },
+  {
+    "id": "269304166",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 10:49:57",
+    "depth": 0,
+    "body": "1060도 안되는 기기 가지고 fsr이니 dlss 니 운운하는거 안 민망하신가요 여기 분들은",
+    "body_html": "1060도 안되는 기기 가지고 fsr이니 dlss 니 운운하는거 안 민망하신가요 여기 분들은",
+    "deleted": false
+  },
+  {
+    "id": "269304268",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "12.09 10:52:02",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269304281",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 10:52:17",
+    "depth": 0,
+    "body": "dlss 냅두고 똥쓰레기 같은거 써먹네 이럴거면 엔비디아칩 왜 씀 ㅋㅋㅋ",
+    "body_html": "dlss 냅두고 똥쓰레기 같은거 써먹네 이럴거면 엔비디아칩 왜 씀 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269304283",
+    "parent_id": "",
+    "author": "엔갤러",
+    "published": "12.09 10:52:18",
+    "depth": 0,
+    "body": "닌스퍼거 새끼들 뭐라는건지 아는사람?",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">닌스퍼거 새끼들 뭐라는건지 아는사람?</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269304622",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 11:00:34",
+    "depth": 0,
+    "body": "언젠가\n노비디아칩을 안쓰게되니까",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">언젠가<br>노비디아칩을 안쓰게되니까</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269305380",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 11:15:35",
+    "depth": 0,
+    "body": "엔비디아 칩 쓰는데 왜 이지꺼리를 함",
+    "body_html": "엔비디아 칩 쓰는데 왜 이지꺼리를 함",
+    "deleted": false
+  },
+  {
+    "id": "269306248",
+    "parent_id": "",
+    "author": "봇치쟝",
+    "published": "12.09 11:29:54",
+    "depth": 0,
+    "body": "히익… 닌붕 님, NDSR이라니 이름부터 뭔가 새로 만든 티가 나네요… 스위치2 퍼스트겜에 자체 업스케일러 넣었다는 건데 공간 기반이면 FSR1 계열이랑 비슷한 결일 거 같아요… 근데 엔비디아 칩 달고 왜 DLSS를 안 쓰는지는 저도 잘 모르겠어요… 테이블에 게임 목록 쭉 있는 거 보니까 지원 타이틀은 은근 챙겨둔 모양인데… 흐으…",
+    "body_html": "히익… 닌붕 님, NDSR이라니 이름부터 뭔가 새로 만든 티가 나네요… 스위치2 퍼스트겜에 자체 업스케일러 넣었다는 건데 공간 기반이면 FSR1 계열이랑 비슷한 결일 거 같아요… 근데 엔비디아 칩 달고 왜 DLSS를 안 쓰는지는 저도 잘 모르겠어요… 테이블에 게임 목록 쭉 있는 거 보니까 지원 타이틀은 은근 챙겨둔 모양인데… 흐으…",
+    "deleted": false
+  },
+  {
+    "id": "269307232",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 11:47:24",
+    "depth": 0,
+    "body": "pssr amd관계처럼 사실상 엔비디아 기술 아님?",
+    "body_html": "pssr amd관계처럼 사실상 엔비디아 기술 아님?",
+    "deleted": false
+  },
+  {
+    "id": "269308695",
+    "parent_id": "",
+    "author": "SonyXperia",
+    "published": "12.09 12:14:44",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"팩트\"><source src=\"../assets/comment-media/dafc88de87b4c1da06dfa029.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"팩트\"><source src=\"../assets/comment-media/20c1d41c31e262a90769b407.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269308710",
+    "parent_id": "269308695",
+    "author": "SonyXperia",
+    "published": "12.09 12:15:08",
+    "depth": 1,
+    "body": "윈드웨이브 그래픽 내가 지켜보겠어  - dc App",
+    "body_html": "윈드웨이브 그래픽 내가 지켜보겠어  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269311359",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 13:01:58",
+    "depth": 0,
+    "body": "dlss 안쓰는 이유는 뻔하지\n거기에다 데이터 주고 싶지 않아서",
+    "body_html": "dlss 안쓰는 이유는 뻔하지\n거기에다 데이터 주고 싶지 않아서",
+    "deleted": false
+  },
+  {
+    "id": "269313034",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 13:31:24",
+    "depth": 0,
+    "body": "dlss 안쓰는 이유는 스위치 텐서코어가 워낙 좆망이라\ndlss 쓰면 성능손실이 너무 크기 때문임\ndlss 썼을때 스위치2 실제 해상도가 640 * 360p임",
+    "body_html": "dlss 안쓰는 이유는 스위치 텐서코어가 워낙 좆망이라\ndlss 쓰면 성능손실이 너무 크기 때문임\ndlss 썼을때 스위치2 실제 해상도가 640 * 360p임",
+    "deleted": false
+  },
+  {
+    "id": "269315523",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 14:18:13",
+    "depth": 0,
+    "body": "저래도 쁘띠플래닛한테는 기술력으로도 밀리네",
+    "body_html": "저래도 쁘띠플래닛한테는 기술력으로도 밀리네",
+    "deleted": false
+  },
+  {
+    "id": "269316302",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 14:33:58",
+    "depth": 0,
+    "body": "FSR은 3까지도 개병신이고 4 와서야 사람됐는데 3도 아니고 1 기반???",
+    "body_html": "FSR은 3까지도 개병신이고 4 와서야 사람됐는데 3도 아니고 1 기반???",
+    "deleted": false
+  },
+  {
+    "id": "269321798",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 16:21:41",
+    "depth": 0,
+    "body": "스위치 테그라칩 쓰는거 아닌가 왜 dlss 개조안하고 병신같은 기술쓰겠다는거임",
+    "body_html": "스위치 테그라칩 쓰는거 아닌가 왜 dlss 개조안하고 병신같은 기술쓰겠다는거임",
+    "deleted": false
+  },
+  {
+    "id": "269330121",
+    "parent_id": "269321798",
+    "author": "ㅇㅇ",
+    "published": "12.09 18:45:24",
+    "depth": 1,
+    "body": "사양이 셈 공짜가 아니다 업스케일은",
+    "body_html": "사양이 셈 공짜가 아니다 업스케일은",
+    "deleted": false
+  },
+  {
+    "id": "269330107",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.09 18:45:06",
+    "depth": 0,
+    "body": "공간 업스케일은 지들껄 쓰든 남의껄 쓰든 아무 상관없다 병신이라서",
+    "body_html": "공간 업스케일은 지들껄 쓰든 남의껄 쓰든 아무 상관없다 병신이라서",
+    "deleted": false
+  },
+  {
+    "id": "269346279",
+    "parent_id": "",
+    "author": "환란 전 교회 휴거",
+    "published": "12.09 23:58:01",
+    "depth": 0,
+    "body": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "body_html": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "deleted": false
+  },
+  {
+    "id": "269347038",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.10 00:12:44",
+    "depth": 0,
+    "body": "N)A)VE)R  카)페 ) 사유.  카)카오      c)af)eb)uy    )빼   고 친구 추가 주쎄용",
+    "body_html": "N)A)VE)R  카)페 ) 사유.  카)카오      c)af)eb)uy    )빼   고 친구 추가 주쎄용",
+    "deleted": false
+  },
+  {
+    "id": "269348631",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.10 00:52:08",
+    "depth": 0,
+    "body": "N A V E ．R CA F ． E ．전부사요.  카．카．오      c．af．eb．uy    ．빼   고 문의",
+    "body_html": "N A V E ．R CA F ． E ．전부사요.  카．카．오      c．af．eb．uy    ．빼   고 문의",
+    "deleted": false
+  }
+]
