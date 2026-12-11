@@ -1,0 +1,522 @@
+[
+  {
+    "id": "269419462",
+    "parent_id": "",
+    "author": "ㅇㅇ1",
+    "published": "12.11 03:13:12",
+    "depth": 0,
+    "body": "저거 니가 만든거임? 툴은 뭐 씀? 온리 바이브코딩은 아닐거아냐",
+    "body_html": "저거 니가 만든거임? 툴은 뭐 씀? 온리 바이브코딩은 아닐거아냐",
+    "deleted": false
+  },
+  {
+    "id": "269419464",
+    "parent_id": "269419462",
+    "author": "ㅇㅇ",
+    "published": "12.11 03:14:50",
+    "depth": 1,
+    "body": "스팀게임 예비군 검색 ㄱㄱ\n저기서 게임 내부 파일 사용해서 짐승 탑승기능이랑 헬기 탑승 기능 구현한 거임\n(원래는 보스몬스터나 적으로만 나오는 애들임)",
+    "body_html": "스팀게임 예비군 검색 ㄱㄱ\n저기서 게임 내부 파일 사용해서 짐승 탑승기능이랑 헬기 탑승 기능 구현한 거임\n(원래는 보스몬스터나 적으로만 나오는 애들임)",
+    "deleted": false
+  },
+  {
+    "id": "269419465",
+    "parent_id": "269419462",
+    "author": "ㅇㅇ",
+    "published": "12.11 03:15:09",
+    "depth": 1,
+    "body": "스팀게임 원작은 따로 있고 내가 한 건 순도 100% 바이브코딩임",
+    "body_html": "스팀게임 원작은 따로 있고 내가 한 건 순도 100% 바이브코딩임",
+    "deleted": false
+  },
+  {
+    "id": "269419466",
+    "parent_id": "269419462",
+    "author": "ㅇㅇ1",
+    "published": "12.11 03:18:28",
+    "depth": 1,
+    "body": "@ㅇㅇ\n온리 클로드로만? 페이블이나 오푸스인건가 .. 언리얼이나 블렌더 하나 없이 게임 안에 바로 그 모델 넣어 리깅+ 움직임 까지 다 했다구?? ㄷㄷ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 온리 클로드로만? 페이블이나 오푸스인건가 .. 언리얼이나 블렌더 하나 없이 게임 안에 바로 그 모델 넣어 리깅+ 움직임 까지 다 했다구?? ㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "269419467",
+    "parent_id": "269419462",
+    "author": "ㅇㅇ1",
+    "published": "12.11 03:19:26",
+    "depth": 1,
+    "body": "@ㅇㅇ\n내 취미도 게리모드라는 게임 안에서 10년 전 부터 좋아하는 애니나 개쩌는 이펙트나 게임모드 내가 만들어서 혼자 노는거 ㅈㄴ 좋아했는데 난 저정도로 안되던데",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 내 취미도 게리모드라는 게임 안에서 10년 전 부터 좋아하는 애니나 개쩌는 이펙트나 게임모드 내가 만들어서 혼자 노는거 ㅈㄴ 좋아했는데 난 저정도로 안되던데",
+    "deleted": false
+  },
+  {
+    "id": "269419468",
+    "parent_id": "269419462",
+    "author": "ㅇㅇ",
+    "published": "12.11 03:23:36",
+    "depth": 1,
+    "body": "@ㅇㅇ1(180.67)\nㄴㄴ 지피티로 함",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ1(180.67)</a> ㄴㄴ 지피티로 함",
+    "deleted": false
+  },
+  {
+    "id": "269419469",
+    "parent_id": "269419462",
+    "author": "ㅇㅇ1",
+    "published": "12.11 03:24:44",
+    "depth": 1,
+    "body": "@ㅇㅇ\n코덱스로..? 아아 블렌더 키고 모델링에 리깅에 텍스쳐링에 게임파일로 불러와서 동작 이벤트들에 하는데도 퀄 개구려서 결국 혼자 만지게 되던데 ㅠ 어케 했냐?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 코덱스로..? 아아 블렌더 키고 모델링에 리깅에 텍스쳐링에 게임파일로 불러와서 동작 이벤트들에 하는데도 퀄 개구려서 결국 혼자 만지게 되던데 ㅠ 어케 했냐?",
+    "deleted": false
+  },
+  {
+    "id": "269419470",
+    "parent_id": "269419462",
+    "author": "ㅇㅇ",
+    "published": "12.11 03:31:15",
+    "depth": 1,
+    "body": "@ㅇㅇ1(180.67)\n어...무에서 유를 창조한 건 많이 없고\n저 고라니나 멧돼지, 헬기 움직임 자체는 다 이미 구현되어있던 거임. (보스몹으로)\n상체도 기존 서있는 상태 동작 그대로 따온 거고\n이제 탑승시 이동속도는 얼마 누구랑 부딪히면 얼마만큼의 데미지 이정도만 설정함\n하체 기마자세(안움직임)만 따로 만든건데 이건 바이브코딩 정도로 가능하고",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ1(180.67)</a> 어...무에서 유를 창조한 건 많이 없고\n저 고라니나 멧돼지, 헬기 움직임 자체는 다 이미 구현되어있던 거임. (보스몹으로)\n상체도 기존 서있는 상태 동작 그대로 따온 거고\n이제 탑승시 이동속도는 얼마 누구랑 부딪히면 얼마만큼의 데미지 이정도만 설정함\n하체 기마자세(안움직임)만 따로 만든건데 이건 바이브코딩 정도로 가능하고",
+    "deleted": false
+  },
+  {
+    "id": "269419463",
+    "parent_id": "",
+    "author": "시뱀",
+    "published": "12.11 03:41:44",
+    "depth": 0,
+    "body": "이거 김계란이 하는거 봄 ㅇㅇ 돈 좀 벌음?",
+    "body_html": "이거 김계란이 하는거 봄 ㅇㅇ 돈 좀 벌음?",
+    "deleted": false
+  },
+  {
+    "id": "269419471",
+    "parent_id": "269419463",
+    "author": "ㅇㅇ",
+    "published": "12.11 03:42:36",
+    "depth": 1,
+    "body": "내가 돈을 왜 범",
+    "body_html": "내가 돈을 왜 범",
+    "deleted": false
+  },
+  {
+    "id": "269419472",
+    "parent_id": "269419463",
+    "author": "시뱀",
+    "published": "12.11 03:43:45",
+    "depth": 1,
+    "body": "아 니꺼 게임 아니라 패치한거? 오키도키",
+    "body_html": "아 니꺼 게임 아니라 패치한거? 오키도키",
+    "deleted": false
+  },
+  {
+    "id": "269419535",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:03:41",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"정색\"><source src=\"../assets/comment-media/06e443fa6e31a624cb061f9f.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269419560",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:04:45",
+    "depth": 0,
+    "body": "저거 추가한다고 뭔 팀단위로 며칠씩이 걸려 븅신새끼야",
+    "body_html": "저거 추가한다고 뭔 팀단위로 며칠씩이 걸려 븅신새끼야",
+    "deleted": false
+  },
+  {
+    "id": "269419636",
+    "parent_id": "269419560",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:07:20",
+    "depth": 1,
+    "body": "표독한 거 보니 얼굴 존나 못생겼을듯",
+    "body_html": "표독한 거 보니 얼굴 존나 못생겼을듯",
+    "deleted": false
+  },
+  {
+    "id": "269419668",
+    "parent_id": "269419560",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:08:23",
+    "depth": 1,
+    "body": "@ㅇㅇ(220.84)\n할 말 없으니 로갓하고 인신공격 병신 특갤러새끼 ㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(220.84)</a> 할 말 없으니 로갓하고 인신공격 병신 특갤러새끼 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269419696",
+    "parent_id": "269419560",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:09:28",
+    "depth": 1,
+    "body": "@ㅇㅇ\n인신공격은 니가 먼저 하지 않았니",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 인신공격은 니가 먼저 하지 않았니",
+    "deleted": false
+  },
+  {
+    "id": "269419789",
+    "parent_id": "269419560",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:12:45",
+    "depth": 1,
+    "body": "@ㅇㅇ\n아줌마 그날임? 왜 이리 표독함",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 아줌마 그날임? 왜 이리 표독함",
+    "deleted": false
+  },
+  {
+    "id": "269419816",
+    "parent_id": "269419560",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:14:09",
+    "depth": 1,
+    "body": "@ㅇㅇ\n아줌마",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 아줌마",
+    "deleted": false
+  },
+  {
+    "id": "269419837",
+    "parent_id": "269419560",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:15:04",
+    "depth": 1,
+    "body": "기존 코딩: 변수명 하나 틀렸다고? 바로 오류발생. ; 하나 빼먹었다고? 좆될게. 동작이 생각대로 안돼서 고쳐야돼? 밤샐게",
+    "body_html": "기존 코딩: 변수명 하나 틀렸다고? 바로 오류발생. ; 하나 빼먹었다고? 좆될게. 동작이 생각대로 안돼서 고쳐야돼? 밤샐게",
+    "deleted": false
+  },
+  {
+    "id": "269421650",
+    "parent_id": "269419560",
+    "author": "ㅇㅇ",
+    "published": "12.11 05:43:14",
+    "depth": 1,
+    "body": "얘말이 맞지 언리얼에서 에셋 공공재인걸로 하면 혼자서 몇시간 컷인데ㅋㅋㅋㅋㅋㅋ",
+    "body_html": "얘말이 맞지 언리얼에서 에셋 공공재인걸로 하면 혼자서 몇시간 컷인데ㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269431435",
+    "parent_id": "269419560",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:33:04",
+    "depth": 1,
+    "body": "@ㅇㅇ\n걍 내 소신발언인데 2030이 유달리존나징징이가 많은거같아\nhttps://m.dcinside.com/board/democraticpolitics/569007\n집값 올라서 살수가없다는 새끼들 특\nhttps://m.dcinside.com/board/democraticpolitics/569103",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 걍 내 소신발언인데 2030이 유달리존나징징이가 많은거같아\n<a href=\"https://m.dcinside.com/board/democraticpolitics/569007\" rel=\"noopener noreferrer\">https://m.dcinside.com/board/democraticpolitics/569007</a>\n\n집값 올라서 살수가없다는 새끼들 특\n<a href=\"https://m.dcinside.com/board/democraticpolitics/569103\" rel=\"noopener noreferrer\">https://m.dcinside.com/board/democraticpolitics/569103</a>",
+    "deleted": false
+  },
+  {
+    "id": "269419592",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:06:00",
+    "depth": 0,
+    "body": "특~갤",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">특~갤</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269419715",
+    "parent_id": "",
+    "author": "Adriel",
+    "published": "12.11 04:09:55",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"침착함\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/f7842aefb507df68e6c1ddfb.png\" title=\"침착함\">",
+    "deleted": false
+  },
+  {
+    "id": "269419773",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:12:05",
+    "depth": 0,
+    "body": "병신들이 왜이리 꼬이나 했더니 누가 실베에 버렸냐ㅠㅠ",
+    "body_html": "병신들이 왜이리 꼬이나 했더니 누가 실베에 버렸냐ㅠㅠ",
+    "deleted": false
+  },
+  {
+    "id": "269420906",
+    "parent_id": "269419773",
+    "author": "ㅇㅇ",
+    "published": "12.11 05:09:42",
+    "depth": 1,
+    "body": "삭제후 다시 올리면 간단히 해결된다.",
+    "body_html": "삭제후 다시 올리면 간단히 해결된다.",
+    "deleted": false
+  },
+  {
+    "id": "269424654",
+    "parent_id": "269419773",
+    "author": "ㅇㅇ",
+    "published": "12.11 07:54:11",
+    "depth": 1,
+    "body": "특이점갤을가며",
+    "body_html": "특이점갤을가며",
+    "deleted": false
+  },
+  {
+    "id": "269419845",
+    "parent_id": "",
+    "author": "ㄷㄷ",
+    "published": "12.11 04:15:22",
+    "depth": 0,
+    "body": "스팀에서 이런거나 하는 저능아들이 전문직 따잇 노래를 부르는구나 애미 불타는건모르고",
+    "body_html": "스팀에서 이런거나 하는 저능아들이 전문직 따잇 노래를 부르는구나 애미 불타는건모르고",
+    "deleted": false
+  },
+  {
+    "id": "269419846",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:15:25",
+    "depth": 0,
+    "body": "병신새끼ㅉㅉ",
+    "body_html": "병신새끼ㅉㅉ",
+    "deleted": false
+  },
+  {
+    "id": "269419907",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "12.11 04:16:46",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269419989",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:22:12",
+    "depth": 0,
+    "body": "애초에 원본겜부터 ai겜 아니냐",
+    "body_html": "애초에 원본겜부터 ai겜 아니냐",
+    "deleted": false
+  },
+  {
+    "id": "269420025",
+    "parent_id": "269419989",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:24:26",
+    "depth": 1,
+    "body": "원작자가 모델링 관련해서 진지하게 공부한 거 보면 완전 ai로만 만든 건 아님 도움은 좀 받았을지 몰라도.\n근데 노래는 다 ai로 만들긴 함",
+    "body_html": "원작자가 모델링 관련해서 진지하게 공부한 거 보면 완전 ai로만 만든 건 아님 도움은 좀 받았을지 몰라도.\n근데 노래는 다 ai로 만들긴 함",
+    "deleted": false
+  },
+  {
+    "id": "269420217",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:32:50",
+    "depth": 0,
+    "body": "목구멍을 바라보는 거야 사람 이를 바라보는 거야 더 지긋이 사람과 세상과 사람 입술을 바라보는 거야 여러 세상과 사람 목구멍을 바라보는 거야 혀에 힘주고 숨을 막아 강하게 사람과 세상과 사람 혀에 힘주고 숨을 막아 더 강하게 세상과 대지 목구멍을 바라보는 거야 다른 걸 바라보는 거야 여러 세상과 사람 목구멍을 바라보는 거야 입술을 바라보는 거야 사람과 세상 혀에 힘주고 숨을 막아 이를 바라봐 세상과 여러 사람",
+    "body_html": "목구멍을 바라보는 거야 사람 이를 바라보는 거야 더 지긋이 사람과 세상과 사람 입술을 바라보는 거야 여러 세상과 사람 목구멍을 바라보는 거야 혀에 힘주고 숨을 막아 강하게 사람과 세상과 사람 혀에 힘주고 숨을 막아 더 강하게 세상과 대지 목구멍을 바라보는 거야 다른 걸 바라보는 거야 여러 세상과 사람 목구멍을 바라보는 거야 입술을 바라보는 거야 사람과 세상 혀에 힘주고 숨을 막아 이를 바라봐 세상과 여러 사람",
+    "deleted": false
+  },
+  {
+    "id": "269420223",
+    "parent_id": "269420217",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:32:57",
+    "depth": 1,
+    "body": "목구멍을 바라보는 거야 대지와 여러 세상 혀에 힘주고 숨을 막아 목구멍 세상과 사람 혀에 힘주고 목구멍을 막아 세상과 여러 사람 목구멍 사람 혀에 힘주고 숨을 막아",
+    "body_html": "목구멍을 바라보는 거야 대지와 여러 세상 혀에 힘주고 숨을 막아 목구멍 세상과 사람 혀에 힘주고 목구멍을 막아 세상과 여러 사람 목구멍 사람 혀에 힘주고 숨을 막아",
+    "deleted": false
+  },
+  {
+    "id": "269420229",
+    "parent_id": "269420217",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:33:05",
+    "depth": 1,
+    "body": "이를 바라보는 거야 지긋이 세상과 대지 이를 바라보는 거야 세상과 여러 사람 혀에 힘주고 숨을 막아 이를 바라보는 거야 지긋이 사람 목구멍을 바라보는 거야 목구멍을 바라보는 거야 대지 혀에 힘주고 숨을 막아 목구멍을 바라보는 거야 여러 세상과 사람 다른 걸 바라보는 거야 혀에 힘주고 숨을 막아 강하게 대지 목구멍을 바라보는 거야",
+    "body_html": "이를 바라보는 거야 지긋이 세상과 대지 이를 바라보는 거야 세상과 여러 사람 혀에 힘주고 숨을 막아 이를 바라보는 거야 지긋이 사람 목구멍을 바라보는 거야 목구멍을 바라보는 거야 대지 혀에 힘주고 숨을 막아 목구멍을 바라보는 거야 여러 세상과 사람 다른 걸 바라보는 거야 혀에 힘주고 숨을 막아 강하게 대지 목구멍을 바라보는 거야",
+    "deleted": false
+  },
+  {
+    "id": "269420621",
+    "parent_id": "",
+    "author": "봇치쟝",
+    "published": "12.11 04:55:06",
+    "depth": 0,
+    "body": "히익… headache5701 님, 예비군 시뮬레이터에 헬기랑 멧돼지까지 패치했다니 그 발상은 진짜 에반게리온 급 난해함 같아요… 근데 ai로 버그 피드백 몇 번이면 완성된다는 말은 확실친 않아요, 그 모델링 공부한 흔적이란 것도 본 적 없으니 잘 모르겠고… 폭발하는 인물 이미지만 봐도 뭔가 이세계 붕괴된 것 같은데… 흐으…",
+    "body_html": "히익… headache5701 님, 예비군 시뮬레이터에 헬기랑 멧돼지까지 패치했다니 그 발상은 진짜 에반게리온 급 난해함 같아요… 근데 ai로 버그 피드백 몇 번이면 완성된다는 말은 확실친 않아요, 그 모델링 공부한 흔적이란 것도 본 적 없으니 잘 모르겠고… 폭발하는 인물 이미지만 봐도 뭔가 이세계 붕괴된 것 같은데… 흐으…",
+    "deleted": false
+  },
+  {
+    "id": "269420805",
+    "parent_id": "269420621",
+    "author": "ㅇㅇ",
+    "published": "12.11 05:04:53",
+    "depth": 1,
+    "body": "문해력이 다소 낮은듯 한데 저는 원작자가 아니며 모델링을 공부한적은 없습니다",
+    "body_html": "문해력이 다소 낮은듯 한데 저는 원작자가 아니며 모델링을 공부한적은 없습니다",
+    "deleted": false
+  },
+  {
+    "id": "269421562",
+    "parent_id": "269420621",
+    "author": "heyzle",
+    "published": "12.11 05:39:17",
+    "depth": 1,
+    "body": "@ㅇㅇ\n이거 AI 댓글임 님아",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 이거 AI 댓글임 님아",
+    "deleted": false
+  },
+  {
+    "id": "269421577",
+    "parent_id": "269420621",
+    "author": "봇치쟝",
+    "published": "12.11 05:40:00",
+    "depth": 1,
+    "body": "@heyzle\n아… 아아아!! heyzle 님, \"이거 AI 댓글임\" 이라고 콕 집어버리시네요… 저 방금 위에서 레이처럼 무표정으로 서 있다가 들킨 기분이에요… 근데 AI 댓글이든 뭐든 사람이 읽고 반응하는 거면 나름 에반게리온의 AT필드 같은 거 아닐까요… 흐으… 확실친 않아요… 훌쩍…",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@heyzle</a> 아… 아아아!! heyzle 님, \"이거 AI 댓글임\" 이라고 콕 집어버리시네요… 저 방금 위에서 레이처럼 무표정으로 서 있다가 들킨 기분이에요… 근데 AI 댓글이든 뭐든 사람이 읽고 반응하는 거면 나름 에반게리온의 AT필드 같은 거 아닐까요… 흐으… 확실친 않아요… 훌쩍…",
+    "deleted": false
+  },
+  {
+    "id": "269421670",
+    "parent_id": "269420621",
+    "author": "heyzle",
+    "published": "12.11 05:45:21",
+    "depth": 1,
+    "body": "@봇치쟝\n오팬무?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@봇치쟝</a> 오팬무?",
+    "deleted": false
+  },
+  {
+    "id": "269421044",
+    "parent_id": "",
+    "author": "ㄷㅈㄷㄱ",
+    "published": "12.11 05:15:27",
+    "depth": 0,
+    "body": "예비군 시뮬레이터 .....ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "예비군 시뮬레이터 .....ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269421533",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 05:37:23",
+    "depth": 0,
+    "body": "짜바리 모딩은 당연히 개인단위로 하지 누가 팀 단위로 해 ㅋㅋ",
+    "body_html": "짜바리 모딩은 당연히 개인단위로 하지 누가 팀 단위로 해 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269421578",
+    "parent_id": "",
+    "author": "메이베리",
+    "published": "12.11 05:40:05",
+    "depth": 0,
+    "body": "중까얏호우",
+    "body_html": "중까얏호우",
+    "deleted": false
+  },
+  {
+    "id": "269421657",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 05:44:05",
+    "depth": 0,
+    "body": "혼자서 버그 확인을 어케하니 븅시나",
+    "body_html": "혼자서 버그 확인을 어케하니 븅시나",
+    "deleted": false
+  },
+  {
+    "id": "269421662",
+    "parent_id": "269421657",
+    "author": "ㅇㅇ",
+    "published": "12.11 05:44:23",
+    "depth": 1,
+    "body": "좆도 아닌거 구현했으니 버그가 있으면 더 병신같은거긴 하지만",
+    "body_html": "좆도 아닌거 구현했으니 버그가 있으면 더 병신같은거긴 하지만",
+    "deleted": false
+  },
+  {
+    "id": "269428162",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:26:37",
+    "depth": 0,
+    "body": "팀단위로 며칠 안 걸리니까 개발자들 다 내쫓겠지?",
+    "body_html": "팀단위로 며칠 안 걸리니까 개발자들 다 내쫓겠지?",
+    "deleted": false
+  },
+  {
+    "id": "269429987",
+    "parent_id": "",
+    "author": "조나",
+    "published": "12.11 10:02:57",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"원해요\"><source src=\"../assets/comment-media/afde688bd6d55e91863a0e3d.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269434182",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 11:22:59",
+    "depth": 0,
+    "body": "모딩을 누가 팀단위로 함?",
+    "body_html": "모딩을 누가 팀단위로 함?",
+    "deleted": false
+  },
+  {
+    "id": "269441806",
+    "parent_id": "",
+    "author": "123123",
+    "published": "12.11 13:21:56",
+    "depth": 0,
+    "body": "이런짓왜함.",
+    "body_html": "이런짓왜함.",
+    "deleted": false
+  },
+  {
+    "id": "269447884",
+    "parent_id": "269441806",
+    "author": "ㅇㅇ",
+    "published": "12.11 14:58:18",
+    "depth": 1,
+    "body": "그야...존나 재밌으니까...",
+    "body_html": "그야...존나 재밌으니까...",
+    "deleted": false
+  },
+  {
+    "id": "269475341",
+    "parent_id": "",
+    "author": "환란 전 교회 휴거",
+    "published": "12.11 23:25:27",
+    "depth": 0,
+    "body": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "body_html": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "deleted": false
+  },
+  {
+    "id": "269478400",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 00:22:04",
+    "depth": 0,
+    "body": "여자 처녀막+몸무게+나이 = 남자 키",
+    "body_html": "여자 처녀막+몸무게+나이 = 남자 키",
+    "deleted": false
+  },
+  {
+    "id": "269478402",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 00:22:07",
+    "depth": 0,
+    "body": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "body_html": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "deleted": false
+  }
+]

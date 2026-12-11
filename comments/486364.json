@@ -1,0 +1,442 @@
+[
+  {
+    "id": "269420708",
+    "parent_id": "",
+    "author": "시립",
+    "published": "12.11 04:33:05",
+    "depth": 0,
+    "body": "사면 노래 막쓸수잇는거야?",
+    "body_html": "사면 노래 막쓸수잇는거야?",
+    "deleted": false
+  },
+  {
+    "id": "269420712",
+    "parent_id": "269420708",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:33:52",
+    "depth": 1,
+    "body": "ㅇㅇ 뮤지컬이던 영화던 쓰는 권리가 소니뮤직한테 간거임",
+    "body_html": "ㅇㅇ 뮤지컬이던 영화던 쓰는 권리가 소니뮤직한테 간거임",
+    "deleted": false
+  },
+  {
+    "id": "269422747",
+    "parent_id": "269420708",
+    "author": "ㅇㅇ",
+    "published": "12.11 06:47:57",
+    "depth": 1,
+    "body": "@ㅇㅇ\n저렇게 쓸만큼 저게 돈이되나?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 저렇게 쓸만큼 저게 돈이되나?",
+    "deleted": false
+  },
+  {
+    "id": "269426537",
+    "parent_id": "269420708",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:51:16",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.234)\n본전 찾는건 시간문제",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.234)</a> 본전 찾는건 시간문제",
+    "deleted": false
+  },
+  {
+    "id": "269420709",
+    "parent_id": "",
+    "author": "깡계(Robot_Chicken)",
+    "published": "12.11 04:35:22",
+    "depth": 0,
+    "body": "소니 돈 존나 많은걸 느꼈던게 콘코드 미련없이 버린거",
+    "body_html": "소니 돈 존나 많은걸 느꼈던게 콘코드 미련없이 버린거",
+    "deleted": false
+  },
+  {
+    "id": "269420716",
+    "parent_id": "269420709",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:41:13",
+    "depth": 1,
+    "body": "소니는 돈이 왜이리 많음? 음향장비 같은거 팔아서 메꿀 수 있는 돈이 아닌거 같은데 영화로 벌었나",
+    "body_html": "소니는 돈이 왜이리 많음? 음향장비 같은거 팔아서 메꿀 수 있는 돈이 아닌거 같은데 영화로 벌었나",
+    "deleted": false
+  },
+  {
+    "id": "269420717",
+    "parent_id": "269420709",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:41:45",
+    "depth": 1,
+    "body": "@ㅇㅇ(59.17)\n플스쪽 게임도 계속 말아먹더만",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(59.17)</a> 플스쪽 게임도 계속 말아먹더만",
+    "deleted": false
+  },
+  {
+    "id": "269420719",
+    "parent_id": "269420709",
+    "author": "깡계(Robot_Chicken)",
+    "published": "12.11 04:52:23",
+    "depth": 1,
+    "body": "@ㅇㅇ(59.17)\n사업분야가 다양한 것도 있고 엔터테이먼트 분야 세계 3위라니까.. 은근 소니랑 관련있는거 존나 많더라. 첨단 그런거랑 관련은 없어서 한계는 있겠지만 체급 존나 큰듯",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(59.17)</a> 사업분야가 다양한 것도 있고 엔터테이먼트 분야 세계 3위라니까.. 은근 소니랑 관련있는거 존나 많더라. 첨단 그런거랑 관련은 없어서 한계는 있겠지만 체급 존나 큰듯",
+    "deleted": false
+  },
+  {
+    "id": "269420797",
+    "parent_id": "269420709",
+    "author": "ㅇㅇ",
+    "published": "12.11 05:04:38",
+    "depth": 1,
+    "body": "소니가 가전만 있는 줄 아는 틀딱들 많은데\n펩시ㅡ콜라가 아니듯\n소니ㅡ가전이 아님",
+    "body_html": "소니가 가전만 있는 줄 아는 틀딱들 많은데\n펩시ㅡ콜라가 아니듯\n소니ㅡ가전이 아님",
+    "deleted": false
+  },
+  {
+    "id": "269421526",
+    "parent_id": "269420709",
+    "author": "네덕찡",
+    "published": "12.11 05:36:45",
+    "depth": 1,
+    "body": "@ㅇㅇ(116.125)\n펩시가 콜라가 아니엇어?? 뭐함",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(116.125)</a> 펩시가 콜라가 아니엇어?? 뭐함",
+    "deleted": false
+  },
+  {
+    "id": "269422711",
+    "parent_id": "269420709",
+    "author": "ㅇㅇ",
+    "published": "12.11 06:46:20",
+    "depth": 1,
+    "body": "@네덕찡\n펩시는 음료판매비중이 매출의 반도 안되는 종합식품회사임 음료중에서 펩시콜라가 차지하는 비중은 더 적겠지\n코카콜라같이 콜라하나가 회사 매출 반절을 책임지는 회사가 아님",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@네덕찡</a> 펩시는 음료판매비중이 매출의 반도 안되는 종합식품회사임 음료중에서 펩시콜라가 차지하는 비중은 더 적겠지\n코카콜라같이 콜라하나가 회사 매출 반절을 책임지는 회사가 아님",
+    "deleted": false
+  },
+  {
+    "id": "269422749",
+    "parent_id": "269420709",
+    "author": "ㅇㅇ",
+    "published": "12.11 06:48:03",
+    "depth": 1,
+    "body": "@네덕찡\n삼성 애플이랑 비슷하지\n애플은 아이폰비중이 개높은 스마트폰전문 회사지만 삼성도 스마트폰이 유명한건 맞는데 비중으로 따지면 훨씬 적잖아\n프리미엄 이미지도 각각 애플 코카콜라가 가져간것도 비슷하네",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@네덕찡</a> 삼성 애플이랑 비슷하지\n애플은 아이폰비중이 개높은 스마트폰전문 회사지만 삼성도 스마트폰이 유명한건 맞는데 비중으로 따지면 훨씬 적잖아\n프리미엄 이미지도 각각 애플 코카콜라가 가져간것도 비슷하네",
+    "deleted": false
+  },
+  {
+    "id": "269430575",
+    "parent_id": "269420709",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:16:04",
+    "depth": 1,
+    "body": "전세계 방송장비 거의 소니꺼임",
+    "body_html": "전세계 방송장비 거의 소니꺼임",
+    "deleted": false
+  },
+  {
+    "id": "269420710",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:35:34",
+    "depth": 0,
+    "body": "퀸 멤버가 아직도 살아있었노",
+    "body_html": "퀸 멤버가 아직도 살아있었노",
+    "deleted": false
+  },
+  {
+    "id": "269420713",
+    "parent_id": "269420710",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:36:18",
+    "depth": 1,
+    "body": "79살인걸로암",
+    "body_html": "79살인걸로암",
+    "deleted": false
+  },
+  {
+    "id": "269420714",
+    "parent_id": "269420710",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:37:50",
+    "depth": 1,
+    "body": "아담 램버트라는 새로운 게이보컬이랑 활동함",
+    "body_html": "아담 램버트라는 새로운 게이보컬이랑 활동함",
+    "deleted": false
+  },
+  {
+    "id": "269420718",
+    "parent_id": "269420710",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:43:26",
+    "depth": 1,
+    "body": "퀸보다 10년 먼저 데뷔한 비틀즈 더 후도 멤버 절반은 살아 있음",
+    "body_html": "퀸보다 10년 먼저 데뷔한 비틀즈 더 후도 멤버 절반은 살아 있음",
+    "deleted": false
+  },
+  {
+    "id": "269420838",
+    "parent_id": "269420710",
+    "author": "남정네",
+    "published": "12.11 05:06:06",
+    "depth": 1,
+    "body": "아담램버트가 싱글 앨범도 있는 걘가?  - dc App",
+    "body_html": "아담램버트가 싱글 앨범도 있는 걘가?  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269422759",
+    "parent_id": "269420710",
+    "author": "ㅇㅇ",
+    "published": "12.11 06:48:22",
+    "depth": 1,
+    "body": "@ㅇㅇ\n시발 ㅋㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 시발 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269426556",
+    "parent_id": "269420710",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:51:52",
+    "depth": 1,
+    "body": "사실 엘비스 프레슬리도 살아 있었으면 91세인가,, 그정도? 100세는 깜냥도 안 됨",
+    "body_html": "사실 엘비스 프레슬리도 살아 있었으면 91세인가,, 그정도? 100세는 깜냥도 안 됨",
+    "deleted": false
+  },
+  {
+    "id": "269427847",
+    "parent_id": "269420710",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:21:00",
+    "depth": 1,
+    "body": "@ㅇㅇ\n아니 꼭 보컬은 게이여야 하는거냐고 ㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 아니 꼭 보컬은 게이여야 하는거냐고 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269428636",
+    "parent_id": "269420710",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:36:09",
+    "depth": 1,
+    "body": "사실 4명 중 프레디만 죽었음",
+    "body_html": "사실 4명 중 프레디만 죽었음",
+    "deleted": false
+  },
+  {
+    "id": "269429660",
+    "parent_id": "269420710",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:56:25",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.36)\n에이즈로 죽었슴?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.36)</a> 에이즈로 죽었슴?",
+    "deleted": false
+  },
+  {
+    "id": "269431456",
+    "parent_id": "269420710",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:33:46",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.55)\n근데 존나 잘함. 역최급임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.55)</a> 근데 존나 잘함. 역최급임",
+    "deleted": false
+  },
+  {
+    "id": "269431503",
+    "parent_id": "269420710",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:35:04",
+    "depth": 1,
+    "body": "@ㅇㅇ(59.13)\nㅇㅇ 에이즈로 프레디만 죽고 나머지 멤버는 다 정상적으로 결혼도 하고 해서 잘 살아있음\n1명은 탈퇴하긴 했는데",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(59.13)</a> ㅇㅇ 에이즈로 프레디만 죽고 나머지 멤버는 다 정상적으로 결혼도 하고 해서 잘 살아있음\n1명은 탈퇴하긴 했는데",
+    "deleted": false
+  },
+  {
+    "id": "269420711",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:36:55",
+    "depth": 0,
+    "body": "마이클잭슨 물로켓이었네",
+    "body_html": "마이클잭슨 물로켓이었네",
+    "deleted": false
+  },
+  {
+    "id": "269420715",
+    "parent_id": "269420711",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:38:40",
+    "depth": 1,
+    "body": "마잭은 저작권 전부 안판거뿐이지 전부 팔면 15억 달러 예상한다는 자료가 있더라\n\n이것도 마잭 영화 흥행전이라 지금은 더 올랐을듯?",
+    "body_html": "마잭은 저작권 전부 안판거뿐이지 전부 팔면 15억 달러 예상한다는 자료가 있더라\n\n이것도 마잭 영화 흥행전이라 지금은 더 올랐을듯?",
+    "deleted": false
+  },
+  {
+    "id": "269420720",
+    "parent_id": "269420711",
+    "author": "ㅇㅇ",
+    "published": "12.11 04:59:45",
+    "depth": 1,
+    "body": "마잭은 전부 판적이 없을뿐임",
+    "body_html": "마잭은 전부 판적이 없을뿐임",
+    "deleted": false
+  },
+  {
+    "id": "269421545",
+    "parent_id": "269420711",
+    "author": "ㅇㅇ",
+    "published": "12.11 05:37:53",
+    "depth": 1,
+    "body": "???",
+    "body_html": "???",
+    "deleted": false
+  },
+  {
+    "id": "269422150",
+    "parent_id": "269420711",
+    "author": "ㅇㅇ",
+    "published": "12.11 06:13:28",
+    "depth": 1,
+    "body": "마잭 가족이 관리하잖아?",
+    "body_html": "마잭 가족이 관리하잖아?",
+    "deleted": false
+  },
+  {
+    "id": "269421570",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "12.11 05:39:36",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269421802",
+    "parent_id": "",
+    "author": "봇치쟝",
+    "published": "12.11 05:53:14",
+    "depth": 0,
+    "body": "히익… bedding5866 님, 1조 7000억이면 평생 용돈으로 쪼개 받아도 감이 안 잡히는 액수네요… 영화 한 편이 밴드 통장을 이렇게 바꿔 놓을 수 있다는 게 신기해요… 저는 저작권이 어떻게 사고팔리는 건지 잘 모르겠어요… 무대 사진 보니까 관중이 엄청 많은데 그 열기가 돈으로 환산된 건가 싶어서… 흐으…",
+    "body_html": "히익… bedding5866 님, 1조 7000억이면 평생 용돈으로 쪼개 받아도 감이 안 잡히는 액수네요… 영화 한 편이 밴드 통장을 이렇게 바꿔 놓을 수 있다는 게 신기해요… 저는 저작권이 어떻게 사고팔리는 건지 잘 모르겠어요… 무대 사진 보니까 관중이 엄청 많은데 그 열기가 돈으로 환산된 건가 싶어서… 흐으…",
+    "deleted": false
+  },
+  {
+    "id": "269422587",
+    "parent_id": "",
+    "author": "*개구리",
+    "published": "12.11 06:40:46",
+    "depth": 0,
+    "body": "마잭은 걍 유명해서 유명한 럭키 BTS  - dc App",
+    "body_html": "마잭은 걍 유명해서 유명한 럭키 BTS  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269427942",
+    "parent_id": "269422587",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:22:07",
+    "depth": 1,
+    "body": "지금봐도 개쩔던데 스무스 크리미널 같은거 멜로디 ㅈㄴ 힙함",
+    "body_html": "지금봐도 개쩔던데 스무스 크리미널 같은거 멜로디 ㅈㄴ 힙함",
+    "deleted": false
+  },
+  {
+    "id": "269426232",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:42:37",
+    "depth": 0,
+    "body": "근데 저거 이상으로 회수가능하잖아",
+    "body_html": "근데 저거 이상으로 회수가능하잖아",
+    "deleted": false
+  },
+  {
+    "id": "269426543",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:51:28",
+    "depth": 0,
+    "body": "록밴드 맴버들이 생각보다 ㅈㄴ 장수하더라  젊을떄 마약 섹스 담배 술 존나 했을텐데",
+    "body_html": "록밴드 맴버들이 생각보다 ㅈㄴ 장수하더라  젊을떄 마약 섹스 담배 술 존나 했을텐데",
+    "deleted": false
+  },
+  {
+    "id": "269426584",
+    "parent_id": "269426543",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:52:34",
+    "depth": 1,
+    "body": "강하니깐 마약에 살아남은 거 아닐까..?",
+    "body_html": "강하니깐 마약에 살아남은 거 아닐까..?",
+    "deleted": false
+  },
+  {
+    "id": "269431545",
+    "parent_id": "269426543",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:36:04",
+    "depth": 1,
+    "body": "존나 젊었을떄 죽거나 오래살거나인듯",
+    "body_html": "존나 젊었을떄 죽거나 오래살거나인듯",
+    "deleted": false
+  },
+  {
+    "id": "269431188",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:28:30",
+    "depth": 0,
+    "body": "소니뮤직은 이름만 소니지 미국 회사라고 봐야겠네.",
+    "body_html": "소니뮤직은 이름만 소니지 미국 회사라고 봐야겠네.",
+    "deleted": false
+  },
+  {
+    "id": "269439184",
+    "parent_id": "",
+    "author": "조나",
+    "published": "12.11 12:38:59",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"따봉2\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/2a938f0c639c15195ad6db42.png\" title=\"따봉2\">",
+    "deleted": false
+  },
+  {
+    "id": "269464591",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 19:42:48",
+    "depth": 0,
+    "body": "게이",
+    "body_html": "게이",
+    "deleted": false
+  },
+  {
+    "id": "269475535",
+    "parent_id": "",
+    "author": "환란 전 교회 휴거",
+    "published": "12.11 23:28:22",
+    "depth": 0,
+    "body": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "body_html": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "deleted": false
+  },
+  {
+    "id": "269478547",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 00:25:06",
+    "depth": 0,
+    "body": "여자 처녀막+몸무게+나이 = 남자 키",
+    "body_html": "여자 처녀막+몸무게+나이 = 남자 키",
+    "deleted": false
+  },
+  {
+    "id": "269478550",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 00:25:10",
+    "depth": 0,
+    "body": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "body_html": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "deleted": false
+  }
+]
