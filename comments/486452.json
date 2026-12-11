@@ -1,0 +1,782 @@
+[
+  {
+    "id": "269426101",
+    "parent_id": "",
+    "author": "2456778",
+    "published": "12.11 08:37:20",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"5\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/37f61373e6bbf8037dd8c5dd.png\" title=\"5\">",
+    "deleted": false
+  },
+  {
+    "id": "269426368",
+    "parent_id": "269426101",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:46:11",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"날뜀\"><source src=\"../assets/comment-media/42deed958804ef3041d501c0.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269426374",
+    "parent_id": "269426101",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:46:23",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"8\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/d3c47df2a87bdb95959c77c6.png\" title=\"8\">",
+    "deleted": false
+  },
+  {
+    "id": "269426609",
+    "parent_id": "269426101",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:53:10",
+    "depth": 1,
+    "body": "너나 줟같은 콘 쓰는거 작작해라",
+    "body_html": "너나 줟같은 콘 쓰는거 작작해라",
+    "deleted": false
+  },
+  {
+    "id": "269426114",
+    "parent_id": "",
+    "author": "조나",
+    "published": "12.11 08:37:42",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"개추\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b1d17b1da48019612fb3ae00.png\" title=\"개추\">",
+    "deleted": false
+  },
+  {
+    "id": "269426375",
+    "parent_id": "269426114",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:46:22",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"치얼쓰\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/4f4144610bc7f1c6a5d6247e.png\" title=\"치얼쓰\">",
+    "deleted": false
+  },
+  {
+    "id": "269426379",
+    "parent_id": "269426114",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:46:30",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"1\"><source src=\"../assets/comment-media/603506996b902b8797cbc1dc.png\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269426736",
+    "parent_id": "269426114",
+    "author": "조나",
+    "published": "12.11 08:56:39",
+    "depth": 1,
+    "body": "@ㅇㅇ(120.142)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(120.142)</a> <img alt=\"우와\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/3ceec00bb2a2e80641aa8802.png\" title=\"우와\">",
+    "deleted": false
+  },
+  {
+    "id": "269426742",
+    "parent_id": "269426114",
+    "author": "조나",
+    "published": "12.11 08:56:45",
+    "depth": 1,
+    "body": "@ㅇㅇ",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ</a> <img alt=\"뿅\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/9297c5e7ea1a420899cd8152.png\" title=\"뿅\">",
+    "deleted": false
+  },
+  {
+    "id": "269426763",
+    "parent_id": "269426114",
+    "author": "2456778",
+    "published": "12.11 08:57:15",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"95\"><source src=\"../assets/comment-media/67470aa77e53efcceb3ba7d4.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269426780",
+    "parent_id": "269426114",
+    "author": "조나",
+    "published": "12.11 08:57:40",
+    "depth": 1,
+    "body": "@2456778",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@2456778</a> <img alt=\"2\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/935767ec628df9fe381fdc3b.png\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "269426123",
+    "parent_id": "",
+    "author": "불쌍",
+    "published": "12.11 08:38:03",
+    "depth": 0,
+    "body": "의미 없는 정치얘기 해서 남는거 뭐냐?",
+    "body_html": "의미 없는 정치얘기 해서 남는거 뭐냐?",
+    "deleted": false
+  },
+  {
+    "id": "269426241",
+    "parent_id": "269426123",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:42:52",
+    "depth": 1,
+    "body": "가족 얘기인데",
+    "body_html": "가족 얘기인데",
+    "deleted": false
+  },
+  {
+    "id": "269426168",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:39:44",
+    "depth": 0,
+    "body": "가족은 왜 건드리냐",
+    "body_html": "가족은 왜 건드리냐",
+    "deleted": false
+  },
+  {
+    "id": "269426234",
+    "parent_id": "269426168",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:42:39",
+    "depth": 1,
+    "body": "ㄹㅇ ㅋㅋㅋ",
+    "body_html": "ㄹㅇ ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269426182",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:40:11",
+    "depth": 0,
+    "body": "노무현",
+    "body_html": "노무현",
+    "deleted": false
+  },
+  {
+    "id": "269426208",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:41:19",
+    "depth": 0,
+    "body": "보나마나 은지원이랑 5촌인 박근혜 이야기 꺼냈겠지 ㅋㅋㅋㅋㅋ",
+    "body_html": "보나마나 은지원이랑 5촌인 박근혜 이야기 꺼냈겠지 ㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269426264",
+    "parent_id": "269426208",
+    "author": "ㅇㄴ",
+    "published": "12.11 08:44:04",
+    "depth": 1,
+    "body": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269426221",
+    "parent_id": "",
+    "author": "ㅋㅋㅋ",
+    "published": "12.11 08:42:00",
+    "depth": 0,
+    "body": "재진인가 뭔가 저 새끼는 존나 쳐 맞아야지",
+    "body_html": "재진인가 뭔가 저 새끼는 존나 쳐 맞아야지",
+    "deleted": false
+  },
+  {
+    "id": "269426225",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:42:07",
+    "depth": 0,
+    "body": "응디",
+    "body_html": "<div class=\"coment_dccon_txt cbg_333333\"><p class=\"txtcon_txt ctxt_ffffff\">응디</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269426775",
+    "parent_id": "269426225",
+    "author": "2456778",
+    "published": "12.11 08:57:32",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"3\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/8c294babc734b333f25d748d.png\" title=\"3\">",
+    "deleted": false
+  },
+  {
+    "id": "269426261",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:43:53",
+    "depth": 0,
+    "body": "둘중 누가 좌빨인지는 잘 알겠네ㅋㅋ - dc App",
+    "body_html": "둘중 누가 좌빨인지는 잘 알겠네ㅋㅋ - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269426286",
+    "parent_id": "",
+    "author": "포페란뜨",
+    "published": "12.11 08:45:12",
+    "depth": 0,
+    "body": "쟤랑 누군가 한명 결합해서 나온 제이워크의 여우비랑 써든리 너무 좋음",
+    "body_html": "쟤랑 누군가 한명 결합해서 나온 제이워크의 여우비랑 써든리 너무 좋음",
+    "deleted": false
+  },
+  {
+    "id": "269426381",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:46:32",
+    "depth": 0,
+    "body": "보통 좌빨들이 정치 얘기를 꼭 꺼내가지고 자리 분위기 씹창 만들던데 누구였을까 ㅋㅋ\n좌빨들은 그런 자신의 모습이 당당하고 멋있는줄 아는데 그냥 정치에 뇌가 잡아먹힌 나머지 존나 눈치도 없고 사회친화력도 없어서\n밀리터리 오타쿠 새끼가 눈치없이 영화보는데 자꾸 총기 고증얘기 꺼내는 것 같음\n누군 자기 의견이 없어서 말을 안 하는줄 아나 \n그런거 말하는 장소가 아니니까 안 하는거지 ㅋㅋㅋ",
+    "body_html": "보통 좌빨들이 정치 얘기를 꼭 꺼내가지고 자리 분위기 씹창 만들던데 누구였을까 ㅋㅋ\n좌빨들은 그런 자신의 모습이 당당하고 멋있는줄 아는데 그냥 정치에 뇌가 잡아먹힌 나머지 존나 눈치도 없고 사회친화력도 없어서\n밀리터리 오타쿠 새끼가 눈치없이 영화보는데 자꾸 총기 고증얘기 꺼내는 것 같음\n누군 자기 의견이 없어서 말을 안 하는줄 아나 \n그런거 말하는 장소가 아니니까 안 하는거지 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269426428",
+    "parent_id": "269426381",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:48:17",
+    "depth": 1,
+    "body": "현실에서 보수가 존나 없어보이는 이유도 그거임\n이념을 넘어서 친하게 지내고 싶은 상대에게 쓸데없는 토론을 이끌어서 맘상하지 않고자하는 배려심이라는게 있어야되는데\n좌빨들은 이념에 뇌가 썩어서 그런게 없음 ㅋㅋㅋ",
+    "body_html": "현실에서 보수가 존나 없어보이는 이유도 그거임\n이념을 넘어서 친하게 지내고 싶은 상대에게 쓸데없는 토론을 이끌어서 맘상하지 않고자하는 배려심이라는게 있어야되는데\n좌빨들은 이념에 뇌가 썩어서 그런게 없음 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269426801",
+    "parent_id": "269426381",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:58:11",
+    "depth": 1,
+    "body": "좌파 : (정치이야기)\n우파 : 그건 그만하고\n좌파 : 사람 말하는데 말 끊지마라\n우파 : 아 술자리에서 정치이야기하지 말라고\n좌파 : 이건 정치이야기가 아니라 사람으로서 어! 당연히 해야하는 정의에 대한 이야기라고!\n우파 : (하... 시발 병신새끼...)",
+    "body_html": "좌파 : (정치이야기)\n우파 : 그건 그만하고\n좌파 : 사람 말하는데 말 끊지마라\n우파 : 아 술자리에서 정치이야기하지 말라고\n좌파 : 이건 정치이야기가 아니라 사람으로서 어! 당연히 해야하는 정의에 대한 이야기라고!\n우파 : (하... 시발 병신새끼...)",
+    "deleted": false
+  },
+  {
+    "id": "269427524",
+    "parent_id": "269426381",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:14:27",
+    "depth": 1,
+    "body": "@ㅇㅇ(223.39)\nPTSD온다",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(223.39)</a> PTSD온다",
+    "deleted": false
+  },
+  {
+    "id": "269430001",
+    "parent_id": "269426381",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:03:22",
+    "depth": 1,
+    "body": "@ㅇㅇ(220.117)\n뭔 소리야 시도때도 없이 정치 얘기 하는건\n대표적으로 극우 태극기할배랑 택시기사들 인데 \n뭐 이걸 좌우 갈라 배려심 이러고있네  - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(220.117)</a> 뭔 소리야 시도때도 없이 정치 얘기 하는건\n대표적으로 극우 태극기할배랑 택시기사들 인데 \n뭐 이걸 좌우 갈라 배려심 이러고있네  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269432776",
+    "parent_id": "269426381",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:57:29",
+    "depth": 1,
+    "body": "ㄹㅇ 진짜 좌파새끼들이 정치얘기 먼저 꺼내고\n카톡프사에 꼭 티를 냄ㅋㅋㅋㅋ",
+    "body_html": "ㄹㅇ 진짜 좌파새끼들이 정치얘기 먼저 꺼내고\n카톡프사에 꼭 티를 냄ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269426388",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:46:43",
+    "depth": 0,
+    "body": "누가 좌파인지 보이노",
+    "body_html": "누가 좌파인지 보이노",
+    "deleted": false
+  },
+  {
+    "id": "269426657",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:54:42",
+    "depth": 0,
+    "body": "은지원이 박근혜 5촌 조카니까 이재진이 좌빨이겠네",
+    "body_html": "은지원이 박근혜 5촌 조카니까 이재진이 좌빨이겠네",
+    "deleted": false
+  },
+  {
+    "id": "269426703",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 08:56:00",
+    "depth": 0,
+    "body": "좌빨새끼들은 항상 문제를 만듬 ㅋㅋㅋㅋ",
+    "body_html": "좌빨새끼들은 항상 문제를 만듬 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269426984",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "12.11 09:01:50",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269427205",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:06:34",
+    "depth": 0,
+    "body": "저 나이대 4050들 대부분 좌파에 조국 지지하는 민주당 콘크리트 세대임 - dc App",
+    "body_html": "저 나이대 4050들 대부분 좌파에 조국 지지하는 민주당 콘크리트 세대임 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269427260",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:08:02",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"바이럴\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a1cf01507c9ac30ce3cb77ef.png\" title=\"바이럴\">",
+    "deleted": false
+  },
+  {
+    "id": "269427403",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:11:39",
+    "depth": 0,
+    "body": "이재진 만큼 ㅄ인 멤버도 없지 않나?\n\n군대 사건 하나만 봐도 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ\n\nㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "이재진 만큼 ㅄ인 멤버도 없지 않나?\n\n군대 사건 하나만 봐도 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ\n\nㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269427504",
+    "parent_id": "",
+    "author": "HappyAgony",
+    "published": "12.11 09:13:55",
+    "depth": 0,
+    "body": "역시 똑똑한 사람만 우파네  - dc App",
+    "body_html": "역시 똑똑한 사람만 우파네  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269427521",
+    "parent_id": "",
+    "author": "ㅎㅎ",
+    "published": "12.11 09:14:25",
+    "depth": 0,
+    "body": "은지원이 우파일 확률이 거의 90퍼지만 ㅋㅋㅋㅋㅋㅋ\n\n만약에 은지원이 좌였어도 놀릴수 있음 ㅋㅋㅋㅋㅋㅋ\n\n1. 은지원이 우파인 경우 - 박근혜로 모욕\n2. 은지원이 좌파인 경우 - 배신자라고 욕\n\n뭘로 해도 욕하기 가능이라 작심하고 시비털면 무조건 싸울듯 ㅋㅋㅋ",
+    "body_html": "은지원이 우파일 확률이 거의 90퍼지만 ㅋㅋㅋㅋㅋㅋ\n\n만약에 은지원이 좌였어도 놀릴수 있음 ㅋㅋㅋㅋㅋㅋ\n\n1. 은지원이 우파인 경우 - 박근혜로 모욕\n2. 은지원이 좌파인 경우 - 배신자라고 욕\n\n뭘로 해도 욕하기 가능이라 작심하고 시비털면 무조건 싸울듯 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269427719",
+    "parent_id": "269427521",
+    "author": "ㅎㅎ",
+    "published": "12.11 09:18:13",
+    "depth": 1,
+    "body": "다만 이하늘의 사례를 보면 어떤 사람이 좌파일지 뻔하긴 해 ㅋㅋㅋ",
+    "body_html": "다만 이하늘의 사례를 보면 어떤 사람이 좌파일지 뻔하긴 해 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269430682",
+    "parent_id": "269427521",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:18:47",
+    "depth": 1,
+    "body": "@ㅎㅎ(223.38)\nㄹㅇㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅎㅎ(223.38)</a> ㄹㅇㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269469735",
+    "parent_id": "269427521",
+    "author": "마담2",
+    "published": "12.11 21:30:03",
+    "depth": 1,
+    "body": "은지원은 좌파일 수가 없지 않나..? 예전에 박근혜 유세때 같이 도와준거 아님? - dc App",
+    "body_html": "은지원은 좌파일 수가 없지 않나..? 예전에 박근혜 유세때 같이 도와준거 아님? - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269427547",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:15:03",
+    "depth": 0,
+    "body": "이재진 쟤는 여동생 아니었음 지금 폐인됐을놈이 존나 나대노",
+    "body_html": "이재진 쟤는 여동생 아니었음 지금 폐인됐을놈이 존나 나대노",
+    "deleted": false
+  },
+  {
+    "id": "269427561",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:15:25",
+    "depth": 0,
+    "body": "재결합했다고 방송나와서 저지랄 해놓고 팬미팅 티켓 40만원에  팔다가 취소당함ㅋㅋ",
+    "body_html": "재결합했다고 방송나와서 저지랄 해놓고 팬미팅 티켓 40만원에  팔다가 취소당함ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269427573",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:15:43",
+    "depth": 0,
+    "body": "젝키두명은 쥬금?",
+    "body_html": "젝키두명은 쥬금?",
+    "deleted": false
+  },
+  {
+    "id": "269430125",
+    "parent_id": "269427573",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:06:30",
+    "depth": 1,
+    "body": "한명은 팬들 상대로 등처먹다가 퇴출당하고\n한명은 탈퇴했다가 복귀에 찬물끼얹고 절대 복귀 안한다 하더니\n요즘 사업망해서 젝키 이름팔아 디너쇼 하려다가 젝키팬한테 욕 존나 처먹고 접음  - dc App",
+    "body_html": "한명은 팬들 상대로 등처먹다가 퇴출당하고\n한명은 탈퇴했다가 복귀에 찬물끼얹고 절대 복귀 안한다 하더니\n요즘 사업망해서 젝키 이름팔아 디너쇼 하려다가 젝키팬한테 욕 존나 처먹고 접음  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269431293",
+    "parent_id": "269427573",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:30:54",
+    "depth": 1,
+    "body": "@ㅇㅇ\n요약 죽이네",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 요약 죽이네",
+    "deleted": false
+  },
+  {
+    "id": "269427670",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:16:57",
+    "depth": 0,
+    "body": "아니 은지원 왜 담구냐 ㅅㅂ ㅋㅋㅋㅋㅋ 연예인은 중립코스프레 해야되는데",
+    "body_html": "아니 은지원 왜 담구냐 ㅅㅂ ㅋㅋㅋㅋㅋ 연예인은 중립코스프레 해야되는데",
+    "deleted": false
+  },
+  {
+    "id": "269427915",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:21:32",
+    "depth": 0,
+    "body": "은가카 성격많이죽었네",
+    "body_html": "은가카 성격많이죽었네",
+    "deleted": false
+  },
+  {
+    "id": "269428548",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:33:37",
+    "depth": 0,
+    "body": "은지원이 유명한 극우 새끼지 ㅋㅋㅋ\n\n지능이 낮으면 극우가 된다 ㄹㅇ",
+    "body_html": "은지원이 유명한 극우 새끼지 ㅋㅋㅋ\n\n지능이 낮으면 극우가 된다 ㄹㅇ",
+    "deleted": false
+  },
+  {
+    "id": "269429144",
+    "parent_id": "269428548",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:46:45",
+    "depth": 1,
+    "body": "그건 니가 좌빨짱개년이라 ㅎㅎ - dc App",
+    "body_html": "그건 니가 좌빨짱개년이라 ㅎㅎ - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269428591",
+    "parent_id": "",
+    "author": "봇치쟝",
+    "published": "12.11 09:34:43",
+    "depth": 0,
+    "body": "히익… 감돌 님, 젝스키스 재결합 얘기인데 댓글창이 벌써 정치판이 돼 있네요… 방송 화면만 봐도 멤버들 표정이 뭔가 묘한데, 그거랑 별개로 티켓 40만원에 취소된 건은 처음 알았어요… 확실친 않지만 팬들 입장에선 좀 허탈했을 것 같아요… 연예인 정치색 논쟁은 아는 게 적어서 잘 모르겠고… 아침부터 갤이 시끄러워서 새벽 자판기처럼 흐으...",
+    "body_html": "히익… 감돌 님, 젝스키스 재결합 얘기인데 댓글창이 벌써 정치판이 돼 있네요… 방송 화면만 봐도 멤버들 표정이 뭔가 묘한데, 그거랑 별개로 티켓 40만원에 취소된 건은 처음 알았어요… 확실친 않지만 팬들 입장에선 좀 허탈했을 것 같아요… 연예인 정치색 논쟁은 아는 게 적어서 잘 모르겠고… 아침부터 갤이 시끄러워서 새벽 자판기처럼 흐으...",
+    "deleted": false
+  },
+  {
+    "id": "269429008",
+    "parent_id": "",
+    "author": "ㅁㅁ",
+    "published": "12.11 09:45:04",
+    "depth": 0,
+    "body": "이재진은 뭐 ㅋㅋㅋㅋ",
+    "body_html": "이재진은 뭐 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269429171",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:47:08",
+    "depth": 0,
+    "body": "잭키 결합하고 예능몇개 나온거 잠깐잠깐 봤는데 누구 한명이 존나 쎄하면서 꼴보기싫던데",
+    "body_html": "잭키 결합하고 예능몇개 나온거 잠깐잠깐 봤는데 누구 한명이 존나 쎄하면서 꼴보기싫던데",
+    "deleted": false
+  },
+  {
+    "id": "269429322",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:49:57",
+    "depth": 0,
+    "body": "이재진 역시 좌좀이었네 딱 그래보이긴해 솔직히말해서",
+    "body_html": "이재진 역시 좌좀이었네 딱 그래보이긴해 솔직히말해서",
+    "deleted": false
+  },
+  {
+    "id": "269429333",
+    "parent_id": "269429322",
+    "author": "ㅇㅇ",
+    "published": "12.11 09:50:09",
+    "depth": 1,
+    "body": "이재진, 신화 김동완 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "이재진, 신화 김동완 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269429828",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:00:07",
+    "depth": 0,
+    "body": "우파수꼴특징 = 지능이낳고 개으르다 성질이 좆같아서친구없음 ^^",
+    "body_html": "우파수꼴특징 = 지능이낳고 개으르다 성질이 좆같아서친구없음 ^^",
+    "deleted": false
+  },
+  {
+    "id": "269430708",
+    "parent_id": "269429828",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:19:20",
+    "depth": 1,
+    "body": "참 지능이 낮긴 하다",
+    "body_html": "참 지능이 낮긴 하다",
+    "deleted": false
+  },
+  {
+    "id": "269431015",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:25:14",
+    "depth": 0,
+    "body": "아니 이건 너무 음흉한데;;;\n중도인척 하면서 자긴 쏙 빠지고 남을 드러내는 그런 화법 아닌가\n아니겠지",
+    "body_html": "아니 이건 너무 음흉한데;;;\n중도인척 하면서 자긴 쏙 빠지고 남을 드러내는 그런 화법 아닌가\n아니겠지",
+    "deleted": false
+  },
+  {
+    "id": "269437970",
+    "parent_id": "269431015",
+    "author": "ㅇㅇ",
+    "published": "12.11 12:22:59",
+    "depth": 1,
+    "body": "원래 저런 화법임 저런 사람 조심해야됨",
+    "body_html": "원래 저런 화법임 저런 사람 조심해야됨",
+    "deleted": false
+  },
+  {
+    "id": "269431099",
+    "parent_id": "",
+    "author": "우익수앞땅볼",
+    "published": "12.11 10:26:27",
+    "depth": 0,
+    "body": "픤프키스 -> 피에어키스",
+    "body_html": "픤프키스 -&gt; 피에어키스",
+    "deleted": false
+  },
+  {
+    "id": "269431439",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:33:08",
+    "depth": 0,
+    "body": "방송 몇 번 나온거만 봐도 사회성 없는거 알겠더만 반면에 방송국 pd들이나 작가들 친민주당 성향 많은데도 은지원은 계속 써주잖아",
+    "body_html": "방송 몇 번 나온거만 봐도 사회성 없는거 알겠더만 반면에 방송국 pd들이나 작가들 친민주당 성향 많은데도 은지원은 계속 써주잖아",
+    "deleted": false
+  },
+  {
+    "id": "269431514",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:35:20",
+    "depth": 0,
+    "body": "진보는 제대로된애가 없구나 ㅋㅋㅋㅋ",
+    "body_html": "진보는 제대로된애가 없구나 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269431652",
+    "parent_id": "",
+    "author": "롤갤러",
+    "published": "12.11 10:38:38",
+    "depth": 0,
+    "body": "이재진 정신병자로 ㅈㄴ유명한데 ㅋㅋㅋ 왜 좌빨인지 알겠노 ㅋㅋㅋㅋㅋ",
+    "body_html": "이재진 정신병자로 ㅈㄴ유명한데 ㅋㅋㅋ 왜 좌빨인지 알겠노 ㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269431840",
+    "parent_id": "",
+    "author": "룰루리오",
+    "published": "12.11 10:42:54",
+    "depth": 0,
+    "body": "이건 뭐 정치성향을 떠나서 누가 더 문제였을지 뻔하네....이재진 방송에서 하는거 보면 그냥 깐죽 정도로 표현할 수준이 아니었을듯...죽빵 안날린 은지원이 보살이네....",
+    "body_html": "이건 뭐 정치성향을 떠나서 누가 더 문제였을지 뻔하네....이재진 방송에서 하는거 보면 그냥 깐죽 정도로 표현할 수준이 아니었을듯...죽빵 안날린 은지원이 보살이네....",
+    "deleted": false
+  },
+  {
+    "id": "269432458",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:52:05",
+    "depth": 0,
+    "body": "은초딩 은초딩 거리지만 그건 컨샙으로 하는거여서 누가 범인일지는 안봐도 비디오...",
+    "body_html": "은초딩 은초딩 거리지만 그건 컨샙으로 하는거여서 누가 범인일지는 안봐도 비디오...",
+    "deleted": false
+  },
+  {
+    "id": "269432629",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:55:43",
+    "depth": 0,
+    "body": "이재진 탈영범이잖아 쟨 탈영할때부터 좀 정신 이상한거 느끼긴함",
+    "body_html": "이재진 탈영범이잖아 쟨 탈영할때부터 좀 정신 이상한거 느끼긴함",
+    "deleted": false
+  },
+  {
+    "id": "269432866",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 10:58:51",
+    "depth": 0,
+    "body": "은지원은 박근혜 친척 아님? ㅋㅋㅋ 딱봐도 보이네 왜 싸웠는지",
+    "body_html": "은지원은 박근혜 친척 아님? ㅋㅋㅋ 딱봐도 보이네 왜 싸웠는지",
+    "deleted": false
+  },
+  {
+    "id": "269432994",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 11:01:03",
+    "depth": 0,
+    "body": "그니까 왜 깐족대노",
+    "body_html": "그니까 왜 깐족대노",
+    "deleted": false
+  },
+  {
+    "id": "269433118",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 11:03:29",
+    "depth": 0,
+    "body": "하지만 유너게인은 우리모두 한마음  아닐까",
+    "body_html": "하지만 유너게인은 우리모두 한마음  아닐까",
+    "deleted": false
+  },
+  {
+    "id": "269435450",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 11:45:07",
+    "depth": 0,
+    "body": "은지원이 가장 정상이고 20년 넘도록 그 치열한 방송가에서 계속 성실하게 방송중이다 다른멤버들은 사고치고 논란이거나 노잼이고",
+    "body_html": "은지원이 가장 정상이고 20년 넘도록 그 치열한 방송가에서 계속 성실하게 방송중이다 다른멤버들은 사고치고 논란이거나 노잼이고",
+    "deleted": false
+  },
+  {
+    "id": "269440498",
+    "parent_id": "269435450",
+    "author": "ㅇㅇ",
+    "published": "12.11 12:59:38",
+    "depth": 1,
+    "body": "ㅇㅇ맞지 쟤들 은지원햄한테 잘해야함\n내가 초딩때 보던 1박2일시즌1부터 구설수없이 롱런하고 ㅈㄴ호감인사람이 젝키재결합 주도하니까 쟤들이 먹고사는거임",
+    "body_html": "ㅇㅇ맞지 쟤들 은지원햄한테 잘해야함\n내가 초딩때 보던 1박2일시즌1부터 구설수없이 롱런하고 ㅈㄴ호감인사람이 젝키재결합 주도하니까 쟤들이 먹고사는거임",
+    "deleted": false
+  },
+  {
+    "id": "269440757",
+    "parent_id": "",
+    "author": "1212",
+    "published": "12.11 13:03:41",
+    "depth": 0,
+    "body": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269442798",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 13:38:57",
+    "depth": 0,
+    "body": "렉카 고우시다",
+    "body_html": "렉카 고우시다",
+    "deleted": false
+  },
+  {
+    "id": "269447028",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 14:47:21",
+    "depth": 0,
+    "body": "재진아 군대 얘기 해볼까?",
+    "body_html": "재진아 군대 얘기 해볼까?",
+    "deleted": false
+  },
+  {
+    "id": "269449256",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.11 15:22:29",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"2\"><source src=\"../assets/comment-media/ae3792b258b8402f670dd2f4.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269476263",
+    "parent_id": "",
+    "author": "환란 전 교회 휴거",
+    "published": "12.11 23:41:30",
+    "depth": 0,
+    "body": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "body_html": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "deleted": false
+  },
+  {
+    "id": "269480183",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 01:02:03",
+    "depth": 0,
+    "body": "여자 처녀막+몸무게+나이 = 남자 키",
+    "body_html": "여자 처녀막+몸무게+나이 = 남자 키",
+    "deleted": false
+  },
+  {
+    "id": "269480186",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 01:02:07",
+    "depth": 0,
+    "body": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "body_html": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "deleted": false
+  }
+]
