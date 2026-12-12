@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "269521232",
+    "parent_id": "",
+    "author": "ㅇㅇ6",
+    "published": "12.12 16:33:26",
+    "depth": 0,
+    "body": "멀리서 하지",
+    "body_html": "멀리서 하지",
+    "deleted": false
+  },
+  {
+    "id": "269538577",
+    "parent_id": "269521232",
+    "author": "요코텔",
+    "published": "12.13 00:00:07",
+    "depth": 1,
+    "body": "혹시 서울대에 재학중이신가요? - dc App",
+    "body_html": "혹시 서울대에 재학중이신가요? - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269521233",
+    "parent_id": "",
+    "author": "재능호소인",
+    "published": "12.12 17:48:42",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"84\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/3b776984b568d8a0cab9a67c.png\" title=\"84\">",
+    "deleted": false
+  },
+  {
+    "id": "269521234",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:20:51",
+    "depth": 0,
+    "body": "건강 때문에 좋아하던거 끊는거 참 가슴 아픈일인데, 쾌차하고 즐겨라",
+    "body_html": "건강 때문에 좋아하던거 끊는거 참 가슴 아픈일인데, 쾌차하고 즐겨라",
+    "deleted": false
+  },
+  {
+    "id": "269521302",
+    "parent_id": "",
+    "author": "헌트",
+    "published": "12.12 18:26:31",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"77\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/190570273bcaf388fdeb3b37.png\" title=\"77\">",
+    "deleted": false
+  },
+  {
+    "id": "269521342",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.12 18:26:59",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"우와\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/3ceec00bb2a2e80641aa8802.png\" title=\"우와\">",
+    "deleted": false
+  },
+  {
+    "id": "269521644",
+    "parent_id": "269521342",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:32:05",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"병먹금\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/30265cbff016b2416af97e3a.png\" title=\"병먹금\">",
+    "deleted": false
+  },
+  {
+    "id": "269521908",
+    "parent_id": "269521342",
+    "author": "조미",
+    "published": "12.12 18:36:50",
+    "depth": 1,
+    "body": "@ㅇㅇ(61.105)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(61.105)</a> <img alt=\"메스갘\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/d3caa7399051b79944279b66.png\" title=\"메스갘\">",
+    "deleted": false
+  },
+  {
+    "id": "269521936",
+    "parent_id": "269521342",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:37:16",
+    "depth": 1,
+    "body": "@조미",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@조미</a> <img alt=\"언짢\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/06a108da6122777c7af638b4.png\" title=\"언짢\">",
+    "deleted": false
+  },
+  {
+    "id": "269521374",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:27:31",
+    "depth": 0,
+    "body": "뇌가 진짜 전자파를 감지함?",
+    "body_html": "뇌가 진짜 전자파를 감지함?",
+    "deleted": false
+  },
+  {
+    "id": "269521411",
+    "parent_id": "269521374",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:28:07",
+    "depth": 1,
+    "body": "전자파차단 주파수 틀어놓고 하면 되는데 안타깝노...",
+    "body_html": "전자파차단 주파수 틀어놓고 하면 되는데 안타깝노...",
+    "deleted": false
+  },
+  {
+    "id": "269521427",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:28:15",
+    "depth": 0,
+    "body": "게임은 진짜 질병이네",
+    "body_html": "게임은 진짜 질병이네",
+    "deleted": false
+  },
+  {
+    "id": "269521440",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:28:27",
+    "depth": 0,
+    "body": "심혈관 질환으로 죽는 미래를 바꿨네",
+    "body_html": "심혈관 질환으로 죽는 미래를 바꿨네",
+    "deleted": false
+  },
+  {
+    "id": "269521477",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:29:00",
+    "depth": 0,
+    "body": "뭔 개소리임 전자파에 노출되면 잘못되는 병이면 뭐 녹내장 이런거말고 있냐?",
+    "body_html": "뭔 개소리임 전자파에 노출되면 잘못되는 병이면 뭐 녹내장 이런거말고 있냐?",
+    "deleted": false
+  },
+  {
+    "id": "269531206",
+    "parent_id": "269521477",
+    "author": "ㅇㅇ",
+    "published": "12.12 21:36:33",
+    "depth": 1,
+    "body": "뇌손상이후 뇌가 시신경자극을 너무 쎄게 인식하는거 아님?",
+    "body_html": "뇌손상이후 뇌가 시신경자극을 너무 쎄게 인식하는거 아님?",
+    "deleted": false
+  },
+  {
+    "id": "269521501",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:29:32",
+    "depth": 0,
+    "body": "건강이 최고야",
+    "body_html": "건강이 최고야",
+    "deleted": false
+  },
+  {
+    "id": "269521508",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:29:41",
+    "depth": 0,
+    "body": "일상생활에서 전봇대, 신호등 근처에도 가면 안되겠네 그럼? 신호등에서 발산되는 전자파가 핸드폰 따위보다 몇십 배는 해로운데ㅠㅠㅠ 귀농하셔야 할듯",
+    "body_html": "일상생활에서 전봇대, 신호등 근처에도 가면 안되겠네 그럼? 신호등에서 발산되는 전자파가 핸드폰 따위보다 몇십 배는 해로운데ㅠㅠㅠ 귀농하셔야 할듯",
+    "deleted": false
+  },
+  {
+    "id": "269521536",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:30:13",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"땀삐질\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/e8a051c07d9d968e76a59e87.png\" title=\"땀삐질\">",
+    "deleted": false
+  },
+  {
+    "id": "269521538",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:30:17",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"노관심\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/212773d100826b93a491fcc8.png\" title=\"노관심\">",
+    "deleted": false
+  },
+  {
+    "id": "269521540",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:30:22",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"긁?\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/3c54cc412f68fc6a59736a09.png\" title=\"긁?\">",
+    "deleted": false
+  },
+  {
+    "id": "269521544",
+    "parent_id": "",
+    "author": "어린이사랑",
+    "published": "12.12 18:30:23",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"142\"><source src=\"../assets/comment-media/f9b4631787eabbc0eb42b4f8.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269521675",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:32:45",
+    "depth": 0,
+    "body": "병원 가라",
+    "body_html": "병원 가라",
+    "deleted": false
+  },
+  {
+    "id": "269521689",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:33:04",
+    "depth": 0,
+    "body": "팩트",
+    "body_html": "팩트",
+    "deleted": false
+  },
+  {
+    "id": "269521703",
+    "parent_id": "269521689",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:33:20",
+    "depth": 1,
+    "body": "3개월 안에 못잊고 다시설치",
+    "body_html": "3개월 안에 못잊고 다시설치",
+    "deleted": false
+  },
+  {
+    "id": "269521704",
+    "parent_id": "",
+    "author": "아이스",
+    "published": "12.12 18:33:22",
+    "depth": 0,
+    "body": "얼른 낫고 일상 복귀하자",
+    "body_html": "얼른 낫고 일상 복귀하자",
+    "deleted": false
+  },
+  {
+    "id": "269521725",
+    "parent_id": "",
+    "author": "쿠트라",
+    "published": "12.12 18:33:50",
+    "depth": 0,
+    "body": "컴퓨터 폰부터 꺼라 ㅋㅋㅋㅋ",
+    "body_html": "컴퓨터 폰부터 꺼라 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269521771",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:34:52",
+    "depth": 0,
+    "body": "(디시를 하며)",
+    "body_html": "(디시를 하며)",
+    "deleted": false
+  },
+  {
+    "id": "269521781",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:35:05",
+    "depth": 0,
+    "body": "신경정신과부터 가봐라",
+    "body_html": "신경정신과부터 가봐라",
+    "deleted": false
+  },
+  {
+    "id": "269521782",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:35:09",
+    "depth": 0,
+    "body": "인생이 게임인 도태남 수준 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "인생이 게임인 도태남 수준 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269521789",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:35:17",
+    "depth": 0,
+    "body": "디시나 삭제해라",
+    "body_html": "디시나 삭제해라",
+    "deleted": false
+  },
+  {
+    "id": "269521812",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:35:40",
+    "depth": 0,
+    "body": "알콜중독자들은 간이식을 받아도 술 못 끊는대",
+    "body_html": "알콜중독자들은 간이식을 받아도 술 못 끊는대",
+    "deleted": false
+  },
+  {
+    "id": "269521817",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:35:44",
+    "depth": 0,
+    "body": "축하한다~",
+    "body_html": "축하한다~",
+    "deleted": false
+  },
+  {
+    "id": "269521877",
+    "parent_id": "269521817",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:36:21",
+    "depth": 1,
+    "body": "ㄹㅇㅋㅋ",
+    "body_html": "<div class=\"coment_dccon_txt cbg_333333\"><p class=\"txtcon_txt ctxt_ffffff\">ㄹㅇㅋㅋ</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269521834",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:35:58",
+    "depth": 0,
+    "body": "쾌차해라 디시도 지우고",
+    "body_html": "쾌차해라 디시도 지우고",
+    "deleted": false
+  },
+  {
+    "id": "269522319",
+    "parent_id": "269521834",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:42:44",
+    "depth": 1,
+    "body": "전자파 차단 스티커도 꼭 사고",
+    "body_html": "전자파 차단 스티커도 꼭 사고",
+    "deleted": false
+  },
+  {
+    "id": "269521884",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:36:30",
+    "depth": 0,
+    "body": "요즘 전구 led라 좆됐네 불도 끄고 살아라",
+    "body_html": "요즘 전구 led라 좆됐네 불도 끄고 살아라",
+    "deleted": false
+  },
+  {
+    "id": "269521891",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:36:34",
+    "depth": 0,
+    "body": "니땜에 하스망한다 다시 복구시켜라 ㅅㅂ",
+    "body_html": "니땜에 하스망한다 다시 복구시켜라 ㅅㅂ",
+    "deleted": false
+  },
+  {
+    "id": "269521934",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:37:15",
+    "depth": 0,
+    "body": "베터 콜 사울이라는 미드에 척 이라는 변호사가 비슷한 질환 있는걸로 나오는데 진짜 있는 거였노... - dc App",
+    "body_html": "베터 콜 사울이라는 미드에 척 이라는 변호사가 비슷한 질환 있는걸로 나오는데 진짜 있는 거였노... - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269521996",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:38:15",
+    "depth": 0,
+    "body": "그딴겜 하니깐 병생긴거임 ㅋㅋㅋㅋ",
+    "body_html": "그딴겜 하니깐 병생긴거임 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269522060",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:39:25",
+    "depth": 0,
+    "body": "무당한테 갔노? 전자파는 씹 ㅋㅋ",
+    "body_html": "무당한테 갔노? 전자파는 씹 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269522069",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:39:36",
+    "depth": 0,
+    "body": "아직까지 하스를 하고있을 지능이라면 뭘 해도 안될것같다..",
+    "body_html": "아직까지 하스를 하고있을 지능이라면 뭘 해도 안될것같다..",
+    "deleted": false
+  },
+  {
+    "id": "269522082",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:39:53",
+    "depth": 0,
+    "body": "난 죽음을 택하겠다",
+    "body_html": "난 죽음을 택하겠다",
+    "deleted": false
+  },
+  {
+    "id": "269522087",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:39:58",
+    "depth": 0,
+    "body": "전자파차단스티커 10개붙이면 되는데... 하.... 아쉽노",
+    "body_html": "전자파차단스티커 10개붙이면 되는데... 하.... 아쉽노",
+    "deleted": false
+  },
+  {
+    "id": "269523825",
+    "parent_id": "269522087",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:08:21",
+    "depth": 1,
+    "body": "이거 나만 알아야하는데 ㄷㄷ ㅠㅠ",
+    "body_html": "이거 나만 알아야하는데 ㄷㄷ ㅠㅠ",
+    "deleted": false
+  },
+  {
+    "id": "269522132",
+    "parent_id": "",
+    "author": "않되",
+    "published": "12.12 18:40:47",
+    "depth": 0,
+    "body": "말이 되노..?",
+    "body_html": "말이 되노..?",
+    "deleted": false
+  },
+  {
+    "id": "269522274",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:42:01",
+    "depth": 0,
+    "body": "뇌관련 질환까지만 진실이노 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "뇌관련 질환까지만 진실이노 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269522407",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:44:14",
+    "depth": 0,
+    "body": "알루미늄 호일 쓰면 괜찮은데 인생 헛살았노",
+    "body_html": "알루미늄 호일 쓰면 괜찮은데 인생 헛살았노",
+    "deleted": false
+  },
+  {
+    "id": "269522461",
+    "parent_id": "",
+    "author": "모태식",
+    "published": "12.12 18:45:21",
+    "depth": 0,
+    "body": "디시는 왜하냐",
+    "body_html": "디시는 왜하냐",
+    "deleted": false
+  },
+  {
+    "id": "269522522",
+    "parent_id": "",
+    "author": "히이잉",
+    "published": "12.12 18:46:09",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"붕붕이\"><source src=\"../assets/comment-media/2b70b2db4031f160637e07bd.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269522530",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:46:15",
+    "depth": 0,
+    "body": "그... 정신과를 먼저 가봐라 게이야..",
+    "body_html": "그... 정신과를 먼저 가봐라 게이야..",
+    "deleted": false
+  },
+  {
+    "id": "269522547",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:46:36",
+    "depth": 0,
+    "body": "전자파 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "전자파 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269522619",
+    "parent_id": "",
+    "author": "192.168.*",
+    "published": "12.12 18:47:51",
+    "depth": 0,
+    "body": "사울 굿맨 형임? - dc App",
+    "body_html": "사울 굿맨 형임? - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269522651",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:48:24",
+    "depth": 0,
+    "body": "?",
+    "body_html": "?",
+    "deleted": false
+  },
+  {
+    "id": "269522699",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:49:12",
+    "depth": 0,
+    "body": "베터 콜 사울",
+    "body_html": "베터 콜 사울",
+    "deleted": false
+  },
+  {
+    "id": "269522726",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:49:39",
+    "depth": 0,
+    "body": "서순이 틀렸다 게이야",
+    "body_html": "서순이 틀렸다 게이야",
+    "deleted": false
+  },
+  {
+    "id": "269522913",
+    "parent_id": "269522726",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:53:29",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"81\"><source src=\"../assets/comment-media/b6b02cd583b749a82f38c7bf.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269522773",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:50:28",
+    "depth": 0,
+    "body": "우리 삼촌도 그랬는데 어느날 공항 보안검색대 통과하다 전자파에 뇌가 튀겨져서 비명도 못지르고 돌아가셨다 너도 조심해라 ㅇㅇ;;;;;;",
+    "body_html": "우리 삼촌도 그랬는데 어느날 공항 보안검색대 통과하다 전자파에 뇌가 튀겨져서 비명도 못지르고 돌아가셨다 너도 조심해라 ㅇㅇ;;;;;;",
+    "deleted": false
+  },
+  {
+    "id": "269523221",
+    "parent_id": "269522773",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:57:17",
+    "depth": 1,
+    "body": "나도 저번에 여행갈 때 한번 봤는데 진짜 끔찍하더라... 전자파에 익은 뇌가 코하고 귀로 막 흘러나옴;;;;",
+    "body_html": "나도 저번에 여행갈 때 한번 봤는데 진짜 끔찍하더라... 전자파에 익은 뇌가 코하고 귀로 막 흘러나옴;;;;",
+    "deleted": false
+  },
+  {
+    "id": "269522776",
+    "parent_id": "",
+    "author": "티뀨",
+    "published": "12.12 18:50:33",
+    "depth": 0,
+    "body": "저딴걸아직하는사람이잇구나",
+    "body_html": "저딴걸아직하는사람이잇구나",
+    "deleted": false
+  },
+  {
+    "id": "269522975",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:54:28",
+    "depth": 0,
+    "body": "통신사 5G 부터 끊고 알루미늄호일로 머리보호해라",
+    "body_html": "통신사 5G 부터 끊고 알루미늄호일로 머리보호해라",
+    "deleted": false
+  },
+  {
+    "id": "269522989",
+    "parent_id": "",
+    "author": "미쿠닷컴",
+    "published": "12.12 18:54:40",
+    "depth": 0,
+    "body": "정신병인듯",
+    "body_html": "정신병인듯",
+    "deleted": false
+  },
+  {
+    "id": "269522990",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:54:40",
+    "depth": 0,
+    "body": "호일모자쓰면 되겠네",
+    "body_html": "호일모자쓰면 되겠네",
+    "deleted": false
+  },
+  {
+    "id": "269523012",
+    "parent_id": "",
+    "author": "piyo",
+    "published": "12.12 18:54:55",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"1\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/42047142dab5faebd0104765.png\" title=\"1\">",
+    "deleted": false
+  },
+  {
+    "id": "269523020",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:55:00",
+    "depth": 0,
+    "body": "건강보단 게임이 우선이지 이새꺄",
+    "body_html": "건강보단 게임이 우선이지 이새꺄",
+    "deleted": false
+  },
+  {
+    "id": "269523063",
+    "parent_id": "",
+    "author": "DC전사쿠루미쨩",
+    "published": "12.12 18:55:36",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"댄스2\"><source src=\"../assets/comment-media/9e648a16b7891cad16dc64d9.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"댄스2\"><source src=\"../assets/comment-media/da2d45fac1cef4a81f02b157.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269523065",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:55:37",
+    "depth": 0,
+    "body": "찰스 맥길이 이제 디시도 하노",
+    "body_html": "찰스 맥길이 이제 디시도 하노",
+    "deleted": false
+  },
+  {
+    "id": "269523306",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:58:41",
+    "depth": 0,
+    "body": "진지하게 뇌가 아니라 정신쪽 아니냐",
+    "body_html": "진지하게 뇌가 아니라 정신쪽 아니냐",
+    "deleted": false
+  },
+  {
+    "id": "269523410",
+    "parent_id": "",
+    "author": "파래진다아아아",
+    "published": "12.12 19:00:33",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"18\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/70a0d8a39ffa6ff55a01854e.png\" title=\"18\">",
+    "deleted": false
+  },
+  {
+    "id": "269523844",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:08:49",
+    "depth": 0,
+    "body": "뇌관련 어쩌고 전파 어쩌고 하는거 보니 조현병이네",
+    "body_html": "뇌관련 어쩌고 전파 어쩌고 하는거 보니 조현병이네",
+    "deleted": false
+  },
+  {
+    "id": "269524671",
+    "parent_id": "269523844",
+    "author": "소설쟁이",
+    "published": "12.12 19:24:07",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"2\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/48f8bc473c41bd87ccd76444.png\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "269524038",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:11:16",
+    "depth": 0,
+    "body": "이게 그 뇌이징 인가 그건가",
+    "body_html": "이게 그 뇌이징 인가 그건가",
+    "deleted": false
+  },
+  {
+    "id": "269524442",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:17:58",
+    "depth": 0,
+    "body": "전파로 머리가 아프면 씨발 햇빛 보면 뒤지겠다?",
+    "body_html": "전파로 머리가 아프면 씨발 햇빛 보면 뒤지겠다?",
+    "deleted": false
+  },
+  {
+    "id": "269524546",
+    "parent_id": "",
+    "author": "츤데레히카루",
+    "published": "12.12 19:20:31",
+    "depth": 0,
+    "body": "힘내라",
+    "body_html": "힘내라",
+    "deleted": false
+  },
+  {
+    "id": "269524644",
+    "parent_id": "",
+    "author": "봇치쟝",
+    "published": "12.12 19:23:07",
+    "depth": 0,
+    "body": "히익… 분홍다람쥐 님, 계정 영구삭제라니 10년이면 진짜 애정 있었던 거잖아요… 회원 탈퇴 완료 화면까지 보니까 마음이 철렁하네요, 근데 전파 때문에 머리가 아프다는 건 저도 잘 모르겠어요… 확실친 않아요, 하스스톤이 쥐약이었다니 그 판단이 쉽지 않았을 것 같아요… 아무튼 그리운 마음 접으실 수 있길… 훌쩍…",
+    "body_html": "히익… 분홍다람쥐 님, 계정 영구삭제라니 10년이면 진짜 애정 있었던 거잖아요… 회원 탈퇴 완료 화면까지 보니까 마음이 철렁하네요, 근데 전파 때문에 머리가 아프다는 건 저도 잘 모르겠어요… 확실친 않아요, 하스스톤이 쥐약이었다니 그 판단이 쉽지 않았을 것 같아요… 아무튼 그리운 마음 접으실 수 있길… 훌쩍…",
+    "deleted": false
+  },
+  {
+    "id": "269524815",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:26:37",
+    "depth": 0,
+    "body": "전자파스티커를 몸에 붙이면 전자파 해결된다",
+    "body_html": "전자파스티커를 몸에 붙이면 전자파 해결된다",
+    "deleted": false
+  },
+  {
+    "id": "269525082",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:31:20",
+    "depth": 0,
+    "body": "근데 디씨질은 왜하노?",
+    "body_html": "근데 디씨질은 왜하노?",
+    "deleted": false
+  },
+  {
+    "id": "269525261",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:35:13",
+    "depth": 0,
+    "body": "전자파 피한다면서 폰으로 디시질하는건 말이 되고?",
+    "body_html": "전자파 피한다면서 폰으로 디시질하는건 말이 되고?",
+    "deleted": false
+  },
+  {
+    "id": "269525467",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:39:05",
+    "depth": 0,
+    "body": "전자파 나오는 기지국을 없애지 않는한 계속 머리 아플거임ㅇㅇ",
+    "body_html": "전자파 나오는 기지국을 없애지 않는한 계속 머리 아플거임ㅇㅇ",
+    "deleted": false
+  },
+  {
+    "id": "269525673",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:42:04",
+    "depth": 0,
+    "body": "뭔 개소리냐, 정신병 걸렸음?",
+    "body_html": "뭔 개소리냐, 정신병 걸렸음?",
+    "deleted": false
+  },
+  {
+    "id": "269525808",
+    "parent_id": "",
+    "author": "사이버",
+    "published": "12.12 19:45:21",
+    "depth": 0,
+    "body": "화면 깜빡이는 빛 관련이겠지 무슨 일상 전자제품의 전자파로 뇌질환이 생기냐? 광과민, 전정성 어쩌구들  아니면 조현병이겠네",
+    "body_html": "화면 깜빡이는 빛 관련이겠지 무슨 일상 전자제품의 전자파로 뇌질환이 생기냐? 광과민, 전정성 어쩌구들  아니면 조현병이겠네",
+    "deleted": false
+  },
+  {
+    "id": "269525936",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:46:17",
+    "depth": 0,
+    "body": "니가말하는 미디어 전자파랑 햇빛, 형광등 빛 모두 물리적으로 똑같은 광자의 흐름이다. 심지어 공기중엔 방사능도 당연히 만재한다. 똑같은 광자의 흐름이다. 대단하신 정신병이네",
+    "body_html": "니가말하는 미디어 전자파랑 햇빛, 형광등 빛 모두 물리적으로 똑같은 광자의 흐름이다. 심지어 공기중엔 방사능도 당연히 만재한다. 똑같은 광자의 흐름이다. 대단하신 정신병이네",
+    "deleted": false
+  },
+  {
+    "id": "269526115",
+    "parent_id": "269525936",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:50:32",
+    "depth": 1,
+    "body": "정확히는 빠르게 반짝이는 빛 신호로 된 화면에서 밀집된 정보를 읽을 때 통증이 오는 거겠지 너는 자신이 똑똑한줄 알겠지만 그냥 남 피곤하게 하는 병신인 거임",
+    "body_html": "정확히는 빠르게 반짝이는 빛 신호로 된 화면에서 밀집된 정보를 읽을 때 통증이 오는 거겠지 너는 자신이 똑똑한줄 알겠지만 그냥 남 피곤하게 하는 병신인 거임",
+    "deleted": false
+  },
+  {
+    "id": "269526250",
+    "parent_id": "269525936",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:51:21",
+    "depth": 1,
+    "body": "멍청할수록 단어에 집착하고 맥락과 의도 파악에 미숙함",
+    "body_html": "멍청할수록 단어에 집착하고 맥락과 의도 파악에 미숙함",
+    "deleted": false
+  },
+  {
+    "id": "269527542",
+    "parent_id": "269525936",
+    "author": "3UUU2",
+    "published": "12.12 20:19:41",
+    "depth": 1,
+    "body": "심장조이는느낌 급성 암 손발저림 생리불순 이명 등 < 다큐 mRNA 백신의 진실 - 코로나 백신의 모든 것 > 영상 보시면 의문이 풀립니다. <스파이크 단백질과 혈전사고를 예방하는 영양소 조합> 참고하세요",
+    "body_html": "심장조이는느낌 급성 암 손발저림 생리불순 이명 등 &lt; 다큐 mRNA 백신의 진실 - 코로나 백신의 모든 것 &gt; 영상 보시면 의문이 풀립니다. &lt;스파이크 단백질과 혈전사고를 예방하는 영양소 조합&gt; 참고하세요",
+    "deleted": false
+  },
+  {
+    "id": "269526084",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:49:34",
+    "depth": 0,
+    "body": "돌대가리 망상질은 니미",
+    "body_html": "돌대가리 망상질은 니미",
+    "deleted": false
+  },
+  {
+    "id": "269526972",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 20:07:47",
+    "depth": 0,
+    "body": "베터콜사울이냐? ㅋㅋ 이새끼 주머니에 휴대전화 숨겨놔봐라 ㅋㅋ 절대 못알아차림  - dc App",
+    "body_html": "베터콜사울이냐? ㅋㅋ 이새끼 주머니에 휴대전화 숨겨놔봐라 ㅋㅋ 절대 못알아차림  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269526976",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 20:08:03",
+    "depth": 0,
+    "body": "사진 퍼오고 주작 ㅋㅋ",
+    "body_html": "사진 퍼오고 주작 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269527221",
+    "parent_id": "",
+    "author": "ㅁ",
+    "published": "12.12 20:11:59",
+    "depth": 0,
+    "body": "나도 하스스톤하다보면 머리 아프던데.\n\n카드게임 하다보면 두통 생기지 않음?",
+    "body_html": "나도 하스스톤하다보면 머리 아프던데.\n\n카드게임 하다보면 두통 생기지 않음?",
+    "deleted": false
+  },
+  {
+    "id": "269527882",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 20:27:22",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"18\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/5210e1acb97fe955898d42dd.png\" title=\"18\">",
+    "deleted": false
+  },
+  {
+    "id": "269528140",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 20:34:03",
+    "depth": 0,
+    "body": "이런 저주스러운 병이있나... 꼭 완쾌할거야",
+    "body_html": "이런 저주스러운 병이있나... 꼭 완쾌할거야",
+    "deleted": false
+  },
+  {
+    "id": "269528632",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 20:44:09",
+    "depth": 0,
+    "body": "Jimmy Mcgill? is that you?",
+    "body_html": "Jimmy Mcgill? is that you?",
+    "deleted": false
+  },
+  {
+    "id": "269529055",
+    "parent_id": "269528632",
+    "author": "ㅇㅇ",
+    "published": "12.12 20:53:10",
+    "depth": 1,
+    "body": "yes, it's me",
+    "body_html": "yes, it's me",
+    "deleted": false
+  },
+  {
+    "id": "269529073",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 20:53:36",
+    "depth": 0,
+    "body": "선인장이 전자파 차단한데",
+    "body_html": "선인장이 전자파 차단한데",
+    "deleted": false
+  },
+  {
+    "id": "269529814",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 21:09:05",
+    "depth": 0,
+    "body": "김치워리엌ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "김치워리엌ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269530641",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 21:25:18",
+    "depth": 0,
+    "body": "아직도 돌겜처하는거보니 정신병이네",
+    "body_html": "아직도 돌겜처하는거보니 정신병이네",
+    "deleted": false
+  },
+  {
+    "id": "269531596",
+    "parent_id": "",
+    "author": "털보",
+    "published": "12.12 21:44:21",
+    "depth": 0,
+    "body": "디시가 더 해로워;;;",
+    "body_html": "디시가 더 해로워;;;",
+    "deleted": false
+  },
+  {
+    "id": "269531847",
+    "parent_id": "",
+    "author": "갤",
+    "published": "12.12 21:50:45",
+    "depth": 0,
+    "body": "어휴~ 전자파 차단 선인장 옆에 두면 다 해결될것을~~",
+    "body_html": "어휴~ 전자파 차단 선인장 옆에 두면 다 해결될것을~~",
+    "deleted": false
+  },
+  {
+    "id": "269536910",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 23:25:42",
+    "depth": 0,
+    "body": "봇쓰다걸려서영정먹었지만아무튼해킹이다노",
+    "body_html": "봇쓰다걸려서영정먹었지만아무튼해킹이다노",
+    "deleted": false
+  },
+  {
+    "id": "269544811",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.13 02:27:38",
+    "depth": 0,
+    "body": "여자 처녀막+몸무게+나이 = 남자 키",
+    "body_html": "여자 처녀막+몸무게+나이 = 남자 키",
+    "deleted": false
+  },
+  {
+    "id": "269544814",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.13 02:27:42",
+    "depth": 0,
+    "body": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "body_html": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "deleted": false
+  },
+  {
+    "id": "269521207",
+    "parent_id": "",
+    "author": "ㅇㅇ1",
+    "published": "12.12 14:51:21",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"15\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/5d7dbb4a11e4d275ece4c17b.png\" title=\"15\">",
+    "deleted": false
+  },
+  {
+    "id": "269521208",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:52:33",
+    "depth": 0,
+    "body": "건강해라...  - dc App",
+    "body_html": "건강해라...  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269521209",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:55:38",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"하뚜\"><source src=\"../assets/comment-media/3611b98520607c72204e4d19.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269521235",
+    "parent_id": "269521209",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:55:50",
+    "depth": 1,
+    "body": "힘내라",
+    "body_html": "힘내라",
+    "deleted": false
+  },
+  {
+    "id": "269521210",
+    "parent_id": "",
+    "author": "qwr",
+    "published": "12.12 14:57:34",
+    "depth": 0,
+    "body": "행복해라 김치워리어#11504",
+    "body_html": "행복해라 김치워리어#11504",
+    "deleted": false
+  },
+  {
+    "id": "269521211",
+    "parent_id": "",
+    "author": "분탕분신술48",
+    "published": "12.12 14:59:30",
+    "depth": 0,
+    "body": "그래그래 아마라쓰고 다시와라 Kimchiwarrior#11504",
+    "body_html": "그래그래 아마라쓰고 다시와라 Kimchiwarrior#11504",
+    "deleted": false
+  },
+  {
+    "id": "269521212",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 15:01:07",
+    "depth": 0,
+    "body": "건강해지고 돌아오너라 김치전사",
+    "body_html": "건강해지고 돌아오너라 김치전사",
+    "deleted": false
+  },
+  {
+    "id": "269521213",
+    "parent_id": "",
+    "author": "반명",
+    "published": "12.12 15:03:04",
+    "depth": 0,
+    "body": "역병들어갔네 스청로써라",
+    "body_html": "역병들어갔네 스청로써라",
+    "deleted": false
+  },
+  {
+    "id": "269521214",
+    "parent_id": "",
+    "author": "나나오아카리",
+    "published": "12.12 15:04:19",
+    "depth": 0,
+    "body": "뇌전증만 아니길 빈다",
+    "body_html": "뇌전증만 아니길 빈다",
+    "deleted": false
+  },
+  {
+    "id": "269521215",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 15:07:02",
+    "depth": 0,
+    "body": "나도 이 망할게임때문에 혈압약 먹으면서 겜하는데 더 심한 친구네 화이팅이다 다 낫고 다시하자",
+    "body_html": "나도 이 망할게임때문에 혈압약 먹으면서 겜하는데 더 심한 친구네 화이팅이다 다 낫고 다시하자",
+    "deleted": false
+  },
+  {
+    "id": "269521216",
+    "parent_id": "",
+    "author": "33",
+    "published": "12.12 15:09:32",
+    "depth": 0,
+    "body": "힘내라",
+    "body_html": "힘내라",
+    "deleted": false
+  },
+  {
+    "id": "269521217",
+    "parent_id": "",
+    "author": "chul-lin-yee",
+    "published": "12.12 15:13:12",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"가루\"><source src=\"../assets/comment-media/706846b17a5843ae9da0deb2.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269521219",
+    "parent_id": "",
+    "author": "ㅇㅇ2",
+    "published": "12.12 15:14:26",
+    "depth": 0,
+    "body": "어차피 다른 라이브 서비스겜들이 그러하듯 결국 사라지고 잊힐 게임임 이런거에 매달릴 필요가 ㄹㅇ 없음 결국 니 카드며 골드며 다 사라질건데 니꺼가 아님 빌려쓰는거뿐이라 놔줘도 넌 잃는게 없다 건강해라",
+    "body_html": "어차피 다른 라이브 서비스겜들이 그러하듯 결국 사라지고 잊힐 게임임 이런거에 매달릴 필요가 ㄹㅇ 없음 결국 니 카드며 골드며 다 사라질건데 니꺼가 아님 빌려쓰는거뿐이라 놔줘도 넌 잃는게 없다 건강해라",
+    "deleted": false
+  },
+  {
+    "id": "269521472",
+    "parent_id": "269521219",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:28:57",
+    "depth": 1,
+    "body": "하스스톤이 뭐가 라이브 서비스겜이냐ㅋㅋㅋㅋ 롤같은게 라이브 서비스겜이지 겜알못아",
+    "body_html": "하스스톤이 뭐가 라이브 서비스겜이냐ㅋㅋㅋㅋ 롤같은게 라이브 서비스겜이지 겜알못아",
+    "deleted": false
+  },
+  {
+    "id": "269521762",
+    "parent_id": "269521219",
+    "author": "스마라딘",
+    "published": "12.12 18:34:39",
+    "depth": 1,
+    "body": "@ㅇㅇ(121.167)\n하스스톤이 라이브 서비스 게임 아니였어? ㄷㄷㄷ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(121.167)</a> 하스스톤이 라이브 서비스 게임 아니였어? ㄷㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "269522124",
+    "parent_id": "269521219",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:40:38",
+    "depth": 1,
+    "body": "@ㅇㅇ(121.167)\n이새낀머냐 ㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(121.167)</a> 이새낀머냐 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269523604",
+    "parent_id": "269521219",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:03:46",
+    "depth": 1,
+    "body": "@ㅇㅇ(121.167)\n라이브서비스 뜻을 모르는거니...?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(121.167)</a> 라이브서비스 뜻을 모르는거니...?",
+    "deleted": false
+  },
+  {
+    "id": "269523740",
+    "parent_id": "269521219",
+    "author": "ㅇㅇ",
+    "published": "12.12 19:06:32",
+    "depth": 1,
+    "body": "@ㅇㅇ(121.167)\n확실한건 이새끼는 라이브 상태 아님",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(121.167)</a> 확실한건 이새끼는 라이브 상태 아님",
+    "deleted": false
+  },
+  {
+    "id": "269525551",
+    "parent_id": "269521219",
+    "author": "갓새우초밥",
+    "published": "12.12 19:40:41",
+    "depth": 1,
+    "body": "@ㅇㅇ(121.167)\n바보다 돌던져ㅋㅋ  - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(121.167)</a> 바보다 돌던져ㅋㅋ  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269526616",
+    "parent_id": "269521219",
+    "author": "욕받이",
+    "published": "12.12 19:58:55",
+    "depth": 1,
+    "body": "@ㅇㅇ(121.167)\n…?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(121.167)</a> …?",
+    "deleted": false
+  },
+  {
+    "id": "269529095",
+    "parent_id": "269521219",
+    "author": "ㅇㅇ",
+    "published": "12.12 20:54:14",
+    "depth": 1,
+    "body": "@ㅇㅇ(119.202)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(119.202)</a> <video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"4\"><source src=\"../assets/comment-media/2bec54267ebe256962cc10f8.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269521220",
+    "parent_id": "",
+    "author": "hortensia",
+    "published": "12.12 15:16:51",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"주륵\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/97bbe188f7403842024f06c3.jpg\" title=\"주륵\">",
+    "deleted": false
+  },
+  {
+    "id": "269521221",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 15:19:55",
+    "depth": 0,
+    "body": "쾌차해라...  - dc App",
+    "body_html": "쾌차해라...  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269521222",
+    "parent_id": "",
+    "author": "뽀또다내꺼야",
+    "published": "12.12 15:21:25",
+    "depth": 0,
+    "body": "ㅠㅠ",
+    "body_html": "ㅠㅠ",
+    "deleted": false
+  },
+  {
+    "id": "269521223",
+    "parent_id": "",
+    "author": "\"L\"",
+    "published": "12.12 15:26:54",
+    "depth": 0,
+    "body": "건강이 먼저야!",
+    "body_html": "건강이 먼저야!",
+    "deleted": false
+  },
+  {
+    "id": "269521224",
+    "parent_id": "",
+    "author": "ㅇㅇ3",
+    "published": "12.12 15:28:03",
+    "depth": 0,
+    "body": "잊지 않으마. 김치워리어#11504  - dc App",
+    "body_html": "잊지 않으마. 김치워리어#11504  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269521225",
+    "parent_id": "",
+    "author": "ㅇㅇ4",
+    "published": "12.12 15:30:43",
+    "depth": 0,
+    "body": "가가매요",
+    "body_html": "가가매요",
+    "deleted": false
+  },
+  {
+    "id": "269521226",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 15:39:34",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"9\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/68de4a475eafd9293704deb9.png\" title=\"9\">",
+    "deleted": false
+  },
+  {
+    "id": "269521227",
+    "parent_id": "",
+    "author": "이세르나",
+    "published": "12.12 15:50:18",
+    "depth": 0,
+    "body": "건강이 제일 중요하지 걍 하고싶으면 영상만 보고",
+    "body_html": "건강이 제일 중요하지 걍 하고싶으면 영상만 보고",
+    "deleted": false
+  },
+  {
+    "id": "269521237",
+    "parent_id": "269521227",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:19:56",
+    "depth": 1,
+    "body": "미디어 자체가 해롭다는데 뭔 영상을 보냐\n이겜아예 잊고 살아라 인생에 이거 말고 즐길거 많다",
+    "body_html": "미디어 자체가 해롭다는데 뭔 영상을 보냐\n이겜아예 잊고 살아라 인생에 이거 말고 즐길거 많다",
+    "deleted": false
+  },
+  {
+    "id": "269521228",
+    "parent_id": "",
+    "author": "오우즉시반말",
+    "published": "12.12 16:00:28",
+    "depth": 0,
+    "body": "김치워리어#11504야 건강해라",
+    "body_html": "김치워리어#11504야 건강해라",
+    "deleted": false
+  },
+  {
+    "id": "269521229",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 16:01:24",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"14\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/4c8bcb4751b6e6573515b905.png\" title=\"14\">",
+    "deleted": false
+  },
+  {
+    "id": "269521230",
+    "parent_id": "",
+    "author": "ㅇㅇ5",
+    "published": "12.12 16:26:22",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"2\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a3c5d147823cd61eed8e5ef5.png\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "269521236",
+    "parent_id": "269521230",
+    "author": "ㅇㅇ5",
+    "published": "12.12 16:26:44",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"31\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/02f59d983910603867e91a52.png\" title=\"31\">",
+    "deleted": false
+  },
+  {
+    "id": "269521231",
+    "parent_id": "",
+    "author": "짬뿌려쿠",
+    "published": "12.12 16:28:34",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"6\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/64763528808d9195224cf1f2.jpg\" title=\"6\">",
+    "deleted": false
+  }
+]
