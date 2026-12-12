@@ -1,0 +1,272 @@
+[
+  {
+    "id": "269491037",
+    "parent_id": "",
+    "author": "EXERCENS",
+    "published": "12.12 06:30:47",
+    "depth": 0,
+    "body": "이게 왜 되는 건데",
+    "body_html": "이게 왜 되는 건데",
+    "deleted": false
+  },
+  {
+    "id": "269491038",
+    "parent_id": "",
+    "author": "대충만든닉",
+    "published": "12.12 06:31:24",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"4\"><source src=\"../assets/comment-media/a4ac8fbfe128537b431cac32.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269491829",
+    "parent_id": "269491038",
+    "author": "2456778",
+    "published": "12.12 07:48:01",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"19\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/26aa83da453cc7fcb6ec7070.png\" title=\"19\">",
+    "deleted": false
+  },
+  {
+    "id": "269491039",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 06:37:51",
+    "depth": 0,
+    "body": "미쳤네",
+    "body_html": "미쳤네",
+    "deleted": false
+  },
+  {
+    "id": "269491040",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 06:39:46",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"001\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/5994b72d3e0cb4ff2ac6dc28.png\" title=\"001\">",
+    "deleted": false
+  },
+  {
+    "id": "269491748",
+    "parent_id": "269491040",
+    "author": "2456778",
+    "published": "12.12 07:45:53",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"6\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/d3e5d1c94d811b6f25364b97.png\" title=\"6\">",
+    "deleted": false
+  },
+  {
+    "id": "269491083",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.12 07:17:29",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"우와\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/3ceec00bb2a2e80641aa8802.png\" title=\"우와\">",
+    "deleted": false
+  },
+  {
+    "id": "269491744",
+    "parent_id": "269491083",
+    "author": "2456778",
+    "published": "12.12 07:45:45",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"17\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/38d8e7c0f9c2bfb835e6de1a.png\" title=\"17\">",
+    "deleted": false
+  },
+  {
+    "id": "269491775",
+    "parent_id": "269491083",
+    "author": "조미",
+    "published": "12.12 07:46:10",
+    "depth": 1,
+    "body": "@2456778",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@2456778</a> <img alt=\"헤헤\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/2fb02b0b28fbd6315aa95683.png\" title=\"헤헤\">",
+    "deleted": false
+  },
+  {
+    "id": "269491089",
+    "parent_id": "",
+    "author": "楚覇王 項羽",
+    "published": "12.12 07:17:43",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"94\"><source src=\"../assets/comment-media/b2472b6d33d71ae5b1255f2c.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"94\"><source src=\"../assets/comment-media/74d19a7a9160a241ebe039d1.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269491740",
+    "parent_id": "269491089",
+    "author": "2456778",
+    "published": "12.12 07:45:38",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"11\"><source src=\"../assets/comment-media/61cf087634d5b4b4c21adb0a.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269491785",
+    "parent_id": "269491089",
+    "author": "楚覇王 項羽",
+    "published": "12.12 07:46:36",
+    "depth": 1,
+    "body": "@2456778",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@2456778</a> <video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"9\"><source src=\"../assets/comment-media/9acd1365b937766e6bb471f8.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"10\"><source src=\"../assets/comment-media/5f4d445acd812adc06ee899b.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269491090",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 07:17:49",
+    "depth": 0,
+    "body": "매 세대마다 원시적으로 퇴화하며 불확실하게 지적능력을 계승하는 작업은 끝을 맞이할것임.",
+    "body_html": "매 세대마다 원시적으로 퇴화하며 불확실하게 지적능력을 계승하는 작업은 끝을 맞이할것임.",
+    "deleted": false
+  },
+  {
+    "id": "269491369",
+    "parent_id": "269491090",
+    "author": "ㅇㅇ",
+    "published": "12.12 07:30:18",
+    "depth": 1,
+    "body": "그건 지금 도태되서 깔개하는 너의 뇌피셜 바램일뿐이고 ㅋㅋㅋ",
+    "body_html": "그건 지금 도태되서 깔개하는 너의 뇌피셜 바램일뿐이고 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269491128",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 07:19:52",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"111\"><source src=\"../assets/comment-media/ae9b9638c0a740a1735038fc.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269491737",
+    "parent_id": "269491128",
+    "author": "2456778",
+    "published": "12.12 07:45:31",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"6\"><source src=\"../assets/comment-media/2a5e4189d0291c633bd1f2a4.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269491428",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 07:33:00",
+    "depth": 0,
+    "body": "클로드도 파이썬을 점점 안 쓰고 러스트로 옮겨간다 하던데 그 끝은 저게 되겠구나 인간의 이해가 필요없는 언어 속도와 효율 중심 언어로 옮겨가겠네 재귀개선 본격적으로 하면 인간은 뜯어봐도 이해못할듯",
+    "body_html": "클로드도 파이썬을 점점 안 쓰고 러스트로 옮겨간다 하던데 그 끝은 저게 되겠구나 인간의 이해가 필요없는 언어 속도와 효율 중심 언어로 옮겨가겠네 재귀개선 본격적으로 하면 인간은 뜯어봐도 이해못할듯",
+    "deleted": false
+  },
+  {
+    "id": "269491832",
+    "parent_id": "269491428",
+    "author": "ㅇㅇ",
+    "published": "12.12 07:48:13",
+    "depth": 1,
+    "body": "버튜버보고 반일충에 이제는 특슬람이아? 참 투명하네",
+    "body_html": "버튜버보고 반일충에 이제는 특슬람이아? 참 투명하네",
+    "deleted": false
+  },
+  {
+    "id": "269491458",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 07:34:21",
+    "depth": 0,
+    "body": "신기하네",
+    "body_html": "신기하네",
+    "deleted": false
+  },
+  {
+    "id": "269491731",
+    "parent_id": "",
+    "author": "2456778",
+    "published": "12.12 07:45:24",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"4\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/37e6973e0b5ef0187f37bcb4.png\" title=\"4\">",
+    "deleted": false
+  },
+  {
+    "id": "269491788",
+    "parent_id": "269491731",
+    "author": "조미",
+    "published": "12.12 07:46:43",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"161\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/72660920fb49c67e180676c7.png\" title=\"161\">",
+    "deleted": false
+  },
+  {
+    "id": "269493513",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 08:43:50",
+    "depth": 0,
+    "body": "저걸보고도 ai의 힘을 이해 못하는인간은 문맹이다",
+    "body_html": "저걸보고도 ai의 힘을 이해 못하는인간은 문맹이다",
+    "deleted": false
+  },
+  {
+    "id": "269499002",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 10:55:51",
+    "depth": 0,
+    "body": "AI가 대체 못 하는 건 인간의 상상력이라더니 벌써 따잇 당했네 ㅋㅋㅋ",
+    "body_html": "AI가 대체 못 하는 건 인간의 상상력이라더니 벌써 따잇 당했네 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269499365",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 11:03:51",
+    "depth": 0,
+    "body": "저게 창의성이 있어 보이지는 않는데",
+    "body_html": "저게 창의성이 있어 보이지는 않는데",
+    "deleted": false
+  },
+  {
+    "id": "269500271",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 11:24:45",
+    "depth": 0,
+    "body": "햇살무늬 발작증 있는애들이 싫어합니다",
+    "body_html": "햇살무늬 발작증 있는애들이 싫어합니다",
+    "deleted": false
+  },
+  {
+    "id": "269540926",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.13 00:45:42",
+    "depth": 0,
+    "body": "여자 처녀막+몸무게+나이 = 남자 키",
+    "body_html": "여자 처녀막+몸무게+나이 = 남자 키",
+    "deleted": false
+  },
+  {
+    "id": "269540928",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.13 00:45:46",
+    "depth": 0,
+    "body": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "body_html": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "deleted": false
+  }
+]
