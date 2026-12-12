@@ -1,0 +1,382 @@
+[
+  {
+    "id": "269505784",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 11:22:38",
+    "depth": 0,
+    "body": "화가많노",
+    "body_html": "화가많노",
+    "deleted": false
+  },
+  {
+    "id": "269505785",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 11:23:06",
+    "depth": 0,
+    "body": "뭔 하다하다 네온 좆쓰레기를 가져다 비비냐.. 너 ai 안쓰지?",
+    "body_html": "뭔 하다하다 네온 좆쓰레기를 가져다 비비냐.. 너 ai 안쓰지?",
+    "deleted": false
+  },
+  {
+    "id": "269505787",
+    "parent_id": "269505785",
+    "author": "ㅇㅇ",
+    "published": "12.12 11:23:42",
+    "depth": 1,
+    "body": "벤치에서 따인게 팩트고 너보다  구독량 많음 - dc App",
+    "body_html": "벤치에서 따인게 팩트고 너보다  구독량 많음 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269505788",
+    "parent_id": "269505785",
+    "author": "야가다원툴",
+    "published": "12.12 12:26:38",
+    "depth": 1,
+    "body": "네온 괜찮은거같은데 내가 눈이너무낮나..?",
+    "body_html": "네온 괜찮은거같은데 내가 눈이너무낮나..?",
+    "deleted": false
+  },
+  {
+    "id": "269506062",
+    "parent_id": "269505785",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:26:24",
+    "depth": 1,
+    "body": "카본도 아니고 네온은 좆쓰레기임",
+    "body_html": "카본도 아니고 네온은 좆쓰레기임",
+    "deleted": false
+  },
+  {
+    "id": "269520747",
+    "parent_id": "269505785",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:18:32",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.119)\n네온이 아스트라 보다 말은 더 잘알아 먹더라 지피티는 요즘 개병신 같음",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.119)</a> 네온이 아스트라 보다 말은 더 잘알아 먹더라 지피티는 요즘 개병신 같음",
+    "deleted": false
+  },
+  {
+    "id": "269505786",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 11:25:33",
+    "depth": 0,
+    "body": "딴건모르겟는데 너무 출혈 심해서 다음에 또 어떤 창렬짓을 할지 감도안옴",
+    "body_html": "딴건모르겟는데 너무 출혈 심해서 다음에 또 어떤 창렬짓을 할지 감도안옴",
+    "deleted": false
+  },
+  {
+    "id": "269506007",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:25:35",
+    "depth": 0,
+    "body": "모모의 오나홀 등장!",
+    "body_html": "모모의 오나홀 등장!",
+    "deleted": false
+  },
+  {
+    "id": "269506079",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:26:42",
+    "depth": 0,
+    "body": "사용량 진짜 말이 안된느게 API 비용으로 계산하면 구독료는 진짜 안내는 수준인데 리셋권은 어떻게 계속던질수있는건지? 구독유저 연산은 슨상님이 해주시는건 아닐테고 진짜 그냥 배민쿠팡식 쿠폰뿌리기 출혈경쟁이라고 밖엔",
+    "body_html": "사용량 진짜 말이 안된느게 API 비용으로 계산하면 구독료는 진짜 안내는 수준인데 리셋권은 어떻게 계속던질수있는건지? 구독유저 연산은 슨상님이 해주시는건 아닐테고 진짜 그냥 배민쿠팡식 쿠폰뿌리기 출혈경쟁이라고 밖엔",
+    "deleted": false
+  },
+  {
+    "id": "269506185",
+    "parent_id": "269506079",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:29:12",
+    "depth": 1,
+    "body": "배민 쿠팡은 순이익이라도 잘나오니 출혈경쟁도 아님",
+    "body_html": "배민 쿠팡은 순이익이라도 잘나오니 출혈경쟁도 아님",
+    "deleted": false
+  },
+  {
+    "id": "269506112",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:27:23",
+    "depth": 0,
+    "body": "내부 모델은 있겠지만 아직 제품화가 덜 됐을거고 6.3아스트라가 현재 내놓을 수 있는 최고 수준의 모델인건 맞겠지, 점유율을 위해 출혈경쟁 하는 것도 맞지 ㅇㅇ",
+    "body_html": "내부 모델은 있겠지만 아직 제품화가 덜 됐을거고 6.3아스트라가 현재 내놓을 수 있는 최고 수준의 모델인건 맞겠지, 점유율을 위해 출혈경쟁 하는 것도 맞지 ㅇㅇ",
+    "deleted": false
+  },
+  {
+    "id": "269506143",
+    "parent_id": "269506112",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:28:12",
+    "depth": 1,
+    "body": "근데 성능이 그렇게 내려칠 정도는 아닌듯? 현시점에서 범용적으로는 가장 좋은 모델같으니",
+    "body_html": "근데 성능이 그렇게 내려칠 정도는 아닌듯? 현시점에서 범용적으로는 가장 좋은 모델같으니",
+    "deleted": false
+  },
+  {
+    "id": "269506177",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:28:58",
+    "depth": 0,
+    "body": "?? 주요 공식 및 독립 코딩 벤치마크에서는 GPT-6.3 Astra가 Gemini 4 Neon보다 전반적으로 우세합니다. 현재 보시는 게시글(디시인사이드 실시간 베스트 갤러리)의 주장은 사실과 다르며, 같은 페이지 목록에 올라온 특갤 벤치마크 평가 글이나 웹 아레나 1위 글처럼 6.3 Astra의 성능을 높게 평가하는 다른 게시글들과도 상반됩니다",
+    "body_html": "?? 주요 공식 및 독립 코딩 벤치마크에서는 GPT-6.3 Astra가 Gemini 4 Neon보다 전반적으로 우세합니다. 현재 보시는 게시글(디시인사이드 실시간 베스트 갤러리)의 주장은 사실과 다르며, 같은 페이지 목록에 올라온 특갤 벤치마크 평가 글이나 웹 아레나 1위 글처럼 6.3 Astra의 성능을 높게 평가하는 다른 게시글들과도 상반됩니다",
+    "deleted": false
+  },
+  {
+    "id": "269506324",
+    "parent_id": "269506177",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:32:34",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"7\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/19a3923c6b4efa2667c2d569.png\" title=\"7\">",
+    "deleted": false
+  },
+  {
+    "id": "269506288",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:31:14",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"젬위\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/d08307fd74a0bbe7192ca17c.png\" title=\"젬위\">",
+    "deleted": false
+  },
+  {
+    "id": "269506310",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:32:05",
+    "depth": 0,
+    "body": "상장 못하고 망할 수도 있겠지 재밌겠네",
+    "body_html": "상장 못하고 망할 수도 있겠지 재밌겠네",
+    "deleted": false
+  },
+  {
+    "id": "269506358",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:33:36",
+    "depth": 0,
+    "body": "이상하다 특갤은 근들갑 개좆되던데",
+    "body_html": "이상하다 특갤은 근들갑 개좆되던데",
+    "deleted": false
+  },
+  {
+    "id": "269508113",
+    "parent_id": "269506358",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:07:56",
+    "depth": 1,
+    "body": "특갤 근들갑 오르가즘느끼는년놈들 말 듣고 직접 돌려보면 \n또 실망함 ㅋㅋㅋㅋㅋ\n올해 씨발 채찍피티땜에 날린 시간만 얼마인지 씹;;;",
+    "body_html": "특갤 근들갑 오르가즘느끼는년놈들 말 듣고 직접 돌려보면 \n또 실망함 ㅋㅋㅋㅋㅋ\n올해 씨발 채찍피티땜에 날린 시간만 얼마인지 씹;;;",
+    "deleted": false
+  },
+  {
+    "id": "269509613",
+    "parent_id": "269506358",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:36:31",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.197)\n그거 없이 니 스스로만 일했으면 시간 더 아꼈다고? 진심임?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.197)</a> 그거 없이 니 스스로만 일했으면 시간 더 아꼈다고? 진심임?",
+    "deleted": false
+  },
+  {
+    "id": "269510117",
+    "parent_id": "269506358",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:46:06",
+    "depth": 1,
+    "body": "@ㅇㅇ(221.138)\n그래 또 베베 꼬아라 ㅋ\n클로드 썼으면 하루만에 끝날거 1주일동안 개삽질한 경우를 언급해야지?\n내가 스스로 혼자 일해서 뚝딱끝냈다고 댓글에 한줄 한단어라도 언급한적 있음? \n지능 장애임?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(221.138)</a> 그래 또 베베 꼬아라 ㅋ\n클로드 썼으면 하루만에 끝날거 1주일동안 개삽질한 경우를 언급해야지?\n내가 스스로 혼자 일해서 뚝딱끝냈다고 댓글에 한줄 한단어라도 언급한적 있음? \n지능 장애임?",
+    "deleted": false
+  },
+  {
+    "id": "269510271",
+    "parent_id": "269506358",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:48:35",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.197)\n그럼 너거가 처음부터 클로드랑 비교를 하면서 제대로 언급을 하던지 자기가 오해할만하게 써놓고ㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.197)</a> 그럼 너거가 처음부터 클로드랑 비교를 하면서 제대로 언급을 하던지 자기가 오해할만하게 써놓고ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269510490",
+    "parent_id": "269506358",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:51:29",
+    "depth": 1,
+    "body": "@ㅇㅇ(221.138)\n병신 내가오해하게 썼나? 내가 혼자 끝낼일을 지피티써서 일년내내 시간날렸다 이렇게 썻음? \n니가 뇌피셜로 상상해서 오역해놓고 남탓오지네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ\n클로드는 알긴 아냐? 제미나이는 알어? 요즘 ai 쓰는인간중에 온라인 llm 세개 모르는 인간이면 상종하지 말라던데 ㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(221.138)</a> 병신 내가오해하게 썼나? 내가 혼자 끝낼일을 지피티써서 일년내내 시간날렸다 이렇게 썻음? \n니가 뇌피셜로 상상해서 오역해놓고 남탓오지네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ\n클로드는 알긴 아냐? 제미나이는 알어? 요즘 ai 쓰는인간중에 온라인 llm 세개 모르는 인간이면 상종하지 말라던데 ㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269510557",
+    "parent_id": "269506358",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:52:34",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.197)\n뭔시발 니도 클로드 제미나이 그록 딥시크 등등 다른거 들어본적 없을거라고 멋대로 지레짐작하네ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.197)</a> 뭔시발 니도 클로드 제미나이 그록 딥시크 등등 다른거 들어본적 없을거라고 멋대로 지레짐작하네ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269510650",
+    "parent_id": "269506358",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:53:57",
+    "depth": 1,
+    "body": "@ㅇㅇ(221.138)\n그래 내가 쓰지도않은말 니가 뇌피셜로 떠든 그 방식 그대로 답한거야 ㅋㅋㅋㅋ\n어때? 개 좆같지? ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ\n그러니깐 헛소리 짓거리지말고 메모장에나 쓰고 지워라 그냥 ㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(221.138)</a> 그래 내가 쓰지도않은말 니가 뇌피셜로 떠든 그 방식 그대로 답한거야 ㅋㅋㅋㅋ\n어때? 개 좆같지? ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ\n그러니깐 헛소리 짓거리지말고 메모장에나 쓰고 지워라 그냥 ㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269521395",
+    "parent_id": "269506358",
+    "author": "ㅇㅇ",
+    "published": "12.12 18:27:48",
+    "depth": 1,
+    "body": "특갤은 삼전닉스 털어먹자며 ubi 찾는 찢갈이 새끼들이고",
+    "body_html": "특갤은 삼전닉스 털어먹자며 ubi 찾는 찢갈이 새끼들이고",
+    "deleted": false
+  },
+  {
+    "id": "269506569",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:37:18",
+    "depth": 0,
+    "body": "다음엔 쌀먹하겠지",
+    "body_html": "다음엔 쌀먹하겠지",
+    "deleted": false
+  },
+  {
+    "id": "269506805",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:42:34",
+    "depth": 0,
+    "body": "난꼭이렇게 지의견덧붙여서 확신하는애들은 뭔자신감인지 모르겠더라 너뭐되? 너현직임? 아님 업적작이라도 있어?",
+    "body_html": "난꼭이렇게 지의견덧붙여서 확신하는애들은 뭔자신감인지 모르겠더라 너뭐되? 너현직임? 아님 업적작이라도 있어?",
+    "deleted": false
+  },
+  {
+    "id": "269506856",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:44:32",
+    "depth": 0,
+    "body": "이미 오픈 AI가 먹고싶은 돈은 앤트로픽이 다 먹었는뎈ㅋㅋㅋ\n상장하면 볼만하겠노 ㅋㅋ",
+    "body_html": "이미 오픈 AI가 먹고싶은 돈은 앤트로픽이 다 먹었는뎈ㅋㅋㅋ\n상장하면 볼만하겠노 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269507183",
+    "parent_id": "269506856",
+    "author": "ㅇㅇ",
+    "published": "12.12 13:50:13",
+    "depth": 1,
+    "body": "돈 다 먹은 앤트로픽도 적자면 대체 AI로 돈은 어떻게 벌 수 있는거노 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "돈 다 먹은 앤트로픽도 적자면 대체 AI로 돈은 어떻게 벌 수 있는거노 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269507428",
+    "parent_id": "",
+    "author": "msnr",
+    "published": "12.12 13:54:53",
+    "depth": 0,
+    "body": "🤔\n합리적\n의심",
+    "body_html": "<div class=\"coment_dccon_txt cbg_b4b4e1\"><p class=\"txtcon_txt ctxt_333333\">🤔</p></div><div class=\"coment_dccon_txt cbg_b4b4e1\"><p class=\"txtcon_txt ctxt_ffffff\">합리적<br>의심</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269507575",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.12 13:57:30",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"우와\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/3ceec00bb2a2e80641aa8802.png\" title=\"우와\">",
+    "deleted": false
+  },
+  {
+    "id": "269508021",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:06:20",
+    "depth": 0,
+    "body": "특갤 떠벌거리는 고닉이랑 유동닉들 말 치고 \n지금 내가 직접돌려보니깐 여전히 채찍피티 멍청하긴하네 ㅋㅋㅋ \n20만원짜리 돈내야 좀 똑똑해지는식인가?",
+    "body_html": "특갤 떠벌거리는 고닉이랑 유동닉들 말 치고 \n지금 내가 직접돌려보니깐 여전히 채찍피티 멍청하긴하네 ㅋㅋㅋ \n20만원짜리 돈내야 좀 똑똑해지는식인가?",
+    "deleted": false
+  },
+  {
+    "id": "269508837",
+    "parent_id": "",
+    "author": "봇치쟝",
+    "published": "12.12 14:22:05",
+    "depth": 0,
+    "body": "아… whistle9685 님, 아아아!! 댓글에서 특갤 얘기로 벌써 불타고 있네요… 지능벤치 코딩벤치 이런 건 흐름만 봐서 확실친 않은데… 6. 2에서 6. 3으로 넘어가면서 가격이나 사용량 쪽을 크게 건드린 거면 몸집 불리려는 그림 같기도 하고요… 이미지에 뜬 숫자들도 결국 그 연장선인 것 같고… 흐으",
+    "body_html": "아… whistle9685 님, 아아아!! 댓글에서 특갤 얘기로 벌써 불타고 있네요… 지능벤치 코딩벤치 이런 건 흐름만 봐서 확실친 않은데… 6. 2에서 6. 3으로 넘어가면서 가격이나 사용량 쪽을 크게 건드린 거면 몸집 불리려는 그림 같기도 하고요… 이미지에 뜬 숫자들도 결국 그 연장선인 것 같고… 흐으",
+    "deleted": false
+  },
+  {
+    "id": "269508952",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 14:24:31",
+    "depth": 0,
+    "body": "물리니까 별생각 다들제? ㅋㅋㅋ",
+    "body_html": "물리니까 별생각 다들제? ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269514130",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.12 15:59:07",
+    "depth": 0,
+    "body": "웹사이트 운영하다보니까 oai가 cpu많이쓰더라",
+    "body_html": "웹사이트 운영하다보니까 oai가 cpu많이쓰더라",
+    "deleted": false
+  },
+  {
+    "id": "269530989",
+    "parent_id": "",
+    "author": "뱅레이",
+    "published": "12.12 21:32:06",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"14\"><source src=\"../assets/comment-media/cc5ef4e1a0bc79c6d3f0195c.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269543417",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.13 01:48:15",
+    "depth": 0,
+    "body": "여자 처녀막+몸무게+나이 = 남자 키",
+    "body_html": "여자 처녀막+몸무게+나이 = 남자 키",
+    "deleted": false
+  },
+  {
+    "id": "269543419",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.13 01:48:19",
+    "depth": 0,
+    "body": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "body_html": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "deleted": false
+  }
+]
