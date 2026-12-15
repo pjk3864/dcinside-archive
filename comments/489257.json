@@ -1,0 +1,332 @@
+[
+  {
+    "id": "269735923",
+    "parent_id": "",
+    "author": "대룡아",
+    "published": "12.15 23:17:02",
+    "depth": 0,
+    "body": "암코추  - dc App",
+    "body_html": "암코추  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269735940",
+    "parent_id": "269735923",
+    "author": "ddd1",
+    "published": "12.15 23:18:23",
+    "depth": 1,
+    "body": "암걸릴거가틈",
+    "body_html": "암걸릴거가틈",
+    "deleted": false
+  },
+  {
+    "id": "269735924",
+    "parent_id": "",
+    "author": "SellenLover",
+    "published": "12.15 23:17:49",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"토벌\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/1f8057232508b983b05c4dad.png\" title=\"토벌\">",
+    "deleted": false
+  },
+  {
+    "id": "269735941",
+    "parent_id": "269735924",
+    "author": "ddd1",
+    "published": "12.15 23:18:28",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"a1\"><source src=\"../assets/comment-media/60f46ae08f2b53f0f7b6c6e0.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269735925",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.15 23:17:58",
+    "depth": 0,
+    "body": "암코 살까",
+    "body_html": "암코 살까",
+    "deleted": false
+  },
+  {
+    "id": "269735942",
+    "parent_id": "269735925",
+    "author": "ddd1",
+    "published": "12.15 23:18:35",
+    "depth": 1,
+    "body": "스트레스 이빠이임",
+    "body_html": "스트레스 이빠이임",
+    "deleted": false
+  },
+  {
+    "id": "269735926",
+    "parent_id": "",
+    "author": "대충지음",
+    "published": "12.15 23:19:41",
+    "depth": 0,
+    "body": "드디어땄노 ㅊㅊ",
+    "body_html": "드디어땄노 ㅊㅊ",
+    "deleted": false
+  },
+  {
+    "id": "269735943",
+    "parent_id": "269735926",
+    "author": "ddd1",
+    "published": "12.15 23:20:43",
+    "depth": 1,
+    "body": "여기 게이들이 도움을 받았음",
+    "body_html": "여기 게이들이 도움을 받았음",
+    "deleted": false
+  },
+  {
+    "id": "269735927",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.15 23:19:55",
+    "depth": 0,
+    "body": "와 이펙트 디지네 이거보고 사면 후회하겠죠?",
+    "body_html": "와 이펙트 디지네 이거보고 사면 후회하겠죠?",
+    "deleted": false
+  },
+  {
+    "id": "269735944",
+    "parent_id": "269735927",
+    "author": "ddd1",
+    "published": "12.15 23:21:12",
+    "depth": 1,
+    "body": "충격적인 사실은 이게 중급사양으로 돌린 거라는 거임",
+    "body_html": "충격적인 사실은 이게 중급사양으로 돌린 거라는 거임",
+    "deleted": false
+  },
+  {
+    "id": "269735928",
+    "parent_id": "",
+    "author": "가면군",
+    "published": "12.15 23:20:12",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"16\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b2df0257f9f93f66af0ce7dc.jpg\" title=\"16\">",
+    "deleted": false
+  },
+  {
+    "id": "269735945",
+    "parent_id": "269735928",
+    "author": "ddd1",
+    "published": "12.15 23:21:18",
+    "depth": 1,
+    "body": "가즈아~~~~~~",
+    "body_html": "가즈아~~~~~~",
+    "deleted": false
+  },
+  {
+    "id": "269735929",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.15 23:20:59",
+    "depth": 0,
+    "body": "고수.",
+    "body_html": "고수.",
+    "deleted": false
+  },
+  {
+    "id": "269735946",
+    "parent_id": "269735929",
+    "author": "ddd1",
+    "published": "12.15 23:21:37",
+    "depth": 1,
+    "body": "저거 미사일로만 깨야 진짜 고수 ㅇㅈ함",
+    "body_html": "저거 미사일로만 깨야 진짜 고수 ㅇㅈ함",
+    "deleted": false
+  },
+  {
+    "id": "269735930",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.15 23:21:51",
+    "depth": 0,
+    "body": "헬기깨면 좀 쉬워진다 화이팅",
+    "body_html": "헬기깨면 좀 쉬워진다 화이팅",
+    "deleted": false
+  },
+  {
+    "id": "269735947",
+    "parent_id": "269735930",
+    "author": "ddd1",
+    "published": "12.15 23:25:18",
+    "depth": 1,
+    "body": "헬기 공략법 모르면 씹창겜임",
+    "body_html": "헬기 공략법 모르면 씹창겜임",
+    "deleted": false
+  },
+  {
+    "id": "269735931",
+    "parent_id": "",
+    "author": "Psychedelic_surreal",
+    "published": "12.15 23:24:00",
+    "depth": 0,
+    "body": "캬",
+    "body_html": "캬",
+    "deleted": false
+  },
+  {
+    "id": "269735948",
+    "parent_id": "269735931",
+    "author": "ddd1",
+    "published": "12.15 23:25:26",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"a12\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/236f7b1d9a353fe275863bd2.png\" title=\"a12\">",
+    "deleted": false
+  },
+  {
+    "id": "269735932",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.15 23:24:29",
+    "depth": 0,
+    "body": "초기기체가 씹구려서 그럼 상점털면 갓겜이다",
+    "body_html": "초기기체가 씹구려서 그럼 상점털면 갓겜이다",
+    "deleted": false
+  },
+  {
+    "id": "269735949",
+    "parent_id": "269735932",
+    "author": "ddd1",
+    "published": "12.15 23:25:39",
+    "depth": 1,
+    "body": "일단 너무 힘들어서 오늘은 여기까지...",
+    "body_html": "일단 너무 힘들어서 오늘은 여기까지...",
+    "deleted": false
+  },
+  {
+    "id": "269735933",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.15 23:43:16",
+    "depth": 0,
+    "body": "님 질럿 똥꾸멍 공격해봄?",
+    "body_html": "님 질럿 똥꾸멍 공격해봄?",
+    "deleted": false
+  },
+  {
+    "id": "269735934",
+    "parent_id": "",
+    "author": "필룸",
+    "published": "12.15 23:45:41",
+    "depth": 0,
+    "body": "여기 좀 불친절하긴 해 잘 날아다니고 칼로 썰어야 딜 들어가서",
+    "body_html": "여기 좀 불친절하긴 해 잘 날아다니고 칼로 썰어야 딜 들어가서",
+    "deleted": false
+  },
+  {
+    "id": "269735935",
+    "parent_id": "",
+    "author": "Buffalo66",
+    "published": "12.15 23:49:44",
+    "depth": 0,
+    "body": "아머드코어 페이커 탄생 ㄷㄷㄷ",
+    "body_html": "아머드코어 페이커 탄생 ㄷㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "269735937",
+    "parent_id": "",
+    "author": "프레이자",
+    "published": "12.15 23:50:29",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"1\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/545ebf21f4887a9694b4ab7b.png\" title=\"1\">",
+    "deleted": false
+  },
+  {
+    "id": "269735938",
+    "parent_id": "",
+    "author": "ggww",
+    "published": "12.15 23:50:49",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"어억컥\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/7f8ffe2afda205cbf1caf1ec.png\" title=\"어억컥\">",
+    "deleted": false
+  },
+  {
+    "id": "269735939",
+    "parent_id": "",
+    "author": "segozgo",
+    "published": "12.16 00:05:39",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"18\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/4cd8d2b126b5ad90706392af.png\" title=\"18\">",
+    "deleted": false
+  },
+  {
+    "id": "269736010",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.16 02:58:27",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"30\"><source src=\"../assets/comment-media/d2aca1fefb38457e3e81e773.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"30\"><source src=\"../assets/comment-media/d2aca1fefb38457e3e81e773.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269736364",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.16 03:10:58",
+    "depth": 0,
+    "body": "스포함) 주인공이 납치 당하는데 구하러 와주는 아군한테 주인공이 등에 칼 꼽음",
+    "body_html": "스포함) 주인공이 납치 당하는데 구하러 와주는 아군한테 주인공이 등에 칼 꼽음",
+    "deleted": false
+  },
+  {
+    "id": "269736701",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.16 03:21:15",
+    "depth": 0,
+    "body": "실베 망했노 이젠 지 일기글도 실베 쳐올리노",
+    "body_html": "실베 망했노 이젠 지 일기글도 실베 쳐올리노",
+    "deleted": false
+  },
+  {
+    "id": "269736784",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.16 03:25:13",
+    "depth": 0,
+    "body": "이게 먼데 십덕아",
+    "body_html": "이게 먼데 십덕아",
+    "deleted": false
+  },
+  {
+    "id": "269738028",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.16 04:12:26",
+    "depth": 0,
+    "body": "보!유!하!신!N A V E _ R  카_페 _사요!  카_카오      c_af_ eb_uy    _빼   고 친구추가 주셔유",
+    "body_html": "보!유!하!신!N A V E _ R  카_페 _사요!  카_카오      c_af_ eb_uy    _빼   고 친구추가 주셔유",
+    "deleted": false
+  },
+  {
+    "id": "269738797",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.16 04:54:53",
+    "depth": 0,
+    "body": "쟤 발매 초에 비해 꽤 너프됐다던데 아니었나",
+    "body_html": "쟤 발매 초에 비해 꽤 너프됐다던데 아니었나",
+    "deleted": false
+  },
+  {
+    "id": "269740595",
+    "parent_id": "",
+    "author": "ㅋㅋ",
+    "published": "12.16 06:48:42",
+    "depth": 0,
+    "body": "근접으로 잡으라는 튜토리얼인데 잘 알수없게 만들었어",
+    "body_html": "근접으로 잡으라는 튜토리얼인데 잘 알수없게 만들었어",
+    "deleted": false
+  }
+]
