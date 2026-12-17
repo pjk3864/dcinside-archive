@@ -16,7 +16,9 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 6882개 · 22/345 페이지 · 마지막 수집 2026-12-17 16:27 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="489358" href="posts/489358.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 6883개 · 22/345 페이지 · 마지막 수집 2026-12-17 16:27 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="489360" href="posts/489360.html">
+  <span class="row-title">온라인서 시국선언 쏟아지지만…정작 캠퍼스는 &#x27;시큰둥&#x27;</span>
+</a><a class="post-row" data-post-id="489358" href="posts/489358.html">
   <span class="row-title">스압) 이 사이트 개좆되는 기능 하나 있었네</span>
 </a><a class="post-row" data-post-id="489356" href="posts/489356.html">
   <span class="row-title">디지털 쓰레기 9장</span>
@@ -54,8 +56,6 @@
   <span class="row-title">허스트-점프 쌍방향 매매법</span>
 </a><a class="post-row" data-post-id="489322" href="posts/489322.html">
   <span class="row-title">OAI: 자사 모델의 개발을 제한할 권리를 가진 정부 기관을 원한다</span>
-</a><a class="post-row" data-post-id="489320" href="posts/489320.html">
-  <span class="row-title">스카이다이브 보상해킹시도 ㄷㄷ</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-20.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-21.html">21</a><a class="page-link current" href="page-22.html" aria-current="page">22</a><a class="page-link" href="page-23.html">23</a><a class="page-link" href="page-24.html">24</a><a class="page-link" href="page-25.html">25</a><a class="page-link" href="page-26.html">26</a><a class="page-link" href="page-27.html">27</a><a class="page-link" href="page-28.html">28</a><a class="page-link" href="page-29.html">29</a><a class="page-link" href="page-30.html">30</a><a class="page-link page-shift" href="page-31.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=ba341129f7c21415", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=096653843b2375af", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

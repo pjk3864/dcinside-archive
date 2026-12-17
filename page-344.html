@@ -16,7 +16,9 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 6882개 · 344/345 페이지 · 마지막 수집 2026-12-17 16:27 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="475348" href="posts/475348.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 6883개 · 344/345 페이지 · 마지막 수집 2026-12-17 16:27 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="475350" href="posts/475350.html">
+  <span class="row-title">훌쩍훌쩍 2차 한국전쟁 참전용사의 엔딩</span>
+</a><a class="post-row" data-post-id="475348" href="posts/475348.html">
   <span class="row-title">랩만 반응 좋아서 현타 온다는 존박</span>
 </a><a class="post-row" data-post-id="475346" href="posts/475346.html">
   <span class="row-title">로열 네이비 잔혹사</span>
@@ -54,8 +56,6 @@
   <span class="row-title">오늘 신상공개된 역삼동 연쇄 방화범이 불을 지른이유</span>
 </a><a class="post-row" data-post-id="475309" href="posts/475309.html">
   <span class="row-title">동거하면 잘해준다는 일본인 여자친구</span>
-</a><a class="post-row" data-post-id="475308" href="posts/475308.html">
-  <span class="row-title">&quot;일을 왜함?&quot; 충격적인 기초수급자 근황</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-340.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-341.html">341</a><a class="page-link" href="page-342.html">342</a><a class="page-link" href="page-343.html">343</a><a class="page-link current" href="page-344.html" aria-current="page">344</a><a class="page-link" href="page-345.html">345</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=ba341129f7c21415", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=096653843b2375af", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

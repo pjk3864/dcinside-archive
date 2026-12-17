@@ -16,7 +16,9 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 6882개 · 67/345 페이지 · 마지막 수집 2026-12-17 16:27 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487465" href="posts/487465.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 6883개 · 67/345 페이지 · 마지막 수집 2026-12-17 16:27 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487467" href="posts/487467.html">
+  <span class="row-title">잠깐 젠지도 해외 팬미팅 했는데 슼갈들 억까 뭐지?</span>
+</a><a class="post-row" data-post-id="487465" href="posts/487465.html">
   <span class="row-title">구토녀로 비교해보는 요즘 게임 가격들</span>
 </a><a class="post-row" data-post-id="487463" href="posts/487463.html">
   <span class="row-title">외국인이 그린 조선 초상화들</span>
@@ -54,8 +56,6 @@
   <span class="row-title">천강 송혜교는 연기가 어떻길래 벌써 이런글이 올라와?</span>
 </a><a class="post-row" data-post-id="487429" href="posts/487429.html">
   <span class="row-title">화교한테 뒤통수맞은 정주영.jpg</span>
-</a><a class="post-row" data-post-id="487427" href="posts/487427.html">
-  <span class="row-title">확실한건 지금 가속멈추면 10년간 지옥시대임</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-60.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-61.html">61</a><a class="page-link" href="page-62.html">62</a><a class="page-link" href="page-63.html">63</a><a class="page-link" href="page-64.html">64</a><a class="page-link" href="page-65.html">65</a><a class="page-link" href="page-66.html">66</a><a class="page-link current" href="page-67.html" aria-current="page">67</a><a class="page-link" href="page-68.html">68</a><a class="page-link" href="page-69.html">69</a><a class="page-link" href="page-70.html">70</a><a class="page-link page-shift" href="page-71.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=ba341129f7c21415", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=096653843b2375af", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

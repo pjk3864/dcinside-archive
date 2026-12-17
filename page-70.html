@@ -16,7 +16,9 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 6882개 · 70/345 페이지 · 마지막 수집 2026-12-17 16:27 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487343" href="posts/487343.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 6883개 · 70/345 페이지 · 마지막 수집 2026-12-17 16:27 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487345" href="posts/487345.html">
+  <span class="row-title">싱글벙글 그리스로마시대 히키코모리가 없던 이유</span>
+</a><a class="post-row" data-post-id="487343" href="posts/487343.html">
   <span class="row-title">시뮬레이션 우주론을 왜 믿는지 모르겠네</span>
 </a><a class="post-row" data-post-id="487341" href="posts/487341.html">
   <span class="row-title">싱글벙글 치즈스테이크 먹고 급사한 경찰서장</span>
@@ -54,8 +56,6 @@
   <span class="row-title">여자 연예인 뽀뽀짤 모음</span>
 </a><a class="post-row" data-post-id="487306" href="posts/487306.html">
   <span class="row-title">군침군침 넣으면 맛있어지는 호불호 샌드위치 재료</span>
-</a><a class="post-row" data-post-id="487304" href="posts/487304.html">
-  <span class="row-title">싱글벙글 24시간 안에 성공하면 1000억</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-60.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-61.html">61</a><a class="page-link" href="page-62.html">62</a><a class="page-link" href="page-63.html">63</a><a class="page-link" href="page-64.html">64</a><a class="page-link" href="page-65.html">65</a><a class="page-link" href="page-66.html">66</a><a class="page-link" href="page-67.html">67</a><a class="page-link" href="page-68.html">68</a><a class="page-link" href="page-69.html">69</a><a class="page-link current" href="page-70.html" aria-current="page">70</a><a class="page-link page-shift" href="page-71.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=ba341129f7c21415", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=096653843b2375af", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });
