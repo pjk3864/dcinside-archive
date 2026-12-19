@@ -1,0 +1,962 @@
+[
+  {
+    "id": "269908460",
+    "parent_id": "",
+    "author": "알파증권",
+    "published": "12.18 21:12:14",
+    "depth": 0,
+    "body": "마네킨 재료비에 과다한 지출  - dc App",
+    "body_html": "마네킨 재료비에 과다한 지출  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269908461",
+    "parent_id": "",
+    "author": "개돼지",
+    "published": "12.18 21:13:24",
+    "depth": 0,
+    "body": "저런년들이 참 운동을 하겠다",
+    "body_html": "저런년들이 참 운동을 하겠다",
+    "deleted": false
+  },
+  {
+    "id": "269911030",
+    "parent_id": "269908461",
+    "author": "ㅇㅇ",
+    "published": "12.18 23:02:02",
+    "depth": 1,
+    "body": "똑똑한청년",
+    "body_html": "똑똑한청년",
+    "deleted": false
+  },
+  {
+    "id": "269908462",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:18:40",
+    "depth": 0,
+    "body": "무거운 거랑 가벼운 거 자유 낙하 속도 똑같음 ㅅㄱ",
+    "body_html": "무거운 거랑 가벼운 거 자유 낙하 속도 똑같음 ㅅㄱ",
+    "deleted": false
+  },
+  {
+    "id": "269908472",
+    "parent_id": "269908462",
+    "author": "DUPE",
+    "published": "12.18 21:20:12",
+    "depth": 1,
+    "body": "올라가려는 힘 누르는 건 관여함",
+    "body_html": "올라가려는 힘 누르는 건 관여함",
+    "deleted": false
+  },
+  {
+    "id": "269908474",
+    "parent_id": "269908462",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:47:49",
+    "depth": 1,
+    "body": "지탱하는 하중엔 한계가 있기때문에 구조물에서 추락 할 확률이 높음",
+    "body_html": "지탱하는 하중엔 한계가 있기때문에 구조물에서 추락 할 확률이 높음",
+    "deleted": false
+  },
+  {
+    "id": "269908512",
+    "parent_id": "269908462",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:56:57",
+    "depth": 1,
+    "body": "자유낙하속도는 같은데 꼴뵈기가 싫다고 병신아",
+    "body_html": "자유낙하속도는 같은데 꼴뵈기가 싫다고 병신아",
+    "deleted": false
+  },
+  {
+    "id": "269909356",
+    "parent_id": "269908462",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:17:54",
+    "depth": 1,
+    "body": "? 원댓이랑 대댓이랑 다 저능아노……?\n\n그건 진공 상태에서나 그렇지,\n현실 공기 저항은 생각도 안하고\n원댓 논지가 맞는 줄 아는 새끼들 ㅈㄴ 있는 게\n“아 이게 실베평균인가” 싶은 생각 겁나 들게 만드노 ㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "? 원댓이랑 대댓이랑 다 저능아노……?\n\n그건 진공 상태에서나 그렇지,\n현실 공기 저항은 생각도 안하고\n원댓 논지가 맞는 줄 아는 새끼들 ㅈㄴ 있는 게\n“아 이게 실베평균인가” 싶은 생각 겁나 들게 만드노 ㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269909554",
+    "parent_id": "269908462",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:22:09",
+    "depth": 1,
+    "body": "@ㅇㅇ(180.68)\n그걸 이제 깨달으셨소이까",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(180.68)</a> 그걸 이제 깨달으셨소이까",
+    "deleted": false
+  },
+  {
+    "id": "269909724",
+    "parent_id": "269908462",
+    "author": "ㄴㄴ",
+    "published": "12.18 22:27:06",
+    "depth": 1,
+    "body": "@ㅇㅇ(180.68)\n실베에 사람다움을 기대하지말라 이기야~",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(180.68)</a> 실베에 사람다움을 기대하지말라 이기야~",
+    "deleted": false
+  },
+  {
+    "id": "269910589",
+    "parent_id": "269908462",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:50:24",
+    "depth": 1,
+    "body": "@ㅇㅇ(180.68)\n애초에 실베에서 지적인 척하는 새끼들 싹 다 지적 허영심 넘치는 저능아들이라 그럼 그래서 저능아라고 욕하면 존나 긁히더라",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(180.68)</a> 애초에 실베에서 지적인 척하는 새끼들 싹 다 지적 허영심 넘치는 저능아들이라 그럼 그래서 저능아라고 욕하면 존나 긁히더라",
+    "deleted": false
+  },
+  {
+    "id": "269908463",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:19:25",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"줴줴롱\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/6da5e2ed2d933cb00fb7a2e0.jpg\" title=\"줴줴롱\">",
+    "deleted": false
+  },
+  {
+    "id": "269908464",
+    "parent_id": "",
+    "author": "(차단) 관리비 미납",
+    "published": "12.18 21:22:32",
+    "depth": 0,
+    "body": "운동화에 렘카드가 들어가지 말란법이 있을까",
+    "body_html": "운동화에 렘카드가 들어가지 말란법이 있을까",
+    "deleted": false
+  },
+  {
+    "id": "269908465",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:25:16",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"128\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/9893a8aec92da91f40ce6f3d.jpg\" title=\"128\">",
+    "deleted": false
+  },
+  {
+    "id": "269908466",
+    "parent_id": "",
+    "author": "교순소",
+    "published": "12.18 21:31:20",
+    "depth": 0,
+    "body": "자.풍 당 당",
+    "body_html": "자.풍 당 당",
+    "deleted": false
+  },
+  {
+    "id": "269908467",
+    "parent_id": "",
+    "author": "ㅇㅇ1",
+    "published": "12.18 21:32:58",
+    "depth": 0,
+    "body": "저기서 얼굴만이쁘면 취향인데  - dc App",
+    "body_html": "저기서 얼굴만이쁘면 취향인데  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269908597",
+    "parent_id": "269908467",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:58:54",
+    "depth": 1,
+    "body": "ㄹㅇ 빼빼마른여자와는 다른매력이있음",
+    "body_html": "ㄹㅇ 빼빼마른여자와는 다른매력이있음",
+    "deleted": false
+  },
+  {
+    "id": "269908626",
+    "parent_id": "269908467",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:59:43",
+    "depth": 1,
+    "body": "뭘좀 아는구나",
+    "body_html": "뭘좀 아는구나",
+    "deleted": false
+  },
+  {
+    "id": "269909086",
+    "parent_id": "269908467",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:10:57",
+    "depth": 1,
+    "body": "돼지   아줌마",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">돼지   아줌마</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269908468",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:33:16",
+    "depth": 0,
+    "body": "근데 저런 여자 한번 만나면 계속 빠지게 되긴 함",
+    "body_html": "근데 저런 여자 한번 만나면 계속 빠지게 되긴 함",
+    "deleted": false
+  },
+  {
+    "id": "269908503",
+    "parent_id": "269908468",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:56:50",
+    "depth": 1,
+    "body": "아줌마",
+    "body_html": "아줌마",
+    "deleted": false
+  },
+  {
+    "id": "269908672",
+    "parent_id": "269908468",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:00:58",
+    "depth": 1,
+    "body": "안 사요. 아줌마",
+    "body_html": "안 사요. 아줌마",
+    "deleted": false
+  },
+  {
+    "id": "269908742",
+    "parent_id": "269908468",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:01:14",
+    "depth": 1,
+    "body": "99%확률로 보징어",
+    "body_html": "99%확률로 보징어",
+    "deleted": false
+  },
+  {
+    "id": "269909436",
+    "parent_id": "269908468",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:20:06",
+    "depth": 1,
+    "body": "ㅋㅋㅋㅋㅋㅋㅋㅋ어그로인거 알아도 터졌다 ㅋㅋㅋㅋㅋ",
+    "body_html": "ㅋㅋㅋㅋㅋㅋㅋㅋ어그로인거 알아도 터졌다 ㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269910802",
+    "parent_id": "269908468",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:55:27",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"34\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/22d5b892ec9cfb165aee8c3b.png\" title=\"34\">",
+    "deleted": false
+  },
+  {
+    "id": "269911100",
+    "parent_id": "269908468",
+    "author": "ㅇㅇ",
+    "published": "12.18 23:03:48",
+    "depth": 1,
+    "body": "남자한테 강간당하면 충격으로 게이되는 경우 많다던데 약간 그런 케이스인가",
+    "body_html": "남자한테 강간당하면 충격으로 게이되는 경우 많다던데 약간 그런 케이스인가",
+    "deleted": false
+  },
+  {
+    "id": "269911608",
+    "parent_id": "269908468",
+    "author": "컴갤러",
+    "published": "12.18 23:13:00",
+    "depth": 1,
+    "body": "ㅠㅠ 이글보고 토했어 🤮   - dc App",
+    "body_html": "ㅠㅠ 이글보고 토했어 🤮   - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269921580",
+    "parent_id": "269908468",
+    "author": "ㅇㅇ",
+    "published": "12.19 04:03:01",
+    "depth": 1,
+    "body": "밥 뺏겨서 살 빠지긴함",
+    "body_html": "밥 뺏겨서 살 빠지긴함",
+    "deleted": false
+  },
+  {
+    "id": "269908469",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:38:51",
+    "depth": 0,
+    "body": "마네킹마저 지랄이네 병신새끼들",
+    "body_html": "마네킹마저 지랄이네 병신새끼들",
+    "deleted": false
+  },
+  {
+    "id": "269908470",
+    "parent_id": "",
+    "author": "살아보자!",
+    "published": "12.18 21:41:51",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"3\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/cc9c466e5939e368a745f5b3.png\" title=\"3\">",
+    "deleted": false
+  },
+  {
+    "id": "269908471",
+    "parent_id": "",
+    "author": "ㅇㅇ2",
+    "published": "12.18 21:43:19",
+    "depth": 0,
+    "body": "콩고기 운동복 보충제 이런새끼들 죄다 마운자로한테 처형당함 노력없이 살빠지는순간부터 운동으로 돈벌어먹는놈들은 끝난거임",
+    "body_html": "콩고기 운동복 보충제 이런새끼들 죄다 마운자로한테 처형당함 노력없이 살빠지는순간부터 운동으로 돈벌어먹는놈들은 끝난거임",
+    "deleted": false
+  },
+  {
+    "id": "269908473",
+    "parent_id": "269908471",
+    "author": "CUDA이즈나",
+    "published": "12.18 21:46:28",
+    "depth": 1,
+    "body": "콩고기는 살도 더 찐다...",
+    "body_html": "콩고기는 살도 더 찐다...",
+    "deleted": false
+  },
+  {
+    "id": "269910325",
+    "parent_id": "269908471",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:43:17",
+    "depth": 1,
+    "body": "무식하노... 콩고기가 거기에 왜끼냐",
+    "body_html": "무식하노... 콩고기가 거기에 왜끼냐",
+    "deleted": false
+  },
+  {
+    "id": "269908494",
+    "parent_id": "",
+    "author": "딱등",
+    "published": "12.18 21:56:40",
+    "depth": 0,
+    "body": "어흐 이거지이거야 - dc App",
+    "body_html": "어흐 이거지이거야 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269908505",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:56:53",
+    "depth": 0,
+    "body": "와 몸매 ㅋㅋ",
+    "body_html": "와 몸매 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269908531",
+    "parent_id": "",
+    "author": "かなたん",
+    "published": "12.18 21:57:11",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"35\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/991184711b0897b54d3d10b8.png\" title=\"35\">",
+    "deleted": false
+  },
+  {
+    "id": "269911028",
+    "parent_id": "269908531",
+    "author": "ㅇㅇ",
+    "published": "12.18 23:01:59",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"이리해\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/53fcd6541408bfcc42ded50a.png\" title=\"이리해\">",
+    "deleted": false
+  },
+  {
+    "id": "269908557",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:57:45",
+    "depth": 0,
+    "body": "oh my goodness..",
+    "body_html": "oh my goodness..",
+    "deleted": false
+  },
+  {
+    "id": "269908569",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:57:59",
+    "depth": 0,
+    "body": "브라질임 ?",
+    "body_html": "브라질임 ?",
+    "deleted": false
+  },
+  {
+    "id": "269908588",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:58:44",
+    "depth": 0,
+    "body": "씨벌",
+    "body_html": "씨벌",
+    "deleted": false
+  },
+  {
+    "id": "269908599",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:59:00",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"불행점\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/18e2a18a15c036c42f299b78.png\" title=\"불행점\">",
+    "deleted": false
+  },
+  {
+    "id": "269908646",
+    "parent_id": "269908599",
+    "author": "착한말",
+    "published": "12.18 22:00:17",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"중복06\"><source src=\"../assets/comment-media/12d82c7c766055278863afa5.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"중복06\"><source src=\"../assets/comment-media/ee538a17bf3579f26cd49893.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269911031",
+    "parent_id": "269908599",
+    "author": "ㅇㅇ",
+    "published": "12.18 23:02:04",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"2\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a3c5d147823cd61eed8e5ef5.png\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "269908613",
+    "parent_id": "",
+    "author": "털보",
+    "published": "12.18 21:59:19",
+    "depth": 0,
+    "body": "와 씨발 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "와 씨발 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269908620",
+    "parent_id": "",
+    "author": "ㅇㅅㅇ",
+    "published": "12.18 21:59:36",
+    "depth": 0,
+    "body": "디자인 좆구림 신발 발등이랑 발볼 장애인마냥 꽉조여놔서 안들어감",
+    "body_html": "디자인 좆구림 신발 발등이랑 발볼 장애인마냥 꽉조여놔서 안들어감",
+    "deleted": false
+  },
+  {
+    "id": "269908628",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 21:59:48",
+    "depth": 0,
+    "body": "여자가 뚱뚱한것만큼 끔찍한게 없음",
+    "body_html": "여자가 뚱뚱한것만큼 끔찍한게 없음",
+    "deleted": false
+  },
+  {
+    "id": "269908634",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:00:00",
+    "depth": 0,
+    "body": "jesus fucking christ",
+    "body_html": "jesus fucking christ",
+    "deleted": false
+  },
+  {
+    "id": "269908644",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:00:14",
+    "depth": 0,
+    "body": "아름답죠?",
+    "body_html": "아름답죠?",
+    "deleted": false
+  },
+  {
+    "id": "269908886",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:05:38",
+    "depth": 0,
+    "body": "돼지년이 입기엔 노출이 있어서 보기 ㅈ같은데\n돼지년들은 꽁꽁 싸매고 다니면 안되겠냐??",
+    "body_html": "돼지년이 입기엔 노출이 있어서 보기 ㅈ같은데\n돼지년들은 꽁꽁 싸매고 다니면 안되겠냐??",
+    "deleted": false
+  },
+  {
+    "id": "269908888",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:05:39",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"7\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/19a3923c6b4efa2667c2d569.png\" title=\"7\">",
+    "deleted": false
+  },
+  {
+    "id": "269908975",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:07:27",
+    "depth": 0,
+    "body": "와 육덕 개꼴리내",
+    "body_html": "와 육덕 개꼴리내",
+    "deleted": false
+  },
+  {
+    "id": "269909042",
+    "parent_id": "",
+    "author": "아콘",
+    "published": "12.18 22:09:25",
+    "depth": 0,
+    "body": "저런 돼지들은 저런거입고 운동을안한다는거임",
+    "body_html": "저런 돼지들은 저런거입고 운동을안한다는거임",
+    "deleted": false
+  },
+  {
+    "id": "269909043",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:09:27",
+    "depth": 0,
+    "body": "너무말랐네 탈락",
+    "body_html": "너무말랐네 탈락",
+    "deleted": false
+  },
+  {
+    "id": "269909140",
+    "parent_id": "",
+    "author": "토라만",
+    "published": "12.18 22:11:18",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"14\"><source src=\"../assets/comment-media/2139fb8d6a0e3a71d9a37e51.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"14\"><source src=\"../assets/comment-media/4549d47426812a63aa254532.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269909200",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:13:06",
+    "depth": 0,
+    "body": "위구르 신장목화 때문에 중국에서 본보기로 공격하는듯",
+    "body_html": "위구르 신장목화 때문에 중국에서 본보기로 공격하는듯",
+    "deleted": false
+  },
+  {
+    "id": "269909208",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:13:35",
+    "depth": 0,
+    "body": "옆에 마른 애는 차렷 자세인데 쟤는 왜 겨드랑이 자랑하는거야?",
+    "body_html": "옆에 마른 애는 차렷 자세인데 쟤는 왜 겨드랑이 자랑하는거야?",
+    "deleted": false
+  },
+  {
+    "id": "269909210",
+    "parent_id": "",
+    "author": "ㄹㄹ",
+    "published": "12.18 22:13:45",
+    "depth": 0,
+    "body": "팩트 : 숫센은 절대로 암센 보빨을 포기못한다",
+    "body_html": "팩트 : 숫센은 절대로 암센 보빨을 포기못한다",
+    "deleted": false
+  },
+  {
+    "id": "269909224",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:14:14",
+    "depth": 0,
+    "body": "씹돼지년이 저런걸 입겠냐곸ㅋㅋㅋ",
+    "body_html": "씹돼지년이 저런걸 입겠냐곸ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269909286",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:16:02",
+    "depth": 0,
+    "body": "신축성 기술력은 최고네",
+    "body_html": "신축성 기술력은 최고네",
+    "deleted": false
+  },
+  {
+    "id": "269909466",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:20:51",
+    "depth": 0,
+    "body": "걍 나이키 자체가 기술력이 떨어지는거임 딴거없음. 나이키 신발 신으면 존나 퀄리티 떨어진다.  뉴발이나 아식스 호카신발이 훨씬 발이 편함",
+    "body_html": "걍 나이키 자체가 기술력이 떨어지는거임 딴거없음. 나이키 신발 신으면 존나 퀄리티 떨어진다.  뉴발이나 아식스 호카신발이 훨씬 발이 편함",
+    "deleted": false
+  },
+  {
+    "id": "269909477",
+    "parent_id": "",
+    "author": "엘레오놀",
+    "published": "12.18 22:21:02",
+    "depth": 0,
+    "body": "니네가 잘하는 뚱녀 못만나봐서그럼 ㅇㅇ  - dc App",
+    "body_html": "니네가 잘하는 뚱녀 못만나봐서그럼 ㅇㅇ  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269909730",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:27:30",
+    "depth": 0,
+    "body": "육덕좋구만. 그러나 나이키는 영포티 취향이라 망하는거디",
+    "body_html": "육덕좋구만. 그러나 나이키는 영포티 취향이라 망하는거디",
+    "deleted": false
+  },
+  {
+    "id": "269909758",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:28:37",
+    "depth": 0,
+    "body": "씹 미국은 진짜 98%의 저능아들이 나라를 잡아 끌어내린다. 그와중에 상위2%가 개씹하드캐리하고 지금까지 잘나가는거보면 신기해.    저씨발 pc주의는 지혼자서 쳐 할것이지 남들한테 왜 강요해?  씨발 돼지같은년이 나이키 쳐입고있으면 짜증이 나 안나?",
+    "body_html": "씹 미국은 진짜 98%의 저능아들이 나라를 잡아 끌어내린다. 그와중에 상위2%가 개씹하드캐리하고 지금까지 잘나가는거보면 신기해.    저씨발 pc주의는 지혼자서 쳐 할것이지 남들한테 왜 강요해?  씨발 돼지같은년이 나이키 쳐입고있으면 짜증이 나 안나?",
+    "deleted": false
+  },
+  {
+    "id": "269909791",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:29:52",
+    "depth": 0,
+    "body": "나이키 미친세끼들 ㅋㅋㅋㅋㅋㅋ\n저런 뚱녀랑 한번 자봐라\n뷰지에서 치즈썩은냄세+손가락 들어가면 손톱에서 썩은냄새가 일주일내내 안지워진다  - dc App",
+    "body_html": "나이키 미친세끼들 ㅋㅋㅋㅋㅋㅋ\n저런 뚱녀랑 한번 자봐라\n뷰지에서 치즈썩은냄세+손가락 들어가면 손톱에서 썩은냄새가 일주일내내 안지워진다  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269909806",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:30:15",
+    "depth": 0,
+    "body": "F = mg",
+    "body_html": "F = mg",
+    "deleted": false
+  },
+  {
+    "id": "269909844",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:31:29",
+    "depth": 0,
+    "body": "나이키 스폰선수들 마라톤 대회 성적이 꼬라박아서 그럼",
+    "body_html": "나이키 스폰선수들 마라톤 대회 성적이 꼬라박아서 그럼",
+    "deleted": false
+  },
+  {
+    "id": "269909886",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:32:53",
+    "depth": 0,
+    "body": "나이키 찾아갔다가 놀래서 나올듯 ㅋㅋ",
+    "body_html": "나이키 찾아갔다가 놀래서 나올듯 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269910075",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:37:40",
+    "depth": 0,
+    "body": "무거우면\n가라앉지",
+    "body_html": "<div class=\"coment_dccon_txt cbg_b4b4e1\"><p class=\"txtcon_txt ctxt_ffffff\">무거우면<br>가라앉지</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269910335",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:43:30",
+    "depth": 0,
+    "body": "나이키 이 병신새끼들은 지들이 스포츠브랜드란걸 잊어먹음 시발병신새끼들이 돼지새끼들은 운동이란걸 안하니 돼지인데 왜 병신같은 마케팅을. 누가 지들 제품쓰고 운동해도 돼지면 쓰겠냐고",
+    "body_html": "나이키 이 병신새끼들은 지들이 스포츠브랜드란걸 잊어먹음 시발병신새끼들이 돼지새끼들은 운동이란걸 안하니 돼지인데 왜 병신같은 마케팅을. 누가 지들 제품쓰고 운동해도 돼지면 쓰겠냐고",
+    "deleted": false
+  },
+  {
+    "id": "269910512",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:48:00",
+    "depth": 0,
+    "body": "사진에서 냄새나노.....",
+    "body_html": "사진에서 냄새나노.....",
+    "deleted": false
+  },
+  {
+    "id": "269910675",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 22:51:30",
+    "depth": 0,
+    "body": "pc마케팅은 진짜 싹 다 좆망하던데 왤케 쳐미는지 모르겠음",
+    "body_html": "pc마케팅은 진짜 싹 다 좆망하던데 왤케 쳐미는지 모르겠음",
+    "deleted": false
+  },
+  {
+    "id": "269910703",
+    "parent_id": "",
+    "author": "봇치쟝",
+    "published": "12.18 22:52:36",
+    "depth": 0,
+    "body": "히익… DUPE 님, 나이키가 무거워졌다는 얘기인가 했더니 매장 마네킹 사진이네요… 댓글에서 뉴발·아식스 타령하는 걸 보면 결국 기술력보다 브랜드 이미지가 밀린다는 건가 싶고요… pc 마케팅 얘기까지 튀어나오는 거 보면 나이키가 어느 쪽으로든 화제성은 확실한 모양이에요… 마네킹 하나로 여기까지 논쟁 벌어지는 거 보면 브랜드도 흐으...",
+    "body_html": "히익… DUPE 님, 나이키가 무거워졌다는 얘기인가 했더니 매장 마네킹 사진이네요… 댓글에서 뉴발·아식스 타령하는 걸 보면 결국 기술력보다 브랜드 이미지가 밀린다는 건가 싶고요… pc 마케팅 얘기까지 튀어나오는 거 보면 나이키가 어느 쪽으로든 화제성은 확실한 모양이에요… 마네킹 하나로 여기까지 논쟁 벌어지는 거 보면 브랜드도 흐으...",
+    "deleted": false
+  },
+  {
+    "id": "269911033",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 23:02:07",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"2\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a3c5d147823cd61eed8e5ef5.png\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "269911477",
+    "parent_id": "",
+    "author": "o o",
+    "published": "12.18 23:09:27",
+    "depth": 0,
+    "body": "PC 빨아재끼고 예전거 재탕 재탕 당연히 망하는게 근본이지",
+    "body_html": "PC 빨아재끼고 예전거 재탕 재탕 당연히 망하는게 근본이지",
+    "deleted": false
+  },
+  {
+    "id": "269912550",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 23:41:01",
+    "depth": 0,
+    "body": "그러고보니 나이키 이상한 흑인뚱녀 모델로 내놓을때부터 나락가기 시작했네",
+    "body_html": "그러고보니 나이키 이상한 흑인뚱녀 모델로 내놓을때부터 나락가기 시작했네",
+    "deleted": false
+  },
+  {
+    "id": "269912785",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 23:47:54",
+    "depth": 0,
+    "body": "나이키: 쓸데없이 비쌈 , 예전같은 나이키 브랜드 이미지가 없어짐, 굳이 아니어도 대체브랜드 많음  - dc App",
+    "body_html": "나이키: 쓸데없이 비쌈 , 예전같은 나이키 브랜드 이미지가 없어짐, 굳이 아니어도 대체브랜드 많음  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269912983",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.18 23:54:40",
+    "depth": 0,
+    "body": "중력을 거스를 순 없다",
+    "body_html": "중력을 거스를 순 없다",
+    "deleted": false
+  },
+  {
+    "id": "269913257",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 00:04:12",
+    "depth": 0,
+    "body": "한남 가능 범위임",
+    "body_html": "한남 가능 범위임",
+    "deleted": false
+  },
+  {
+    "id": "269913313",
+    "parent_id": "",
+    "author": "Z",
+    "published": "12.19 00:06:03",
+    "depth": 0,
+    "body": "힙색 사서보니 이건 지퍼부문이 테무산 짝퉁인줄.  나이키 공홈에서 샀는데 뉴발 햅색과 비교해보니 퀄이.  택배 발송자놈들이 창고에서  장난쳐서 짝퉁보낸거 아닌가 의심까지 들정도",
+    "body_html": "힙색 사서보니 이건 지퍼부문이 테무산 짝퉁인줄.  나이키 공홈에서 샀는데 뉴발 햅색과 비교해보니 퀄이.  택배 발송자놈들이 창고에서  장난쳐서 짝퉁보낸거 아닌가 의심까지 들정도",
+    "deleted": false
+  },
+  {
+    "id": "269913890",
+    "parent_id": "",
+    "author": "펭귄을안아보고싶은사람",
+    "published": "12.19 00:25:41",
+    "depth": 0,
+    "body": "ㅋㅋㅋㅋㅋㅋㅋㅋ  - dc App",
+    "body_html": "ㅋㅋㅋㅋㅋㅋㅋㅋ  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269914320",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 00:36:49",
+    "depth": 0,
+    "body": "다른건 몰라도 디자인은 왜 그모양인거임... 진짜 무슨 형광색 토사물같이 생긴걸 계속 밀고있음...\n무슨 애벌래 진액같이 생긴 물방울모양 발바닥은 도대체 뭔지도모르겠고 걍 일부러 못생기게 만드는건지 걍 디자인이 구림",
+    "body_html": "다른건 몰라도 디자인은 왜 그모양인거임... 진짜 무슨 형광색 토사물같이 생긴걸 계속 밀고있음...\n무슨 애벌래 진액같이 생긴 물방울모양 발바닥은 도대체 뭔지도모르겠고 걍 일부러 못생기게 만드는건지 걍 디자인이 구림",
+    "deleted": false
+  },
+  {
+    "id": "269915430",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 01:05:47",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"10\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/9bf290424266b10468fcae9f.png\" title=\"10\">",
+    "deleted": false
+  },
+  {
+    "id": "269916640",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 01:30:23",
+    "depth": 0,
+    "body": "쳐먹고 자기위해 태어난년들인데 저런년들이 퍽이나 운동복을 사겠노? ㅋㅋㅋㅋㅋㅋ 마켓팅 수준이 백신3방 맞았노? ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "쳐먹고 자기위해 태어난년들인데 저런년들이 퍽이나 운동복을 사겠노? ㅋㅋㅋㅋㅋㅋ 마켓팅 수준이 백신3방 맞았노? ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269917342",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 01:45:17",
+    "depth": 0,
+    "body": "다자녀를 낳은 백인 여성~흑인 여성의 흔한 체형 같은데 ㅋㅋ\n나이키는 젊은 층의 트랜드를 공략해야 승산이 있지.\n브랜드 타겟팅이 좀 잘못된 사례가 아닐지.",
+    "body_html": "다자녀를 낳은 백인 여성~흑인 여성의 흔한 체형 같은데 ㅋㅋ\n나이키는 젊은 층의 트랜드를 공략해야 승산이 있지.\n브랜드 타겟팅이 좀 잘못된 사례가 아닐지.",
+    "deleted": false
+  },
+  {
+    "id": "269918139",
+    "parent_id": "",
+    "author": "환란 전 교회 휴거",
+    "published": "12.19 02:02:34",
+    "depth": 0,
+    "body": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "body_html": "모든 인간은 죄 본성에 대한 심판으로 지옥에 갈 수 밖에 없지만 선을 추구하는 \"양심\"이 있는 자, 그 인류 죗값을 위해 주 예수 그리스도께서 보혈을 흘리시고 부활하신 사실을 \"믿는\"다면 구원받게 된다 더 나아가 현재 휴거 임박 시점에 선을 추구하는 \"양심\"이 있는 자, 이 복음을 \"믿는\"다면 곧 닥칠 7년 환란과 죽음을 면하고 살아서 천국에 직행하게 된다",
+    "deleted": false
+  },
+  {
+    "id": "269919882",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 02:49:47",
+    "depth": 0,
+    "body": "나이키 품질 관리가 안된지 한참 됐지 ㅋㅋ",
+    "body_html": "나이키 품질 관리가 안된지 한참 됐지 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269920249",
+    "parent_id": "",
+    "author": "원갈이",
+    "published": "12.19 03:06:01",
+    "depth": 0,
+    "body": "저 체형에 저옷 볼때마다 너희들은 너무설쳤어 군단의 하복같음..",
+    "body_html": "저 체형에 저옷 볼때마다 너희들은 너무설쳤어 군단의 하복같음..",
+    "deleted": false
+  },
+  {
+    "id": "269920836",
+    "parent_id": "",
+    "author": "원택이",
+    "published": "12.19 03:31:28",
+    "depth": 0,
+    "body": "저런 지방덩어리는 운동해서 땀나면 냄새 개역겨움 ㄹㅇ",
+    "body_html": "저런 지방덩어리는 운동해서 땀나면 냄새 개역겨움 ㄹㅇ",
+    "deleted": false
+  },
+  {
+    "id": "269920857",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 03:32:16",
+    "depth": 0,
+    "body": "여자 처녀막+몸무게+나이 = 남자 키",
+    "body_html": "여자 처녀막+몸무게+나이 = 남자 키",
+    "deleted": false
+  },
+  {
+    "id": "269920861",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 03:32:25",
+    "depth": 0,
+    "body": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "body_html": "중고 쿵쾅이 아줌마 = 난쟁이",
+    "deleted": false
+  },
+  {
+    "id": "269921757",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 04:11:34",
+    "depth": 0,
+    "body": "네$이$버 카 $페 $ 사요. 문의   k_a_k_a_o_t_a_l_k    c$afeb$uy   $ 빼시고 문 $의",
+    "body_html": "네$이$버 카 $페 $ 사요. 문의   k_a_k_a_o_t_a_l_k    c$afeb$uy   $ 빼시고 문 $의",
+    "deleted": false
+  },
+  {
+    "id": "269923064",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 05:24:42",
+    "depth": 0,
+    "body": "품질이 가장 큰 이운 같음 \n품질이 그지 같음 \n바지길이도 너무 짧고",
+    "body_html": "품질이 가장 큰 이운 같음 \n품질이 그지 같음 \n바지길이도 너무 짧고",
+    "deleted": false
+  },
+  {
+    "id": "269924705",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 06:49:07",
+    "depth": 0,
+    "body": "엔사_cafe _삼.  카카_오      c_af_eb_uy    _빼   고  문의",
+    "body_html": "엔사_cafe _삼.  카카_오      c_af_eb_uy    _빼   고  문의",
+    "deleted": false
+  },
+  {
+    "id": "269925269",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 07:17:48",
+    "depth": 0,
+    "body": "중국 매출로 뻠핑 되면서 돈 많이 벌었지\n페미 빠니까 중국에서 다른 대체품으로 갈아타면서 원래 자리로 간거고",
+    "body_html": "중국 매출로 뻠핑 되면서 돈 많이 벌었지\n페미 빠니까 중국에서 다른 대체품으로 갈아타면서 원래 자리로 간거고",
+    "deleted": false
+  },
+  {
+    "id": "269929671",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 09:59:09",
+    "depth": 0,
+    "body": "네=이=버 카 =페 = 사요. 문의   k_a_k_a_o_t_a_l_k    c=afeb=uy   = 빼시고 문 =의",
+    "body_html": "네=이=버 카 =페 = 사요. 문의   k_a_k_a_o_t_a_l_k    c=afeb=uy   = 빼시고 문 =의",
+    "deleted": false
+  },
+  {
+    "id": "269932646",
+    "parent_id": "",
+    "author": "원또",
+    "published": "12.19 11:24:29",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"26\"><source src=\"../assets/comment-media/9c57a7f9eb30dc2b66f5c4fe.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"26\"><source src=\"../assets/comment-media/9c57a7f9eb30dc2b66f5c4fe.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  }
+]
