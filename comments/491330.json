@@ -1,0 +1,782 @@
+[
+  {
+    "id": "269938129",
+    "parent_id": "",
+    "author": "삼갤러1",
+    "published": "12.19 12:45:29",
+    "depth": 0,
+    "body": "골글에 국제전 메달도 있고 이제 반지까지 꼇으니\n다이룬거긴함",
+    "body_html": "골글에 국제전 메달도 있고 이제 반지까지 꼇으니\n다이룬거긴함",
+    "deleted": false
+  },
+  {
+    "id": "269938147",
+    "parent_id": "269938129",
+    "author": "ㅇㅇ",
+    "published": "12.19 12:45:46",
+    "depth": 1,
+    "body": "최형우 국제전 메달이 어딧음?",
+    "body_html": "최형우 국제전 메달이 어딧음?",
+    "deleted": false
+  },
+  {
+    "id": "269938158",
+    "parent_id": "269938129",
+    "author": "삼갤러7",
+    "published": "12.19 13:06:40",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.235)\n원댓 강민호말하는거 아님? 최형우는 없는거맞음",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.235)</a> 원댓 강민호말하는거 아님? 최형우는 없는거맞음",
+    "deleted": false
+  },
+  {
+    "id": "269938130",
+    "parent_id": "",
+    "author": "삼갤러2",
+    "published": "12.19 12:46:47",
+    "depth": 0,
+    "body": "롯데에만 있었으면 영결소리는 나왔을건데",
+    "body_html": "롯데에만 있었으면 영결소리는 나왔을건데",
+    "deleted": false
+  },
+  {
+    "id": "269941373",
+    "parent_id": "269938130",
+    "author": "곽달호",
+    "published": "12.19 14:57:14",
+    "depth": 1,
+    "body": "하지만 우승은 못 했을거야",
+    "body_html": "하지만 우승은 못 했을거야",
+    "deleted": false
+  },
+  {
+    "id": "269938131",
+    "parent_id": "",
+    "author": "침착소녀",
+    "published": "12.19 12:46:58",
+    "depth": 0,
+    "body": "고트는 아님  - dc App",
+    "body_html": "고트는 아님  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269938148",
+    "parent_id": "269938131",
+    "author": "침착소녀",
+    "published": "12.19 12:47:25",
+    "depth": 1,
+    "body": "동포지션에 상위호환 양의지가 있어서  - dc App",
+    "body_html": "동포지션에 상위호환 양의지가 있어서  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269938149",
+    "parent_id": "269938131",
+    "author": "삼갤러3",
+    "published": "12.19 12:48:14",
+    "depth": 1,
+    "body": "최형우도 상위호환 양준혁있지",
+    "body_html": "최형우도 상위호환 양준혁있지",
+    "deleted": false
+  },
+  {
+    "id": "269938132",
+    "parent_id": "",
+    "author": "삼갤러4",
+    "published": "12.19 12:48:39",
+    "depth": 0,
+    "body": "흙수저특 - 투표존나함",
+    "body_html": "흙수저특 - 투표존나함",
+    "deleted": false
+  },
+  {
+    "id": "269938134",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 12:52:05",
+    "depth": 0,
+    "body": "야구 잘하고 오래한 선수지  - dc App",
+    "body_html": "야구 잘하고 오래한 선수지  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269938135",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 12:52:37",
+    "depth": 0,
+    "body": "상위호환 양의지 양준혁 강정호   - dc App",
+    "body_html": "상위호환 양의지 양준혁 강정호   - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269938136",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 12:54:11",
+    "depth": 0,
+    "body": "국대에서 쟤내가 뭐했는데  - dc App",
+    "body_html": "국대에서 쟤내가 뭐했는데  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269938137",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 12:55:46",
+    "depth": 0,
+    "body": "국대에서 머함",
+    "body_html": "국대에서 머함",
+    "deleted": false
+  },
+  {
+    "id": "269938138",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 12:57:55",
+    "depth": 0,
+    "body": "양준혁은 국대에서 뭐했는데 저기있음?",
+    "body_html": "양준혁은 국대에서 뭐했는데 저기있음?",
+    "deleted": false
+  },
+  {
+    "id": "269938150",
+    "parent_id": "269938138",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:01:18",
+    "depth": 1,
+    "body": "국대 안나오지 않았냐",
+    "body_html": "국대 안나오지 않았냐",
+    "deleted": false
+  },
+  {
+    "id": "269939110",
+    "parent_id": "269938138",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:58:00",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.38)\n군필이라 안뽑히긴했음 외야에 면제 급한애들이 많아서",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.38)</a> 군필이라 안뽑히긴했음 외야에 면제 급한애들이 많아서",
+    "deleted": false
+  },
+  {
+    "id": "269939179",
+    "parent_id": "269938138",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:00:21",
+    "depth": 1,
+    "body": "양준혁 국대못나간건 선수협 만드는거 주도해서 찍힌거라 - dc App",
+    "body_html": "양준혁 국대못나간건 선수협 만드는거 주도해서 찍힌거라 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269940364",
+    "parent_id": "269938138",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:31:42",
+    "depth": 1,
+    "body": "@ㅇㅇ(116.47)\n염병하고앗네 수비툴없어서 못나간걸 ㅋㅋㅋ 최형우없는거도 마찬가지다",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(116.47)</a> 염병하고앗네 수비툴없어서 못나간걸 ㅋㅋㅋ 최형우없는거도 마찬가지다",
+    "deleted": false
+  },
+  {
+    "id": "269938139",
+    "parent_id": "",
+    "author": "최강하스",
+    "published": "12.19 13:00:16",
+    "depth": 0,
+    "body": "최형우 상위호환 양신이 있긴한데 3천안타-2천타점 통산타율 3할 이상 은퇴각이라 크보기록만 보면 고트급은 맞음. 다만 실력이 양신에 못 미치지 양신 이승엽 정도 제외하면 최형우가 크보탑이지머",
+    "body_html": "최형우 상위호환 양신이 있긴한데 3천안타-2천타점 통산타율 3할 이상 은퇴각이라 크보기록만 보면 고트급은 맞음. 다만 실력이 양신에 못 미치지 양신 이승엽 정도 제외하면 최형우가 크보탑이지머",
+    "deleted": false
+  },
+  {
+    "id": "269938151",
+    "parent_id": "269938139",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:02:21",
+    "depth": 1,
+    "body": "3-2는 2년 더 정상급활약해야되는데 사실상 어렵지",
+    "body_html": "3-2는 2년 더 정상급활약해야되는데 사실상 어렵지",
+    "deleted": false
+  },
+  {
+    "id": "269938152",
+    "parent_id": "269938139",
+    "author": "최강하스",
+    "published": "12.19 13:04:02",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.235)\n정상급 필요없음 타점은 150개정도인가 남은건데 75타점씩 2년은 거저지 라팍쓰는데.. 그리고 난 27,28시즌도 3할 15홈런 90타점 이상은 가능해보임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.235)</a> 정상급 필요없음 타점은 150개정도인가 남은건데 75타점씩 2년은 거저지 라팍쓰는데.. 그리고 난 27,28시즌도 3할 15홈런 90타점 이상은 가능해보임",
+    "deleted": false
+  },
+  {
+    "id": "269938154",
+    "parent_id": "269938139",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:05:17",
+    "depth": 1,
+    "body": "@최강하스(116.123)\n안타 270개 타점 170개 남은거로 안다",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@최강하스(116.123)</a> 안타 270개 타점 170개 남은거로 안다",
+    "deleted": false
+  },
+  {
+    "id": "269938155",
+    "parent_id": "269938139",
+    "author": "최강하스",
+    "published": "12.19 13:05:20",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.235)\n그리고 최형우가 기록욕심 없는걸로 유명한데 저번에 뉴스출연인가 거기서 3천안타-2천타점은 욕심난다고 그건 꼭 달성하고 은퇴한다고 했음. 충분히 가능하고도 남음",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.235)</a> 그리고 최형우가 기록욕심 없는걸로 유명한데 저번에 뉴스출연인가 거기서 3천안타-2천타점은 욕심난다고 그건 꼭 달성하고 은퇴한다고 했음. 충분히 가능하고도 남음",
+    "deleted": false
+  },
+  {
+    "id": "269938157",
+    "parent_id": "269938139",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:06:34",
+    "depth": 1,
+    "body": "@최강하스(116.123)\n괜히 그거하려다 비율 다 깨진다 말년 김태균 이종범 처럼",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@최강하스(116.123)</a> 괜히 그거하려다 비율 다 깨진다 말년 김태균 이종범 처럼",
+    "deleted": false
+  },
+  {
+    "id": "269938159",
+    "parent_id": "269938139",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:07:13",
+    "depth": 1,
+    "body": "@최강하스(116.123)\n김태균 원래 통산우르크 160 > 154\n이종범도 140 > 128 됨",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@최강하스(116.123)</a> 김태균 원래 통산우르크 160 &gt; 154\n이종범도 140 &gt; 128 됨",
+    "deleted": false
+  },
+  {
+    "id": "269938160",
+    "parent_id": "269938139",
+    "author": "최강하스",
+    "published": "12.19 13:08:02",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.235)\n그렇게 되더라도 3천안타-2천타점 상징성이 있어서 달성하는게 나아보임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.235)</a> 그렇게 되더라도 3천안타-2천타점 상징성이 있어서 달성하는게 나아보임",
+    "deleted": false
+  },
+  {
+    "id": "269938161",
+    "parent_id": "269938139",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:09:12",
+    "depth": 1,
+    "body": "@최강하스(116.123)\n지금도 우르크 145인데 그럼 130대로 갈듯",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@최강하스(116.123)</a> 지금도 우르크 145인데 그럼 130대로 갈듯",
+    "deleted": false
+  },
+  {
+    "id": "269938162",
+    "parent_id": "269938139",
+    "author": "최강하스",
+    "published": "12.19 13:11:46",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.235)\n찾아보니 현재 2734안타-1843타점  266안타-157타점 남았네. 이거 2년이면 깨고 늦어도 29시즌 초반에는 경신 가능해보임. 개인적인 예상으로는 28시즌 9월쯤 가능해보임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.235)</a> 찾아보니 현재 2734안타-1843타점  266안타-157타점 남았네. 이거 2년이면 깨고 늦어도 29시즌 초반에는 경신 가능해보임. 개인적인 예상으로는 28시즌 9월쯤 가능해보임",
+    "deleted": false
+  },
+  {
+    "id": "269938164",
+    "parent_id": "269938139",
+    "author": "최강하스",
+    "published": "12.19 13:14:48",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.235)\n최형우는 44살에도 3할 100타점 돌연변이급이라 김태균 이종범하고 다름. 걍 최형우는 2년은 지금하고 비슷하거나 조금 저조할거 같고 28시즌 후반기부터 서서히 내리막 올 느낌. 얘를 일반선수로 예상하면 안됨 이미 44살임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.235)</a> 최형우는 44살에도 3할 100타점 돌연변이급이라 김태균 이종범하고 다름. 걍 최형우는 2년은 지금하고 비슷하거나 조금 저조할거 같고 28시즌 후반기부터 서서히 내리막 올 느낌. 얘를 일반선수로 예상하면 안됨 이미 44살임",
+    "deleted": false
+  },
+  {
+    "id": "269938165",
+    "parent_id": "269938139",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:16:56",
+    "depth": 1,
+    "body": "@최강하스(116.123)\n대신 김태균은 20살부터 3할3푼 20홈런 OPS 1.085 우르크 180친 천재 중 천재고, 다만 최형우도 인간이니 45-46살에 저렇게 치기 힘들다는거임.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@최강하스(116.123)</a> 대신 김태균은 20살부터 3할3푼 20홈런 OPS 1.085 우르크 180친 천재 중 천재고, 다만 최형우도 인간이니 45-46살에 저렇게 치기 힘들다는거임.",
+    "deleted": false
+  },
+  {
+    "id": "269938166",
+    "parent_id": "269938139",
+    "author": "최강하스",
+    "published": "12.19 13:20:29",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.235)\n일단 최형우가 올해처럼 해주길 바라는 마음도 크고 머 그런건데 내년부터 보면 알겠죠",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.235)</a> 일단 최형우가 올해처럼 해주길 바라는 마음도 크고 머 그런건데 내년부터 보면 알겠죠",
+    "deleted": false
+  },
+  {
+    "id": "269938448",
+    "parent_id": "269938139",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:39:00",
+    "depth": 1,
+    "body": "@최강하스(116.123)\n3천안타... 얘도 명예 쫓나보네",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@최강하스(116.123)</a> 3천안타... 얘도 명예 쫓나보네",
+    "deleted": false
+  },
+  {
+    "id": "269938140",
+    "parent_id": "",
+    "author": "삼갤러5",
+    "published": "12.19 13:02:58",
+    "depth": 0,
+    "body": "양의지 최정이 국대 고자인데",
+    "body_html": "양의지 최정이 국대 고자인데",
+    "deleted": false
+  },
+  {
+    "id": "269938141",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:03:31",
+    "depth": 0,
+    "body": "양준혁 양의지 빼라",
+    "body_html": "양준혁 양의지 빼라",
+    "deleted": false
+  },
+  {
+    "id": "269938142",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:03:35",
+    "depth": 0,
+    "body": "김머균빼고 최형우 넣어도 될거같은데",
+    "body_html": "김머균빼고 최형우 넣어도 될거같은데",
+    "deleted": false
+  },
+  {
+    "id": "269938153",
+    "parent_id": "269938142",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:04:32",
+    "depth": 1,
+    "body": "김태균은 WBC 트리플 크라운하고 준우승시켰는데\n최형우가 국대에서 대체 뭘했는데ㅋㅋㅋ",
+    "body_html": "김태균은 WBC 트리플 크라운하고 준우승시켰는데\n최형우가 국대에서 대체 뭘했는데ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269938163",
+    "parent_id": "269938142",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:12:15",
+    "depth": 1,
+    "body": "진짜 미친새끼냐?",
+    "body_html": "진짜 미친새끼냐?",
+    "deleted": false
+  },
+  {
+    "id": "269938143",
+    "parent_id": "",
+    "author": "삼갤러6",
+    "published": "12.19 13:04:08",
+    "depth": 0,
+    "body": "국대포수 양의지가 최선인가? 강민호보단 양의지가 맞긴 한데 양의지 자체도 뭘 했냐하면 딱히 생각나는 게 없는데",
+    "body_html": "국대포수 양의지가 최선인가? 강민호보단 양의지가 맞긴 한데 양의지 자체도 뭘 했냐하면 딱히 생각나는 게 없는데",
+    "deleted": false
+  },
+  {
+    "id": "269938156",
+    "parent_id": "269938143",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:05:57",
+    "depth": 1,
+    "body": "국대에서 잘한 포수가 없음 박경완 강민호 양의지다",
+    "body_html": "국대에서 잘한 포수가 없음 박경완 강민호 양의지다",
+    "deleted": false
+  },
+  {
+    "id": "269938320",
+    "parent_id": "269938143",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:35:49",
+    "depth": 1,
+    "body": "시대보정에 빠따 보면 강민호지... 수비는 양의지가 훨씬 낫고 ㅇㅇ",
+    "body_html": "시대보정에 빠따 보면 강민호지... 수비는 양의지가 훨씬 낫고 ㅇㅇ",
+    "deleted": false
+  },
+  {
+    "id": "269939670",
+    "parent_id": "269938143",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:12:00",
+    "depth": 1,
+    "body": "포수 고트는 박경완임 올림픽 메달 두개에 홈런왕출신 포수임 수비도 역대급이고",
+    "body_html": "포수 고트는 박경완임 올림픽 메달 두개에 홈런왕출신 포수임 수비도 역대급이고",
+    "deleted": false
+  },
+  {
+    "id": "269941238",
+    "parent_id": "269938143",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:53:17",
+    "depth": 1,
+    "body": "@ㅇㅇ(101.235)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(101.235)</a> <img alt=\"ㄹㅇ\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b1eb826bb623e77775ec2873.png\" title=\"ㄹㅇ\">",
+    "deleted": false
+  },
+  {
+    "id": "269938144",
+    "parent_id": "",
+    "author": "작명가",
+    "published": "12.19 13:07:42",
+    "depth": 0,
+    "body": "국대기준이랑 역대기준이 구분이 안됐네",
+    "body_html": "국대기준이랑 역대기준이 구분이 안됐네",
+    "deleted": false
+  },
+  {
+    "id": "269938145",
+    "parent_id": "",
+    "author": "삼갤러8",
+    "published": "12.19 13:07:44",
+    "depth": 0,
+    "body": "딱한명만 뽑는거니 안들어갈수있지 레전드 포지션별 2 3명씩뽑으라는것도 아니고 어그로좀 끌지말자",
+    "body_html": "딱한명만 뽑는거니 안들어갈수있지 레전드 포지션별 2 3명씩뽑으라는것도 아니고 어그로좀 끌지말자",
+    "deleted": false
+  },
+  {
+    "id": "269938146",
+    "parent_id": "",
+    "author": "삼갤러9",
+    "published": "12.19 13:17:03",
+    "depth": 0,
+    "body": "당연히 김태균을 빼야되는데 애들 가스라이팅 당한 거 보소",
+    "body_html": "당연히 김태균을 빼야되는데 애들 가스라이팅 당한 거 보소",
+    "deleted": false
+  },
+  {
+    "id": "269938167",
+    "parent_id": "269938146",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:27:52",
+    "depth": 1,
+    "body": "김태균은 WBC 트리플 크라운하고 전무후무 만장일치 WBC 올스타먹고 대한민국 준우승시켰는데 왜뺌",
+    "body_html": "김태균은 WBC 트리플 크라운하고 전무후무 만장일치 WBC 올스타먹고 대한민국 준우승시켰는데 왜뺌",
+    "deleted": false
+  },
+  {
+    "id": "269938299",
+    "parent_id": "269938146",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:35:10",
+    "depth": 1,
+    "body": "야만없이긴 한데 닭태균 포텐만 보면 들어갈만 함.... 난 저 새끼가 박병호정돈 될줄 알았어 또 열받네 시발 진짜 난 포텐 못살린 놈이 제일 꼴배기싫더라",
+    "body_html": "야만없이긴 한데 닭태균 포텐만 보면 들어갈만 함.... 난 저 새끼가 박병호정돈 될줄 알았어 또 열받네 시발 진짜 난 포텐 못살린 놈이 제일 꼴배기싫더라",
+    "deleted": false
+  },
+  {
+    "id": "269938293",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:35:04",
+    "depth": 0,
+    "body": "김태균 빼고 지타에 이대호 3루에 김동주 넣는게 맞음",
+    "body_html": "김태균 빼고 지타에 이대호 3루에 김동주 넣는게 맞음",
+    "deleted": false
+  },
+  {
+    "id": "269938382",
+    "parent_id": "269938293",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:37:15",
+    "depth": 1,
+    "body": "김동주는 요즘 머하고 살까 아직도 로맨티스트인가",
+    "body_html": "김동주는 요즘 머하고 살까 아직도 로맨티스트인가",
+    "deleted": false
+  },
+  {
+    "id": "269938447",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:38:58",
+    "depth": 0,
+    "body": "김태균 김현수는 빼야지 ㅋㅋ \n전형적인 발느리고 눈야구로 출루만 잘하는 똑딱이들인데 수비도 약해서 지명자리까지 하나 쳐먹음\n중심타선에 쓰기엔 장타력이 부족하고 그렇다고 1,2번에 세우기엔 발이 느려서 혈막하는 계륵들",
+    "body_html": "김태균 김현수는 빼야지 ㅋㅋ \n전형적인 발느리고 눈야구로 출루만 잘하는 똑딱이들인데 수비도 약해서 지명자리까지 하나 쳐먹음\n중심타선에 쓰기엔 장타력이 부족하고 그렇다고 1,2번에 세우기엔 발이 느려서 혈막하는 계륵들",
+    "deleted": false
+  },
+  {
+    "id": "269938524",
+    "parent_id": "269938447",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:41:43",
+    "depth": 1,
+    "body": "근데 생각해보니 대체자가 없네",
+    "body_html": "근데 생각해보니 대체자가 없네",
+    "deleted": false
+  },
+  {
+    "id": "269939128",
+    "parent_id": "269938447",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:58:20",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.108)\n박재홍 심정수",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.108)</a> 박재홍 심정수",
+    "deleted": false
+  },
+  {
+    "id": "269938573",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:43:09",
+    "depth": 0,
+    "body": "김현수를 좌익도 아니고 우익에 쳐넣는 근본없는 포지셔닝은 뭐냐 대체 ㅋㅋ",
+    "body_html": "김현수를 좌익도 아니고 우익에 쳐넣는 근본없는 포지셔닝은 뭐냐 대체 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269938708",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:46:44",
+    "depth": 0,
+    "body": "빠질애 없어보이긴 하는데",
+    "body_html": "빠질애 없어보이긴 하는데",
+    "deleted": false
+  },
+  {
+    "id": "269938779",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:49:05",
+    "depth": 0,
+    "body": "추성훈 ㅇㄷ?",
+    "body_html": "추성훈 ㅇㄷ?",
+    "deleted": false
+  },
+  {
+    "id": "269939009",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:55:35",
+    "depth": 0,
+    "body": "양준혁 들어갈꺼면 이만수도 넣어야 하지 않나?",
+    "body_html": "양준혁 들어갈꺼면 이만수도 넣어야 하지 않나?",
+    "deleted": false
+  },
+  {
+    "id": "269939022",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 13:56:01",
+    "depth": 0,
+    "body": "고트는 호날두나 페이커같이 자기 분야에서 정점을 찍어야지",
+    "body_html": "고트는 호날두나 페이커같이 자기 분야에서 정점을 찍어야지",
+    "deleted": false
+  },
+  {
+    "id": "269939170",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:00:02",
+    "depth": 0,
+    "body": "게이비오에 고트가 어딨음 미국 아마수준도 안되면서ㅋㅋ",
+    "body_html": "게이비오에 고트가 어딨음 미국 아마수준도 안되면서ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269939187",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:00:39",
+    "depth": 0,
+    "body": "이정후 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 크보수준",
+    "body_html": "이정후 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 크보수준",
+    "deleted": false
+  },
+  {
+    "id": "269939201",
+    "parent_id": "269939187",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:00:55",
+    "depth": 1,
+    "body": "땅후루 ㅋㅋ",
+    "body_html": "땅후루 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269939190",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:00:40",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"빈둥\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a58450fbf06d4a5b154ae4fc.png\" title=\"빈둥\">",
+    "deleted": false
+  },
+  {
+    "id": "269939240",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.19 14:01:25",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"정말\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/4c9cd0c522c3372aabc5f472.png\" title=\"정말\">",
+    "deleted": false
+  },
+  {
+    "id": "269939587",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:09:57",
+    "depth": 0,
+    "body": "미친 야알못새끼들 양의지빼고 박경완 넣고 중견에 박재홍 넣어야지 존나 웃기노",
+    "body_html": "미친 야알못새끼들 양의지빼고 박경완 넣고 중견에 박재홍 넣어야지 존나 웃기노",
+    "deleted": false
+  },
+  {
+    "id": "269941243",
+    "parent_id": "269939587",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:53:22",
+    "depth": 1,
+    "body": "박경완은 아니고 강민호지\n\n수비보면 양의지 빠따위주로 보면 강민호 ㅇㅇ",
+    "body_html": "박경완은 아니고 강민호지\n\n수비보면 양의지 빠따위주로 보면 강민호 ㅇㅇ",
+    "deleted": false
+  },
+  {
+    "id": "269940036",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:21:33",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"빈둥\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a58450fbf06d4a5b154ae4fc.png\" title=\"빈둥\">",
+    "deleted": false
+  },
+  {
+    "id": "269940097",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:24:11",
+    "depth": 0,
+    "body": "뭔 좆대로 뽑았노 ㅋㅋㅋ 이승엽 김태균 넣을려고 억지로 짠거 같은데 그냥 이대호 지타넣고 1루 장종훈 이승엽 3루 최정 김동주 넣으면 되는거 아니냐 ㅋㅋㅋ 3루 이대호는 수비는 누가하노? ㅋㅋㅋ 포수도 양이지 8번 타순에 넣을바에는 이만수 박경완 홈런타자 넣는게 더 좋아보이는데",
+    "body_html": "뭔 좆대로 뽑았노 ㅋㅋㅋ 이승엽 김태균 넣을려고 억지로 짠거 같은데 그냥 이대호 지타넣고 1루 장종훈 이승엽 3루 최정 김동주 넣으면 되는거 아니냐 ㅋㅋㅋ 3루 이대호는 수비는 누가하노? ㅋㅋㅋ 포수도 양이지 8번 타순에 넣을바에는 이만수 박경완 홈런타자 넣는게 더 좋아보이는데",
+    "deleted": false
+  },
+  {
+    "id": "269940349",
+    "parent_id": "",
+    "author": "ㅁㅁ",
+    "published": "12.19 14:31:10",
+    "depth": 0,
+    "body": "박병호 왜이리 저평가냐. 크보한정 이승엽 바로다음은 이대호보다 박병호인데 - dc App",
+    "body_html": "박병호 왜이리 저평가냐. 크보한정 이승엽 바로다음은 이대호보다 박병호인데 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269940441",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:34:18",
+    "depth": 0,
+    "body": "똥태균교 리얼\nㅈ까",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">똥태균교 리얼<br><br>ㅈ까</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269940800",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 14:41:55",
+    "depth": 0,
+    "body": "리얼이 애미창녀",
+    "body_html": "리얼이 애미창녀",
+    "deleted": false
+  },
+  {
+    "id": "269943715",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 15:54:13",
+    "depth": 0,
+    "body": "3루가 이머호야?",
+    "body_html": "3루가 이머호야?",
+    "deleted": false
+  },
+  {
+    "id": "269943722",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 15:54:21",
+    "depth": 0,
+    "body": "누가 만든거?",
+    "body_html": "누가 만든거?",
+    "deleted": false
+  },
+  {
+    "id": "269944734",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 16:17:52",
+    "depth": 0,
+    "body": "내구성  GOAT",
+    "body_html": "<div class=\"coment_dccon_txt cbg_ffffff\"><p class=\"txtcon_txt ctxt_333333\">내구성  GOAT</p></div><img alt=\"따봉\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/70218c8a09bf5f6cc7591da6.png\" title=\"따봉\">",
+    "deleted": false
+  },
+  {
+    "id": "269944949",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 16:22:32",
+    "depth": 0,
+    "body": "고통받는 유격수",
+    "body_html": "고통받는 유격수",
+    "deleted": false
+  },
+  {
+    "id": "269945169",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 16:29:25",
+    "depth": 0,
+    "body": "양준혁은 이건뭐 장난하나",
+    "body_html": "양준혁은 이건뭐 장난하나",
+    "deleted": false
+  },
+  {
+    "id": "269945388",
+    "parent_id": "269945169",
+    "author": "ㅇㅇ",
+    "published": "12.19 16:36:04",
+    "depth": 1,
+    "body": "팩트는 양신은 LF자리에 넘을놈 한국에 없고 기맹수? 지랄말고 양신이 개압살임 김태균 김현수가 존나 야알못",
+    "body_html": "팩트는 양신은 LF자리에 넘을놈 한국에 없고 기맹수? 지랄말고 양신이 개압살임 김태균 김현수가 존나 야알못",
+    "deleted": false
+  },
+  {
+    "id": "269947849",
+    "parent_id": "269945169",
+    "author": "ㅇㅇ",
+    "published": "12.19 17:37:28",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.55)\n팩트는 양준혁 수비는 김현수보다 쓰레기인데 국대 김현수가 보여준게있어서 양준혁보다 위티어임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.55)</a> 팩트는 양준혁 수비는 김현수보다 쓰레기인데 국대 김현수가 보여준게있어서 양준혁보다 위티어임",
+    "deleted": false
+  },
+  {
+    "id": "269947878",
+    "parent_id": "269945169",
+    "author": "ㅇㅇ",
+    "published": "12.19 17:38:29",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.55)\n3루수 이대호 , 지타 김태균부터 웃음벨인데 양의지는 갈릴수 있어도 양준혁말고 쓸 외야수 널렸다",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.55)</a> 3루수 이대호 , 지타 김태균부터 웃음벨인데 양의지는 갈릴수 있어도 양준혁말고 쓸 외야수 널렸다",
+    "deleted": false
+  },
+  {
+    "id": "269947352",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.19 17:26:10",
+    "depth": 0,
+    "body": "N A V E ／R CA F ／ E ／전부사요.  카／카／오      c／af／eb／uy    ／빼   고 문의",
+    "body_html": "N A V E ／R CA F ／ E ／전부사요.  카／카／오      c／af／eb／uy    ／빼   고 문의",
+    "deleted": false
+  }
+]
