@@ -16,7 +16,15 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7449개 · 19/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="490676" href="posts/490676.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7453개 · 19/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="490685" href="posts/490685.html">
+  <span class="row-title">짜장 불고기피자</span>
+</a><a class="post-row" data-post-id="490683" href="posts/490683.html">
+  <span class="row-title">싱붕이 자고 일어났더니 좆됐다...</span>
+</a><a class="post-row" data-post-id="490680" href="posts/490680.html">
+  <span class="row-title">무조건 딸을 낳아야 하는 이유.jpg</span>
+</a><a class="post-row" data-post-id="490678" href="posts/490678.html">
+  <span class="row-title">제주 메디컬 합격!!!</span>
+</a><a class="post-row" data-post-id="490676" href="posts/490676.html">
   <span class="row-title">김영철 햄 근황</span>
 </a><a class="post-row" data-post-id="490674" href="posts/490674.html">
   <span class="row-title">엠바고 해제 이후 &#x27;둠스데이 환불&#x27; 검색량 790% 증가</span>
@@ -48,14 +56,6 @@
   <span class="row-title">와들와들 한국에 귀화한 외국인의 인종에 따른 극과 극 반응</span>
 </a><a class="post-row" data-post-id="490645" href="posts/490645.html">
   <span class="row-title">니콘 본사 방문후기(feat. Z50ii)</span>
-</a><a class="post-row" data-post-id="490644" href="posts/490644.html">
-  <span class="row-title">결국 쿠팡 새벽배송 막을거라고함 시발 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ</span>
-</a><a class="post-row" data-post-id="490642" href="posts/490642.html">
-  <span class="row-title">싱글벙글 대통령 당한 마리오</span>
-</a><a class="post-row" data-post-id="490639" href="posts/490639.html">
-  <span class="row-title">얼탱얼탱 10대 흑인이 법정에서 너무 멍청한 소리해서 이슈</span>
-</a><a class="post-row" data-post-id="490637" href="posts/490637.html">
-  <span class="row-title">싱글벙글 이슬람의 내로남불에 일침한 폴란드.</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-10.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-11.html">11</a><a class="page-link" href="page-12.html">12</a><a class="page-link" href="page-13.html">13</a><a class="page-link" href="page-14.html">14</a><a class="page-link" href="page-15.html">15</a><a class="page-link" href="page-16.html">16</a><a class="page-link" href="page-17.html">17</a><a class="page-link" href="page-18.html">18</a><a class="page-link current" href="page-19.html" aria-current="page">19</a><a class="page-link" href="page-20.html">20</a><a class="page-link page-shift" href="page-21.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b0b6798725b20202", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=4cd5c22432c4026d", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

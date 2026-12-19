@@ -16,7 +16,15 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7449개 · 25/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="490427" href="posts/490427.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7453개 · 25/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="490437" href="posts/490437.html">
+  <span class="row-title">내가 이겼다...이긴거야...!</span>
+</a><a class="post-row" data-post-id="490435" href="posts/490435.html">
+  <span class="row-title">속보) 고대의총 1532명...2000달정할때까지 무기한 3차연장</span>
+</a><a class="post-row" data-post-id="490431" href="posts/490431.html">
+  <span class="row-title">근데 애초에 10년째 수능에 도전하고있다는거 자체가</span>
+</a><a class="post-row" data-post-id="490429" href="posts/490429.html">
+  <span class="row-title">Zack Snyder의 어벤져스: 둠스데이</span>
+</a><a class="post-row" data-post-id="490427" href="posts/490427.html">
   <span class="row-title">겨울할인 대비 2026년 &quot;압긍&quot; 게임들 추천목록</span>
 </a><a class="post-row" data-post-id="490425" href="posts/490425.html">
   <span class="row-title">다리오 이 새끼 뭐냐?</span>
@@ -48,14 +56,6 @@
   <span class="row-title">수학자 수백 명, 앤트로픽 수학자 보이콧 청원</span>
 </a><a class="post-row" data-post-id="490393" href="posts/490393.html">
   <span class="row-title">가짜뉴스로 한국 때리는 파이낸셜 타임스... 알고보니 일본 소유 언론사</span>
-</a><a class="post-row" data-post-id="490391" href="posts/490391.html">
-  <span class="row-title">무안 원조 짚불 삼겹살 구이집.jpg</span>
-</a><a class="post-row" data-post-id="490389" href="posts/490389.html">
-  <span class="row-title">생각보다 박용택 레전드였네?</span>
-</a><a class="post-row" data-post-id="490387" href="posts/490387.html">
-  <span class="row-title">싱글벙글 네이처 논문 발표된 상온초전도체 ㄷㄷㄷㄷㄷㄷ</span>
-</a><a class="post-row" data-post-id="490385" href="posts/490385.html">
-  <span class="row-title">고려대 학생들 너무 고맙다ㅠㅠ</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-20.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-21.html">21</a><a class="page-link" href="page-22.html">22</a><a class="page-link" href="page-23.html">23</a><a class="page-link" href="page-24.html">24</a><a class="page-link current" href="page-25.html" aria-current="page">25</a><a class="page-link" href="page-26.html">26</a><a class="page-link" href="page-27.html">27</a><a class="page-link" href="page-28.html">28</a><a class="page-link" href="page-29.html">29</a><a class="page-link" href="page-30.html">30</a><a class="page-link page-shift" href="page-31.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b0b6798725b20202", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=4cd5c22432c4026d", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

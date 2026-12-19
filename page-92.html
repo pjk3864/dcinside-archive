@@ -16,7 +16,15 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7449개 · 92/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487611" href="posts/487611.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7453개 · 92/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487621" href="posts/487621.html">
+  <span class="row-title">1세 판다 vs 40대 주키퍼 자존심대결 뒷얘기</span>
+</a><a class="post-row" data-post-id="487619" href="posts/487619.html">
+  <span class="row-title">”진짜 내란은 이재명“ 장대표 주장의 중요성</span>
+</a><a class="post-row" data-post-id="487615" href="posts/487615.html">
+  <span class="row-title">아니 우리 루이 미치겠어</span>
+</a><a class="post-row" data-post-id="487613" href="posts/487613.html">
+  <span class="row-title">레전설) 세금 도둑.... 조희대를 다시 보자ㅋㅋㅋㅋㅋ</span>
+</a><a class="post-row" data-post-id="487611" href="posts/487611.html">
   <span class="row-title">밑에 수비 지표 보고 깜짝 놀란 겆붕이를 위한.webp</span>
 </a><a class="post-row" data-post-id="487609" href="posts/487609.html">
   <span class="row-title">홍콩반점, 춘천 닭갈비 재해석한 볶음짬뽕 출시</span>
@@ -48,14 +56,6 @@
   <span class="row-title">UFC 335 최종 페이스오프 움짤 모음</span>
 </a><a class="post-row" data-post-id="487579" href="posts/487579.html">
   <span class="row-title">대성이 빅뱅 나고야 콘서트 _강ㅈ영님 인스타</span>
-</a><a class="post-row" data-post-id="487577" href="posts/487577.html">
-  <span class="row-title">혼다 근황...</span>
-</a><a class="post-row" data-post-id="487575" href="posts/487575.html">
-  <span class="row-title">눈내린 한라산</span>
-</a><a class="post-row" data-post-id="487573" href="posts/487573.html">
-  <span class="row-title">대군부인 디플 글로벌 연간 5위</span>
-</a><a class="post-row" data-post-id="487571" href="posts/487571.html">
-  <span class="row-title">261212 기자들이 선정한 하반기 최고의 여배우 5인[셀럽PICK]</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-90.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-91.html">91</a><a class="page-link current" href="page-92.html" aria-current="page">92</a><a class="page-link" href="page-93.html">93</a><a class="page-link" href="page-94.html">94</a><a class="page-link" href="page-95.html">95</a><a class="page-link" href="page-96.html">96</a><a class="page-link" href="page-97.html">97</a><a class="page-link" href="page-98.html">98</a><a class="page-link" href="page-99.html">99</a><a class="page-link" href="page-100.html">100</a><a class="page-link page-shift" href="page-101.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b0b6798725b20202", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=4cd5c22432c4026d", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

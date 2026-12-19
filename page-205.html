@@ -16,7 +16,15 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7449개 · 205/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="482662" href="posts/482662.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7453개 · 205/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="482670" href="posts/482670.html">
+  <span class="row-title">신라호텔 아리아께 디너 오마카세 (26.11.28)</span>
+</a><a class="post-row" data-post-id="482668" href="posts/482668.html">
+  <span class="row-title">못박힌 막대기로 반려견 위협한 할아버지.jtbc</span>
+</a><a class="post-row" data-post-id="482666" href="posts/482666.html">
+  <span class="row-title">싱글벙글 드라마 불멸의 이순신 기록</span>
+</a><a class="post-row" data-post-id="482664" href="posts/482664.html">
+  <span class="row-title">월200이라도 받고싶어요...청년들에 대한 기성세대들 반응</span>
+</a><a class="post-row" data-post-id="482662" href="posts/482662.html">
   <span class="row-title">현제 AI로 안락사 당하는 게임.bot</span>
 </a><a class="post-row" data-post-id="482660" href="posts/482660.html">
   <span class="row-title">싱글벙글 노가다녀가 소개팅하는.manhwa</span>
@@ -48,14 +56,6 @@
   <span class="row-title">싱글벙글 긁혀버린 오타쿠 아줌마</span>
 </a><a class="post-row" data-post-id="482628" href="posts/482628.html">
   <span class="row-title">아스날 vs 맨시티 주요장면</span>
-</a><a class="post-row" data-post-id="482627" href="posts/482627.html">
-  <span class="row-title">혼자 판타지 세계관에 살고 있는 이재명 집값 하락 잡아야</span>
-</a><a class="post-row" data-post-id="482624" href="posts/482624.html">
-  <span class="row-title">매일두유 모델찾기 누가 봐도 뷔인데?</span>
-</a><a class="post-row" data-post-id="482619" href="posts/482619.html">
-  <span class="row-title">시골 깡통주택들은 이미 홍수다 안팔리는데 일단 내놓네</span>
-</a><a class="post-row" data-post-id="482613" href="posts/482613.html">
-  <span class="row-title">싱글벙글 세종 칼부림 범인 정체</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-200.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-201.html">201</a><a class="page-link" href="page-202.html">202</a><a class="page-link" href="page-203.html">203</a><a class="page-link" href="page-204.html">204</a><a class="page-link current" href="page-205.html" aria-current="page">205</a><a class="page-link" href="page-206.html">206</a><a class="page-link" href="page-207.html">207</a><a class="page-link" href="page-208.html">208</a><a class="page-link" href="page-209.html">209</a><a class="page-link" href="page-210.html">210</a><a class="page-link page-shift" href="page-211.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b0b6798725b20202", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=4cd5c22432c4026d", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

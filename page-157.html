@@ -16,7 +16,15 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7449개 · 157/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="484785" href="posts/484785.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7453개 · 157/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="484789" href="posts/484789.html">
+  <span class="row-title">이게 요즘 붉사 평가임</span>
+</a><a class="post-row" data-post-id="484788" href="posts/484788.html">
+  <span class="row-title">cxmt 이거 사실이냐? ㄷㄷㄷ</span>
+</a><a class="post-row" data-post-id="484787" href="posts/484787.html">
+  <span class="row-title">박소연 검스 ( KBS 뉴스광장 6:33)</span>
+</a><a class="post-row" data-post-id="484786" href="posts/484786.html">
+  <span class="row-title">싱글벙글 30년 전 시진핑 모습...gif</span>
+</a><a class="post-row" data-post-id="484785" href="posts/484785.html">
   <span class="row-title">싱글벙글 성경에 묘사된 실제 천사 코스프레 ㄷㄷ</span>
 </a><a class="post-row" data-post-id="484784" href="posts/484784.html">
   <span class="row-title">개처망한 똥럭시 ㅋㅋㅋㅋㅋ</span>
@@ -48,14 +56,6 @@
   <span class="row-title">싱글벙글 현재 알파고급 충격이라는 카드겜</span>
 </a><a class="post-row" data-post-id="484759" href="posts/484759.html">
   <span class="row-title">미국 빽보이피자영상 수상한점</span>
-</a><a class="post-row" data-post-id="484757" href="posts/484757.html">
-  <span class="row-title">싱글벙글..21세기 모네라는 화가의 그림</span>
-</a><a class="post-row" data-post-id="484755" href="posts/484755.html">
-  <span class="row-title">로물콘 수능 연기 반대 ㅈㄴ 하던곳인데 촛불집회는 ㅋㅋㅋ</span>
-</a><a class="post-row" data-post-id="484754" href="posts/484754.html">
-  <span class="row-title">꿈꾸던 어른이 되었나요 &lt;- 존나 싫은 이유</span>
-</a><a class="post-row" data-post-id="484750" href="posts/484750.html">
-  <span class="row-title">구자욱 첫만남전에 이미 ssg행 마음 굳혔다</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-150.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-151.html">151</a><a class="page-link" href="page-152.html">152</a><a class="page-link" href="page-153.html">153</a><a class="page-link" href="page-154.html">154</a><a class="page-link" href="page-155.html">155</a><a class="page-link" href="page-156.html">156</a><a class="page-link current" href="page-157.html" aria-current="page">157</a><a class="page-link" href="page-158.html">158</a><a class="page-link" href="page-159.html">159</a><a class="page-link" href="page-160.html">160</a><a class="page-link page-shift" href="page-161.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b0b6798725b20202", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=4cd5c22432c4026d", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

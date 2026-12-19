@@ -16,7 +16,15 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7449개 · 35/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="490017" href="posts/490017.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7453개 · 35/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="490024" href="posts/490024.html">
+  <span class="row-title">어느 일본 식당 주인이 거르는 나라</span>
+</a><a class="post-row" data-post-id="490022" href="posts/490022.html">
+  <span class="row-title">로스쿨 간애들 노숙자되겠네</span>
+</a><a class="post-row" data-post-id="490020" href="posts/490020.html">
+  <span class="row-title">일본 4년제졸 청년 완전고용...클리앙 반응</span>
+</a><a class="post-row" data-post-id="490018" href="posts/490018.html">
+  <span class="row-title">굴때문에 잠수준비했네요</span>
+</a><a class="post-row" data-post-id="490017" href="posts/490017.html">
   <span class="row-title">요즘 2030이 게임을 안 하는 이유.jpg</span>
 </a><a class="post-row" data-post-id="490015" href="posts/490015.html">
   <span class="row-title">즙 역대급 사고 발생~ (팁튜브)</span>
@@ -48,14 +56,6 @@
   <span class="row-title">속보) 前 오픈AI / 앤트로픽 / 메타 직원 안전 폭로</span>
 </a><a class="post-row" data-post-id="489985" href="posts/489985.html">
   <span class="row-title">유선 이어폰 유행 시켰다는.. 카리나 ..jpg</span>
-</a><a class="post-row" data-post-id="489983" href="posts/489983.html">
-  <span class="row-title">오바마가 침묵한다는 비판이 잘못된 이유... jpg</span>
-</a><a class="post-row" data-post-id="489981" href="posts/489981.html">
-  <span class="row-title">아피갤 괴담</span>
-</a><a class="post-row" data-post-id="489979" href="posts/489979.html">
-  <span class="row-title">싱글벙글 커피만 마시는 누나</span>
-</a><a class="post-row" data-post-id="489977" href="posts/489977.html">
-  <span class="row-title">독일군 최후의 대공세이자 미군이 치른 최대 규모 전투</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-30.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-31.html">31</a><a class="page-link" href="page-32.html">32</a><a class="page-link" href="page-33.html">33</a><a class="page-link" href="page-34.html">34</a><a class="page-link current" href="page-35.html" aria-current="page">35</a><a class="page-link" href="page-36.html">36</a><a class="page-link" href="page-37.html">37</a><a class="page-link" href="page-38.html">38</a><a class="page-link" href="page-39.html">39</a><a class="page-link" href="page-40.html">40</a><a class="page-link page-shift" href="page-41.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b0b6798725b20202", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=4cd5c22432c4026d", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

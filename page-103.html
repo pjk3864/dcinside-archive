@@ -16,7 +16,15 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7449개 · 103/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487135" href="posts/487135.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7453개 · 103/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487146" href="posts/487146.html">
+  <span class="row-title">오늘자 방송 끊기전에 있던 일.....</span>
+</a><a class="post-row" data-post-id="487142" href="posts/487142.html">
+  <span class="row-title">샘 알트만 : 발전속도 체감되지?</span>
+</a><a class="post-row" data-post-id="487140" href="posts/487140.html">
+  <span class="row-title">태안반도가 아니었던 짱구는못말려 불고기로드</span>
+</a><a class="post-row" data-post-id="487137" href="posts/487137.html">
+  <span class="row-title">미국 셧다운 시한 임박 하원 통과한 임시예산안, 이제 상원 표결만 남았다</span>
+</a><a class="post-row" data-post-id="487135" href="posts/487135.html">
   <span class="row-title">인류최초로 청년이 술 안먹어줘서 망해가는 나라</span>
 </a><a class="post-row" data-post-id="487134" href="posts/487134.html">
   <span class="row-title">싱글벙글..역대 가장 아름다운 밤을 그렸다는 화가</span>
@@ -48,14 +56,6 @@
   <span class="row-title">훌쩍훌쩍 갑자기 단칸방 빼고 버스 사서 여행가자는 세남매 아빠</span>
 </a><a class="post-row" data-post-id="487102" href="posts/487102.html">
   <span class="row-title">&quot;갖고 있는 스케일 피규어는?&quot; &quot;2개.&quot;</span>
-</a><a class="post-row" data-post-id="487100" href="posts/487100.html">
-  <span class="row-title">너희들은 마라자로 하지마라</span>
-</a><a class="post-row" data-post-id="487098" href="posts/487098.html">
-  <span class="row-title">롯시 &#x27;어벤져스: 둠스데이&#x27; 매점 굿즈 11종 실물 (포스터 포함)</span>
-</a><a class="post-row" data-post-id="487096" href="posts/487096.html">
-  <span class="row-title">부주박 창스키 부스가 콘텐츠 많음</span>
-</a><a class="post-row" data-post-id="487094" href="posts/487094.html">
-  <span class="row-title">TGA 사료 떴다 ㅋㅋㅋㅋㅋ</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-100.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-101.html">101</a><a class="page-link" href="page-102.html">102</a><a class="page-link current" href="page-103.html" aria-current="page">103</a><a class="page-link" href="page-104.html">104</a><a class="page-link" href="page-105.html">105</a><a class="page-link" href="page-106.html">106</a><a class="page-link" href="page-107.html">107</a><a class="page-link" href="page-108.html">108</a><a class="page-link" href="page-109.html">109</a><a class="page-link" href="page-110.html">110</a><a class="page-link page-shift" href="page-111.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b0b6798725b20202", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=4cd5c22432c4026d", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

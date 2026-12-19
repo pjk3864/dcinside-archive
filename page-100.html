@@ -16,7 +16,15 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7449개 · 100/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487271" href="posts/487271.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7453개 · 100/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487281" href="posts/487281.html">
+  <span class="row-title">그와중에 유튜브 구독자수 올리고있네?</span>
+</a><a class="post-row" data-post-id="487279" href="posts/487279.html">
+  <span class="row-title">도자기 하나로 유럽 돈 다 쓸어담았던 나라...jpg</span>
+</a><a class="post-row" data-post-id="487277" href="posts/487277.html">
+  <span class="row-title">느그들 마라자로사러갈때 화장실 꼭 호텔로가라</span>
+</a><a class="post-row" data-post-id="487273" href="posts/487273.html">
+  <span class="row-title">교정 유지기 설마 퐁퐁으로 씻냐</span>
+</a><a class="post-row" data-post-id="487271" href="posts/487271.html">
   <span class="row-title">주인이 먹튀해버린 수원 전세사기 근황</span>
 </a><a class="post-row" data-post-id="487269" href="posts/487269.html">
   <span class="row-title">6.3 아스트라, 최고난도 영상의학 문제 올클리어</span>
@@ -48,14 +56,6 @@
   <span class="row-title">2026년 올해 유행한 챌린지 모음</span>
 </a><a class="post-row" data-post-id="487238" href="posts/487238.html">
   <span class="row-title">ㅅㄱㅂㄱ 기성품안쓰는 백선생의 피자</span>
-</a><a class="post-row" data-post-id="487235" href="posts/487235.html">
-  <span class="row-title">뭐? 아스트라 6.3이 출시했다고?</span>
-</a><a class="post-row" data-post-id="487233" href="posts/487233.html">
-  <span class="row-title">AI가 끊임 없이 사기 소리 듣는 이유</span>
-</a><a class="post-row" data-post-id="487231" href="posts/487231.html">
-  <span class="row-title">엄청 고되고 힘들었다는 2010년대 직장인의 애환</span>
-</a><a class="post-row" data-post-id="487230" href="posts/487230.html">
-  <span class="row-title">레이드템 상향 예정</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-90.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-91.html">91</a><a class="page-link" href="page-92.html">92</a><a class="page-link" href="page-93.html">93</a><a class="page-link" href="page-94.html">94</a><a class="page-link" href="page-95.html">95</a><a class="page-link" href="page-96.html">96</a><a class="page-link" href="page-97.html">97</a><a class="page-link" href="page-98.html">98</a><a class="page-link" href="page-99.html">99</a><a class="page-link current" href="page-100.html" aria-current="page">100</a><a class="page-link page-shift" href="page-101.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b0b6798725b20202", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=4cd5c22432c4026d", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

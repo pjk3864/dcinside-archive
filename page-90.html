@@ -16,7 +16,15 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7449개 · 90/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487696" href="posts/487696.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7453개 · 90/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487707" href="posts/487707.html">
+  <span class="row-title">서울대학교 시국선언문</span>
+</a><a class="post-row" data-post-id="487705" href="posts/487705.html">
+  <span class="row-title">X에서 일본이 미안해</span>
+</a><a class="post-row" data-post-id="487700" href="posts/487700.html">
+  <span class="row-title">글씨쓰는 움직임 보고 읽어버리는 아스트라 6.3</span>
+</a><a class="post-row" data-post-id="487698" href="posts/487698.html">
+  <span class="row-title">기원전 1300년경 만들어진 고대 이집트 조각품</span>
+</a><a class="post-row" data-post-id="487696" href="posts/487696.html">
   <span class="row-title">겨울왕국 11등! 재미따</span>
 </a><a class="post-row" data-post-id="487694" href="posts/487694.html">
   <span class="row-title">52만뷰 나온 드래곤 X</span>
@@ -48,14 +56,6 @@
   <span class="row-title">소리 착용감 사이티드까지 모든게 발전했어요!</span>
 </a><a class="post-row" data-post-id="487663" href="posts/487663.html">
   <span class="row-title">6.3 아스트라 불호 의견들...jpg</span>
-</a><a class="post-row" data-post-id="487661" href="posts/487661.html">
-  <span class="row-title">261207 타이베이 까르푸, 261208 타이베이 101 카발란 바 카발란 가격표</span>
-</a><a class="post-row" data-post-id="487659" href="posts/487659.html">
-  <span class="row-title">대단대단 일생일대의 순간이 담긴 사진들</span>
-</a><a class="post-row" data-post-id="487657" href="posts/487657.html">
-  <span class="row-title">[정보📖] 현지에서 나온 수전형 소식</span>
-</a><a class="post-row" data-post-id="487655" href="posts/487655.html">
-  <span class="row-title">레드불 컨챔 3위 유지</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-80.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-81.html">81</a><a class="page-link" href="page-82.html">82</a><a class="page-link" href="page-83.html">83</a><a class="page-link" href="page-84.html">84</a><a class="page-link" href="page-85.html">85</a><a class="page-link" href="page-86.html">86</a><a class="page-link" href="page-87.html">87</a><a class="page-link" href="page-88.html">88</a><a class="page-link" href="page-89.html">89</a><a class="page-link current" href="page-90.html" aria-current="page">90</a><a class="page-link page-shift" href="page-91.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b0b6798725b20202", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=4cd5c22432c4026d", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

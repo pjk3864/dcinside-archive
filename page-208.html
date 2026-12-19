@@ -16,7 +16,15 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7449개 · 208/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="482530" href="posts/482530.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7453개 · 208/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="482538" href="posts/482538.html">
+  <span class="row-title">다크소울 인정협회 후드려까는 궨트맨..</span>
+</a><a class="post-row" data-post-id="482537" href="posts/482537.html">
+  <span class="row-title">충일여고 탐방(+경비)</span>
+</a><a class="post-row" data-post-id="482535" href="posts/482535.html">
+  <span class="row-title">힘반 시즌3 갈라드리엘 와꾸 충격 근황 ㄷㄷㄷ..gif</span>
+</a><a class="post-row" data-post-id="482533" href="posts/482533.html">
+  <span class="row-title">싱글벙글 주한 헝가리 대사관에서 진행하는 행사</span>
+</a><a class="post-row" data-post-id="482530" href="posts/482530.html">
   <span class="row-title">홈 싱글몰트? 위스키 만들기 (3) - 2차 스트리핑 런</span>
 </a><a class="post-row" data-post-id="482528" href="posts/482528.html">
   <span class="row-title">놀랍다는 99년도 이영애 드라마 패션..jpg</span>
@@ -48,14 +56,6 @@
   <span class="row-title">싱글벙글 르완다가 온 힘을 다해 진행 중인 프로젝트</span>
 </a><a class="post-row" data-post-id="482496" href="posts/482496.html">
   <span class="row-title">재미로 보는 각팀별 전력과 분석</span>
-</a><a class="post-row" data-post-id="482494" href="posts/482494.html">
-  <span class="row-title">동남아가 AI 전쟁 격전지가 된 이유.sbs</span>
-</a><a class="post-row" data-post-id="482492" href="posts/482492.html">
-  <span class="row-title">중국식 온돌침대</span>
-</a><a class="post-row" data-post-id="482488" href="posts/482488.html">
-  <span class="row-title">주한미군이 택시비 12만원 먹튀... 미군은 재판권 포기 요구 뻔뻔</span>
-</a><a class="post-row" data-post-id="482486" href="posts/482486.html">
-  <span class="row-title">싱글벙글 가불기에 걸린 지금 프랑스 상황</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-200.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-201.html">201</a><a class="page-link" href="page-202.html">202</a><a class="page-link" href="page-203.html">203</a><a class="page-link" href="page-204.html">204</a><a class="page-link" href="page-205.html">205</a><a class="page-link" href="page-206.html">206</a><a class="page-link" href="page-207.html">207</a><a class="page-link current" href="page-208.html" aria-current="page">208</a><a class="page-link" href="page-209.html">209</a><a class="page-link" href="page-210.html">210</a><a class="page-link page-shift" href="page-211.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b0b6798725b20202", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=4cd5c22432c4026d", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

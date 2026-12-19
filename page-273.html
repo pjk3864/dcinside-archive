@@ -16,7 +16,15 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7449개 · 273/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="479765" href="posts/479765.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 7453개 · 273/373 페이지 · 마지막 수집 2026-12-19 16:07 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="479773" href="posts/479773.html">
+  <span class="row-title">스카프아재 표독하노</span>
+</a><a class="post-row" data-post-id="479771" href="posts/479771.html">
+  <span class="row-title">수능 포상금 1억 쉽게 뜯는법..jpg</span>
+</a><a class="post-row" data-post-id="479770" href="posts/479770.html">
+  <span class="row-title">볼때마다 화목해서 흐뭇함</span>
+</a><a class="post-row" data-post-id="479767" href="posts/479767.html">
+  <span class="row-title">[단독] 시대인재, 이진우와 계약해지 결정</span>
+</a><a class="post-row" data-post-id="479765" href="posts/479765.html">
   <span class="row-title">혼자 뷔페옴</span>
 </a><a class="post-row" data-post-id="479763" href="posts/479763.html">
   <span class="row-title">새로운 연기 방법 떴다</span>
@@ -48,14 +56,6 @@
   <span class="row-title">필리핀 흙수저부터 금수저 집안 비교</span>
 </a><a class="post-row" data-post-id="479730" href="posts/479730.html">
   <span class="row-title">싱글벙글 오늘자 주식 전문가들 수익률ㄷㄷ</span>
-</a><a class="post-row" data-post-id="479728" href="posts/479728.html">
-  <span class="row-title">[긴급] 박찬우, 미국주식 리딩 ON</span>
-</a><a class="post-row" data-post-id="479726" href="posts/479726.html">
-  <span class="row-title">솔직히 왜 욕먹는지 모르는 짤…GIF</span>
-</a><a class="post-row" data-post-id="479722" href="posts/479722.html">
-  <span class="row-title">속보) 찐따 합격자들 비상...jpg</span>
-</a><a class="post-row" data-post-id="479720" href="posts/479720.html">
-  <span class="row-title">님들 이거 진짜예요?.jpg</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-270.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-271.html">271</a><a class="page-link" href="page-272.html">272</a><a class="page-link current" href="page-273.html" aria-current="page">273</a><a class="page-link" href="page-274.html">274</a><a class="page-link" href="page-275.html">275</a><a class="page-link" href="page-276.html">276</a><a class="page-link" href="page-277.html">277</a><a class="page-link" href="page-278.html">278</a><a class="page-link" href="page-279.html">279</a><a class="page-link" href="page-280.html">280</a><a class="page-link page-shift" href="page-281.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=b0b6798725b20202", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=4cd5c22432c4026d", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });
