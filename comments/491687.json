@@ -1,0 +1,812 @@
+[
+  {
+    "id": "269974308",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 03:41:03",
+    "depth": 0,
+    "body": "가끔가다 나와도 물렁하더라",
+    "body_html": "가끔가다 나와도 물렁하더라",
+    "deleted": false
+  },
+  {
+    "id": "269974309",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 03:41:04",
+    "depth": 0,
+    "body": "저 분들은 평생 비린내를 안고살겟네..",
+    "body_html": "저 분들은 평생 비린내를 안고살겟네..",
+    "deleted": false
+  },
+  {
+    "id": "269974346",
+    "parent_id": "269974309",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:02:18",
+    "depth": 1,
+    "body": "비누로씻으면댐",
+    "body_html": "비누로씻으면댐",
+    "deleted": false
+  },
+  {
+    "id": "269999552",
+    "parent_id": "269974309",
+    "author": "61.75",
+    "published": "12.20 16:18:22",
+    "depth": 1,
+    "body": "향수 뿌리겠지",
+    "body_html": "향수 뿌리겠지",
+    "deleted": false
+  },
+  {
+    "id": "269974310",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 03:41:41",
+    "depth": 0,
+    "body": "여자가 맨손으로만져서 비싼거임?",
+    "body_html": "여자가 맨손으로만져서 비싼거임?",
+    "deleted": false
+  },
+  {
+    "id": "269974316",
+    "parent_id": "269974310",
+    "author": "리틀보이",
+    "published": "12.20 03:47:42",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"김치\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/926bb6635889c78d3c734df9.png\" title=\"김치\">",
+    "deleted": false
+  },
+  {
+    "id": "269974320",
+    "parent_id": "269974310",
+    "author": "ㅇㅇ",
+    "published": "12.20 03:53:48",
+    "depth": 1,
+    "body": "아프리카에도 공장있음 품질좋은거",
+    "body_html": "아프리카에도 공장있음 품질좋은거",
+    "deleted": false
+  },
+  {
+    "id": "269974392",
+    "parent_id": "269974310",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:04:59",
+    "depth": 1,
+    "body": "@리틀보이\n성추행범 사진이 왜 여기에",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@리틀보이</a> 성추행범 사진이 왜 여기에",
+    "deleted": false
+  },
+  {
+    "id": "269974499",
+    "parent_id": "269974310",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:08:19",
+    "depth": 1,
+    "body": "@리틀보이\n손맛을 느껴주겠다",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@리틀보이</a> 손맛을 느껴주겠다",
+    "deleted": false
+  },
+  {
+    "id": "269975755",
+    "parent_id": "269974310",
+    "author": "ㅇㅇ",
+    "published": "12.20 05:23:39",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"1\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b6d4d0f33080240cbcfebf79.jpg\" title=\"1\">",
+    "deleted": false
+  },
+  {
+    "id": "269974311",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 03:45:16",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"2\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/86c169e88af3fe81f548afc6.gif\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "269974312",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 03:46:22",
+    "depth": 0,
+    "body": "존나 씹 비효율적이었노..",
+    "body_html": "존나 씹 비효율적이었노..",
+    "deleted": false
+  },
+  {
+    "id": "269974315",
+    "parent_id": "269974312",
+    "author": "ㅇㅇ",
+    "published": "12.20 03:47:35",
+    "depth": 1,
+    "body": "ㄹㅇ 사람 갈아서 만든거였구나",
+    "body_html": "ㄹㅇ 사람 갈아서 만든거였구나",
+    "deleted": false
+  },
+  {
+    "id": "269974317",
+    "parent_id": "269974312",
+    "author": "념글돌이",
+    "published": "12.20 03:48:07",
+    "depth": 1,
+    "body": "@ㅇㅇ\n참치 갈아서 만든 거 아님?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 참치 갈아서 만든 거 아님?",
+    "deleted": false
+  },
+  {
+    "id": "269974318",
+    "parent_id": "269974312",
+    "author": "ㅇㅇ",
+    "published": "12.20 03:52:19",
+    "depth": 1,
+    "body": "@념글돌이\n그러게 바봉가ㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@념글돌이</a> 그러게 바봉가ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "269974319",
+    "parent_id": "269974312",
+    "author": "ㅇㅇ",
+    "published": "12.20 03:52:32",
+    "depth": 1,
+    "body": "@념글돌이\n안 간다\n참치통조림은 참치 익히고 고대로 뼈바르고 썰어서 담은 거임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@념글돌이</a> 안 간다\n참치통조림은 참치 익히고 고대로 뼈바르고 썰어서 담은 거임",
+    "deleted": false
+  },
+  {
+    "id": "269975762",
+    "parent_id": "269974312",
+    "author": "ㅇㅇ",
+    "published": "12.20 05:23:49",
+    "depth": 1,
+    "body": "@념글돌이",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@념글돌이</a> <video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"4\"><source src=\"../assets/comment-media/2bec54267ebe256962cc10f8.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "269974313",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 03:49:49",
+    "depth": 0,
+    "body": "응 동원참치 말고 사조참치 사먹으면 돼",
+    "body_html": "응 동원참치 말고 사조참치 사먹으면 돼",
+    "deleted": false
+  },
+  {
+    "id": "269974314",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 03:57:38",
+    "depth": 0,
+    "body": "혈압육 먹어보면 진짜 똥내가 나듯이 비림",
+    "body_html": "혈압육 먹어보면 진짜 똥내가 나듯이 비림",
+    "deleted": false
+  },
+  {
+    "id": "269977317",
+    "parent_id": "269974314",
+    "author": "ㅇㅇ",
+    "published": "12.20 06:37:39",
+    "depth": 1,
+    "body": "혈합육 병신아",
+    "body_html": "혈합육 병신아",
+    "deleted": false
+  },
+  {
+    "id": "269974365",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:03:27",
+    "depth": 0,
+    "body": "근데 저 등푸른 생선에만 잇는 저 부위가 몸이 좋은거 아님?",
+    "body_html": "근데 저 등푸른 생선에만 잇는 저 부위가 몸이 좋은거 아님?",
+    "deleted": false
+  },
+  {
+    "id": "269974366",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:03:28",
+    "depth": 0,
+    "body": "참치랑 고등어랑은 다른가? 노르웨이 고등어 공장 보니까 그냥 ai로 뼈 다 발라버리던데 존나 비교되네",
+    "body_html": "참치랑 고등어랑은 다른가? 노르웨이 고등어 공장 보니까 그냥 ai로 뼈 다 발라버리던데 존나 비교되네",
+    "deleted": false
+  },
+  {
+    "id": "269976381",
+    "parent_id": "269974366",
+    "author": "ㅇㅇ",
+    "published": "12.20 05:51:21",
+    "depth": 1,
+    "body": "다르지",
+    "body_html": "다르지",
+    "deleted": false
+  },
+  {
+    "id": "269974369",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:03:33",
+    "depth": 0,
+    "body": "참치 이 미친새끼들 잔가시 개많네",
+    "body_html": "참치 이 미친새끼들 잔가시 개많네",
+    "deleted": false
+  },
+  {
+    "id": "269974378",
+    "parent_id": "",
+    "author": "ㅇㅇㅇ",
+    "published": "12.20 04:03:56",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"51\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/22f008f7466f0347b5246cf8.png\" title=\"51\">",
+    "deleted": false
+  },
+  {
+    "id": "269974385",
+    "parent_id": "",
+    "author": "폴신짱짱맨",
+    "published": "12.20 04:04:30",
+    "depth": 0,
+    "body": "솔직히 그래서 안먹음 ㄹㅇ;;",
+    "body_html": "솔직히 그래서 안먹음 ㄹㅇ;;",
+    "deleted": false
+  },
+  {
+    "id": "269974391",
+    "parent_id": "269974385",
+    "author": "폴신짱짱맨",
+    "published": "12.20 04:04:55",
+    "depth": 1,
+    "body": "비싸고 솔까 맛도 없음 ㄹㅇ;;\n\n저 참치캔 사다먹을 바에\n\n차라리 \n돼지고기 반근 사다가 먹음 ㄹㅇ;;",
+    "body_html": "비싸고 솔까 맛도 없음 ㄹㅇ;;\n\n저 참치캔 사다먹을 바에\n\n차라리 \n돼지고기 반근 사다가 먹음 ㄹㅇ;;",
+    "deleted": false
+  },
+  {
+    "id": "269974404",
+    "parent_id": "",
+    "author": "판갤러",
+    "published": "12.20 04:05:54",
+    "depth": 0,
+    "body": "짭짜름한사람손맛도느껴짐?",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">짭짜름한사람손맛도느껴짐?</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "269974481",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:06:57",
+    "depth": 0,
+    "body": "짬지",
+    "body_html": "짬지",
+    "deleted": false
+  },
+  {
+    "id": "269974491",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:07:51",
+    "depth": 0,
+    "body": "세네갈같은데선 꿈의 직장이라던데",
+    "body_html": "세네갈같은데선 꿈의 직장이라던데",
+    "deleted": false
+  },
+  {
+    "id": "269974494",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:07:54",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"읭3\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/8db9199c9ae7ae3867b26197.png\" title=\"읭3\">",
+    "deleted": false
+  },
+  {
+    "id": "269974527",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:09:51",
+    "depth": 0,
+    "body": "손떼 오지게 들어가겠네 ㅅㅂ",
+    "body_html": "손떼 오지게 들어가겠네 ㅅㅂ",
+    "deleted": false
+  },
+  {
+    "id": "269974565",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:12:19",
+    "depth": 0,
+    "body": "연어는 전공정이 기계자동화던데 무섭더라",
+    "body_html": "연어는 전공정이 기계자동화던데 무섭더라",
+    "deleted": false
+  },
+  {
+    "id": "269974583",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:13:47",
+    "depth": 0,
+    "body": "아이고 저거하면서 가시 오지게 찔릴거같은데 고생들 많으시구나",
+    "body_html": "아이고 저거하면서 가시 오지게 찔릴거같은데 고생들 많으시구나",
+    "deleted": false
+  },
+  {
+    "id": "269974600",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:14:56",
+    "depth": 0,
+    "body": "저게 자동화가 안된다고?",
+    "body_html": "저게 자동화가 안된다고?",
+    "deleted": false
+  },
+  {
+    "id": "269974725",
+    "parent_id": "269974600",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:23:12",
+    "depth": 1,
+    "body": "이게 현실이야 ai 자동화 외치지만 현장에서 되는건 하나도 없음\n\n게임업계도 ai 적극 도입할려고 했는데.. 자기가 원하는 수준 자체가 인니온다고 함\n\n파판회사(스퀘어)에서도 ai로 찍어낼려고 했는데 실망스럽다고 말함",
+    "body_html": "이게 현실이야 ai 자동화 외치지만 현장에서 되는건 하나도 없음\n\n게임업계도 ai 적극 도입할려고 했는데.. 자기가 원하는 수준 자체가 인니온다고 함\n\n파판회사(스퀘어)에서도 ai로 찍어낼려고 했는데 실망스럽다고 말함",
+    "deleted": false
+  },
+  {
+    "id": "269974727",
+    "parent_id": "269974600",
+    "author": "파치카",
+    "published": "12.20 04:23:20",
+    "depth": 1,
+    "body": "잔뼈 골라내기가 힘들듯",
+    "body_html": "잔뼈 골라내기가 힘들듯",
+    "deleted": false
+  },
+  {
+    "id": "269974736",
+    "parent_id": "269974600",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:24:17",
+    "depth": 1,
+    "body": "모든 게임회사들의 꿈은 ai로 매년 시리즈 타이틀을 찍어내는거야. 하지만 불가능하지",
+    "body_html": "모든 게임회사들의 꿈은 ai로 매년 시리즈 타이틀을 찍어내는거야. 하지만 불가능하지",
+    "deleted": false
+  },
+  {
+    "id": "269974884",
+    "parent_id": "269974600",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:34:47",
+    "depth": 1,
+    "body": "고등어는 어지간해서 다 ai로 뼈 제거 된지도 오래 됏다\n그냥 참다랑어가 좀 좆같을 뿐임 시간이 해결해 주겠지",
+    "body_html": "고등어는 어지간해서 다 ai로 뼈 제거 된지도 오래 됏다\n그냥 참다랑어가 좀 좆같을 뿐임 시간이 해결해 주겠지",
+    "deleted": false
+  },
+  {
+    "id": "269979741",
+    "parent_id": "269974600",
+    "author": "ㅇㅇ",
+    "published": "12.20 08:27:47",
+    "depth": 1,
+    "body": "되는데 수율낭비가 심함",
+    "body_html": "되는데 수율낭비가 심함",
+    "deleted": false
+  },
+  {
+    "id": "269974714",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:22:11",
+    "depth": 0,
+    "body": "저거 갖고 위생 타령하는 놈들은 지 애미부터 죽여야 됨 ㅇㅇ",
+    "body_html": "저거 갖고 위생 타령하는 놈들은 지 애미부터 죽여야 됨 ㅇㅇ",
+    "deleted": false
+  },
+  {
+    "id": "269974743",
+    "parent_id": "",
+    "author": "파치카",
+    "published": "12.20 04:24:42",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"슬픔\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/1f6ba008d33f4c6678787822.png\" title=\"슬픔\">",
+    "deleted": false
+  },
+  {
+    "id": "269974756",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:25:30",
+    "depth": 0,
+    "body": "선택권을 주면 안되냐? 뼈있는참치 출시해서 존나 싸게 내주면 안되냐?",
+    "body_html": "선택권을 주면 안되냐? 뼈있는참치 출시해서 존나 싸게 내주면 안되냐?",
+    "deleted": false
+  },
+  {
+    "id": "269975597",
+    "parent_id": "269974756",
+    "author": "ㅇㅇ",
+    "published": "12.20 05:15:05",
+    "depth": 1,
+    "body": "ㄴ 유통비 때문에 생각만큼 가격 싸게 안됨. 잘해봐야 10~20% 저렴해질듯",
+    "body_html": "ㄴ 유통비 때문에 생각만큼 가격 싸게 안됨. 잘해봐야 10~20% 저렴해질듯",
+    "deleted": false
+  },
+  {
+    "id": "269974792",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:27:53",
+    "depth": 0,
+    "body": "중국에 뼈없는 붕어 인가 개발했더만 참치도 좀 해주지",
+    "body_html": "중국에 뼈없는 붕어 인가 개발했더만 참치도 좀 해주지",
+    "deleted": false
+  },
+  {
+    "id": "269974873",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:34:02",
+    "depth": 0,
+    "body": "손맛",
+    "body_html": "손맛",
+    "deleted": false
+  },
+  {
+    "id": "269974876",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:34:15",
+    "depth": 0,
+    "body": "손맛이 들어가서 맛있는거였구만.",
+    "body_html": "손맛이 들어가서 맛있는거였구만.",
+    "deleted": false
+  },
+  {
+    "id": "269974896",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:35:43",
+    "depth": 0,
+    "body": "난 고등어 혈압육 좋아하는데…",
+    "body_html": "난 고등어 혈압육 좋아하는데…",
+    "deleted": false
+  },
+  {
+    "id": "269981574",
+    "parent_id": "269974896",
+    "author": "ㅇㅇ",
+    "published": "12.20 09:29:59",
+    "depth": 1,
+    "body": "그거는 지방이라 맛있는데 저건 진짜 그냥 순수 핏물섞인 살코기임",
+    "body_html": "그거는 지방이라 맛있는데 저건 진짜 그냥 순수 핏물섞인 살코기임",
+    "deleted": false
+  },
+  {
+    "id": "269974963",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:37:36",
+    "depth": 0,
+    "body": "근데어차피 꽁치통조림마냥 통조림되면 가시있어도 쳐먹을수있는거아님?",
+    "body_html": "근데어차피 꽁치통조림마냥 통조림되면 가시있어도 쳐먹을수있는거아님?",
+    "deleted": false
+  },
+  {
+    "id": "269975125",
+    "parent_id": "",
+    "author": "유부",
+    "published": "12.20 04:49:19",
+    "depth": 0,
+    "body": "연어나 고등어는 하던데 참치는 아직도 무리인가 싶음",
+    "body_html": "연어나 고등어는 하던데 참치는 아직도 무리인가 싶음",
+    "deleted": false
+  },
+  {
+    "id": "269975153",
+    "parent_id": "",
+    "author": "찢",
+    "published": "12.20 04:50:28",
+    "depth": 0,
+    "body": "이거 ai가 못한다는 새끼들은 아직도 ai가 어디까지 온지 모르나보네\n\n걍 당장 하려면 할 수 있는 수준인데  - dc App",
+    "body_html": "이거 ai가 못한다는 새끼들은 아직도 ai가 어디까지 온지 모르나보네\n\n걍 당장 하려면 할 수 있는 수준인데  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269975186",
+    "parent_id": "269975153",
+    "author": "ㅇㅇ",
+    "published": "12.20 04:54:03",
+    "depth": 1,
+    "body": "그렇게 ai시키는 것보다 사람 고용하는게 훨씬 싸거니와 ai로 연구하기도 바쁜데 왜 쓸데없이 시간낭비를 하겠음",
+    "body_html": "그렇게 ai시키는 것보다 사람 고용하는게 훨씬 싸거니와 ai로 연구하기도 바쁜데 왜 쓸데없이 시간낭비를 하겠음",
+    "deleted": false
+  },
+  {
+    "id": "269975284",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.20 04:58:43",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"39\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/472c71fe24c13880a57da83c.png\" title=\"39\">",
+    "deleted": false
+  },
+  {
+    "id": "269975556",
+    "parent_id": "",
+    "author": "ㄹㄹ",
+    "published": "12.20 05:12:08",
+    "depth": 0,
+    "body": "팩트 : 숫센은 절대로 암센 보빨을 포기못한다",
+    "body_html": "팩트 : 숫센은 절대로 암센 보빨을 포기못한다",
+    "deleted": false
+  },
+  {
+    "id": "269975732",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 05:22:14",
+    "depth": 0,
+    "body": "수동이였어? ㄷㄷ",
+    "body_html": "수동이였어? ㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "269975756",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 05:23:41",
+    "depth": 0,
+    "body": "사람 손 세균 다 먹는거네",
+    "body_html": "사람 손 세균 다 먹는거네",
+    "deleted": false
+  },
+  {
+    "id": "269981509",
+    "parent_id": "269975756",
+    "author": "ㅇㅇ",
+    "published": "12.20 09:27:56",
+    "depth": 1,
+    "body": "식당도 손으로 요리하는데",
+    "body_html": "식당도 손으로 요리하는데",
+    "deleted": false
+  },
+  {
+    "id": "269975757",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 05:23:45",
+    "depth": 0,
+    "body": "아니 칼질을 왜 자기 손쪽으로 하냐 졸라 위험하게 하노",
+    "body_html": "아니 칼질을 왜 자기 손쪽으로 하냐 졸라 위험하게 하노",
+    "deleted": false
+  },
+  {
+    "id": "269976031",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 05:35:01",
+    "depth": 0,
+    "body": "비싼이유가 인건비 때문이였네 최저임금 삭감 해야겠지?",
+    "body_html": "비싼이유가 인건비 때문이였네 최저임금 삭감 해야겠지?",
+    "deleted": false
+  },
+  {
+    "id": "269976087",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 05:36:57",
+    "depth": 0,
+    "body": "옛날엔 참치 김치찌개 끓이면 참치살 씹는 맛이 있었는데\n지금은 한 캔 다 넣어도 전부 참치 가루임",
+    "body_html": "옛날엔 참치 김치찌개 끓이면 참치살 씹는 맛이 있었는데\n지금은 한 캔 다 넣어도 전부 참치 가루임",
+    "deleted": false
+  },
+  {
+    "id": "269999588",
+    "parent_id": "269976087",
+    "author": "61.75",
+    "published": "12.20 16:19:14",
+    "depth": 1,
+    "body": "기술 좋아졌다",
+    "body_html": "기술 좋아졌다",
+    "deleted": false
+  },
+  {
+    "id": "269976618",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 06:05:26",
+    "depth": 0,
+    "body": "예전에 생선뼈 고압으로 분쇄시키는 기술로 뼈 제거없이 통째로 먹는거 본거같은데",
+    "body_html": "예전에 생선뼈 고압으로 분쇄시키는 기술로 뼈 제거없이 통째로 먹는거 본거같은데",
+    "deleted": false
+  },
+  {
+    "id": "269976702",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 06:10:10",
+    "depth": 0,
+    "body": "저개 다 수작업이라고 ㄷ  - dc App",
+    "body_html": "저개 다 수작업이라고 ㄷ  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "269978017",
+    "parent_id": "",
+    "author": "존나",
+    "published": "12.20 07:13:15",
+    "depth": 0,
+    "body": "로봇팔에 ai 나와도 참치는 비싸겠지?",
+    "body_html": "로봇팔에 ai 나와도 참치는 비싸겠지?",
+    "deleted": false
+  },
+  {
+    "id": "269978250",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 07:24:54",
+    "depth": 0,
+    "body": "ai를 우습게 보지마라\n곧 저런 작업도 사람보다 더 잘하게 된다",
+    "body_html": "ai를 우습게 보지마라\n곧 저런 작업도 사람보다 더 잘하게 된다",
+    "deleted": false
+  },
+  {
+    "id": "269978404",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 07:32:30",
+    "depth": 0,
+    "body": "참치캔 비싼거 아닌데",
+    "body_html": "참치캔 비싼거 아닌데",
+    "deleted": false
+  },
+  {
+    "id": "269978570",
+    "parent_id": "",
+    "author": "중갤러",
+    "published": "12.20 07:40:13",
+    "depth": 0,
+    "body": "저사람들 손에서 참치비린내 ㅈ되겟노",
+    "body_html": "저사람들 손에서 참치비린내 ㅈ되겟노",
+    "deleted": false
+  },
+  {
+    "id": "269978999",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 07:56:19",
+    "depth": 0,
+    "body": "참치가 맛있던게 손맛이었노",
+    "body_html": "참치가 맛있던게 손맛이었노",
+    "deleted": false
+  },
+  {
+    "id": "269979169",
+    "parent_id": "",
+    "author": "주소킹평생주소",
+    "published": "12.20 08:04:50",
+    "depth": 0,
+    "body": "사이트 찾기 무료영화 드라마 예능 성인 화보 웹툰 스포츠중계 사이트링크 >> 주소킹평생주소.com",
+    "body_html": "사이트 찾기 무료영화 드라마 예능 성인 화보 웹툰 스포츠중계 사이트링크 &gt;&gt; 주소킹평생주소.com",
+    "deleted": false
+  },
+  {
+    "id": "269979305",
+    "parent_id": "",
+    "author": "린잘알",
+    "published": "12.20 08:10:12",
+    "depth": 0,
+    "body": "생연어 1kg 좀 싼데서 샀더만\n손질 개좆같이 했는지 혈압육 섞여서 나와서 개씨발 존나 비리더라\n그 후로 무조건 브랜드있는곳에서만 삼 가격 더 주고",
+    "body_html": "생연어 1kg 좀 싼데서 샀더만\n손질 개좆같이 했는지 혈압육 섞여서 나와서 개씨발 존나 비리더라\n그 후로 무조건 브랜드있는곳에서만 삼 가격 더 주고",
+    "deleted": false
+  },
+  {
+    "id": "269979776",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 08:30:01",
+    "depth": 0,
+    "body": "어차피 맛없어서 안묵어",
+    "body_html": "어차피 맛없어서 안묵어",
+    "deleted": false
+  },
+  {
+    "id": "269981401",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 09:24:36",
+    "depth": 0,
+    "body": "그냥 뼈를 익혀서 부드럽게 만들면 안되나 고등어는 그렇게해서 팔자나",
+    "body_html": "그냥 뼈를 익혀서 부드럽게 만들면 안되나 고등어는 그렇게해서 팔자나",
+    "deleted": false
+  },
+  {
+    "id": "269981639",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 09:31:49",
+    "depth": 0,
+    "body": "오늘부터 안먹으련다",
+    "body_html": "오늘부터 안먹으련다",
+    "deleted": false
+  },
+  {
+    "id": "269981902",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 09:41:01",
+    "depth": 0,
+    "body": "캔에서 뼈나오면 어캄?",
+    "body_html": "캔에서 뼈나오면 어캄?",
+    "deleted": false
+  },
+  {
+    "id": "269981955",
+    "parent_id": "",
+    "author": "방화광_앤티",
+    "published": "12.20 09:41:56",
+    "depth": 0,
+    "body": "보니까 이제는 AI로 빼는곳도 있던데 아직은 수작업하는곳이 많긴하겠지",
+    "body_html": "보니까 이제는 AI로 빼는곳도 있던데 아직은 수작업하는곳이 많긴하겠지",
+    "deleted": false
+  },
+  {
+    "id": "269981990",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 09:43:17",
+    "depth": 0,
+    "body": "고생하시는 노동자분들 편하라고 오늘부터 참치 안먹음",
+    "body_html": "고생하시는 노동자분들 편하라고 오늘부터 참치 안먹음",
+    "deleted": false
+  },
+  {
+    "id": "269985324",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 11:12:35",
+    "depth": 0,
+    "body": "묵혀진 엔 @ A V ER  카@페 @삼.  카카@오      c@af@eb@uy    @빼   고  상담 주쇼",
+    "body_html": "묵혀진 엔 @ A V ER  카@페 @삼.  카카@오      c@af@eb@uy    @빼   고  상담 주쇼",
+    "deleted": false
+  },
+  {
+    "id": "269992656",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 13:56:15",
+    "depth": 0,
+    "body": "묵혀진 엔 ！ A V ER  카！페 ！삼.  카카！오      c！af！eb！uy    ！빼   고  상담 주쇼",
+    "body_html": "묵혀진 엔 ！ A V ER  카！페 ！삼.  카카！오      c！af！eb！uy    ！빼   고  상담 주쇼",
+    "deleted": false
+  },
+  {
+    "id": "269998557",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 16:00:23",
+    "depth": 0,
+    "body": "수작업이었노 ㄷㄷ",
+    "body_html": "수작업이었노 ㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "270003207",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:32:30",
+    "depth": 0,
+    "body": "내이#버#캎#페 # 전부삼. 카#똑 #    c a #f e  bu y  #빼시고 문# 의#",
+    "body_html": "내이#버#캎#페 # 전부삼. 카#똑 #    c a #f e  bu y  #빼시고 문# 의#",
+    "deleted": false
+  }
+]
