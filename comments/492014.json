@@ -1,0 +1,972 @@
+[
+  {
+    "id": "270001751",
+    "parent_id": "",
+    "author": "ㅇㅇ1",
+    "published": "12.20 15:06:42",
+    "depth": 0,
+    "body": "범죄자들 싱글벙글쇼...",
+    "body_html": "범죄자들 싱글벙글쇼...",
+    "deleted": false
+  },
+  {
+    "id": "270001752",
+    "parent_id": "",
+    "author": "ㅇㅇ2",
+    "published": "12.20 15:07:06",
+    "depth": 0,
+    "body": "검은봉고차 좆나 무서운데 이새끼들 좆될라고",
+    "body_html": "검은봉고차 좆나 무서운데 이새끼들 좆될라고",
+    "deleted": false
+  },
+  {
+    "id": "270001761",
+    "parent_id": "270001752",
+    "author": "정연신",
+    "published": "12.20 15:24:21",
+    "depth": 1,
+    "body": "이게먼뜻임?!",
+    "body_html": "이게먼뜻임?!",
+    "deleted": false
+  },
+  {
+    "id": "270001763",
+    "parent_id": "270001752",
+    "author": "리츠리",
+    "published": "12.20 15:53:49",
+    "depth": 1,
+    "body": "@정연신\n기지국 통신은 잘못건들면 좆된다는뜻임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@정연신</a> 기지국 통신은 잘못건들면 좆된다는뜻임",
+    "deleted": false
+  },
+  {
+    "id": "270001999",
+    "parent_id": "270001752",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:06:34",
+    "depth": 1,
+    "body": "스타렉스 끌고올듯 ㄷㄷ",
+    "body_html": "스타렉스 끌고올듯 ㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "270002133",
+    "parent_id": "270001752",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:09:42",
+    "depth": 1,
+    "body": "@ㅇㅇ\n요즘은 스타리아 나와서 검정색 스타리아 옴",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 요즘은 스타리아 나와서 검정색 스타리아 옴",
+    "deleted": false
+  },
+  {
+    "id": "270003222",
+    "parent_id": "270001752",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:32:54",
+    "depth": 1,
+    "body": "@ㅇㅇ\n따흐흣..아쎄이..!",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 따흐흣..아쎄이..!",
+    "deleted": false
+  },
+  {
+    "id": "270001753",
+    "parent_id": "",
+    "author": "브라우니초코",
+    "published": "12.20 15:11:16",
+    "depth": 0,
+    "body": "수상할 정도로 어두컴컴한 오도봉고들..",
+    "body_html": "수상할 정도로 어두컴컴한 오도봉고들..",
+    "deleted": false
+  },
+  {
+    "id": "270002454",
+    "parent_id": "270001753",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:16:41",
+    "depth": 1,
+    "body": "오도봉고는 빨간색이나 검은색이나 위험한건 마찬가지인듯 ㅋㅋㅋ",
+    "body_html": "오도봉고는 빨간색이나 검은색이나 위험한건 마찬가지인듯 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270001754",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 15:22:55",
+    "depth": 0,
+    "body": "대해적의 시대",
+    "body_html": "대해적의 시대",
+    "deleted": false
+  },
+  {
+    "id": "270001755",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 15:23:29",
+    "depth": 0,
+    "body": "근들갑",
+    "body_html": "근들갑",
+    "deleted": false
+  },
+  {
+    "id": "270001756",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 15:37:48",
+    "depth": 0,
+    "body": "지금도 모뎀에뮬레이터 한두개가 아닌데 근들갑 뭐냐 칩쓰는건 이유가 있어서그럼",
+    "body_html": "지금도 모뎀에뮬레이터 한두개가 아닌데 근들갑 뭐냐 칩쓰는건 이유가 있어서그럼",
+    "deleted": false
+  },
+  {
+    "id": "270001757",
+    "parent_id": "",
+    "author": "xKiD",
+    "published": "12.20 15:40:25",
+    "depth": 0,
+    "body": "이건 원래 있던 기술을 응용한거 뿐임...\n지금 보안 털리는게 더 위급해",
+    "body_html": "이건 원래 있던 기술을 응용한거 뿐임...\n지금 보안 털리는게 더 위급해",
+    "deleted": false
+  },
+  {
+    "id": "270001762",
+    "parent_id": "270001757",
+    "author": "ailover",
+    "published": "12.20 15:50:36",
+    "depth": 1,
+    "body": "그치. 기술에 대한 접근성이 좋아진거지. 원래 거의 다 있던거.",
+    "body_html": "그치. 기술에 대한 접근성이 좋아진거지. 원래 거의 다 있던거.",
+    "deleted": false
+  },
+  {
+    "id": "270001758",
+    "parent_id": "",
+    "author": "NM",
+    "published": "12.20 15:45:58",
+    "depth": 0,
+    "body": "주파수는 건들면 진짜 위험함\n그냥 여기로 와서 나를 잡아가세요!!!!! 하고 기관에다가 좌표쏘는 꼴  - dc App",
+    "body_html": "주파수는 건들면 진짜 위험함\n그냥 여기로 와서 나를 잡아가세요!!!!! 하고 기관에다가 좌표쏘는 꼴  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270001764",
+    "parent_id": "270001758",
+    "author": "ㅇㅇ",
+    "published": "12.20 16:59:59",
+    "depth": 1,
+    "body": "뭔말임 범죄계수 몇이길래",
+    "body_html": "뭔말임 범죄계수 몇이길래",
+    "deleted": false
+  },
+  {
+    "id": "270001991",
+    "parent_id": "270001758",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:06:23",
+    "depth": 1,
+    "body": "@ㅇㅇ\n전파쏘는 순간 위치 특정되서 바로 경찰 뜨고 난리날 거임 \n장난으로도 하지 마셈",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 전파쏘는 순간 위치 특정되서 바로 경찰 뜨고 난리날 거임 \n장난으로도 하지 마셈",
+    "deleted": false
+  },
+  {
+    "id": "270002446",
+    "parent_id": "270001758",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:16:28",
+    "depth": 1,
+    "body": "한국은 북한과 휴전중이라 전파관련된 법이 다른나라보다 빡세다. ㄹㅇ로 국정원 조사받는일 생김",
+    "body_html": "한국은 북한과 휴전중이라 전파관련된 법이 다른나라보다 빡세다. ㄹㅇ로 국정원 조사받는일 생김",
+    "deleted": false
+  },
+  {
+    "id": "270002518",
+    "parent_id": "270001758",
+    "author": "아잉마르",
+    "published": "12.20 17:18:40",
+    "depth": 1,
+    "body": "@ㅇㅇ(121.136)\n에바싸고있네 ㅋㅋ 작년에 짱깨들이 즈그나라에서 밀수입한 기기들로 봉고차에 불법기지국 세워서 다 털어먹고 댕기는 동안 손도못대고 털렸구만 이놈 ㅇㅈㄹ ㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(121.136)</a> 에바싸고있네 ㅋㅋ 작년에 짱깨들이 즈그나라에서 밀수입한 기기들로 봉고차에 불법기지국 세워서 다 털어먹고 댕기는 동안 손도못대고 털렸구만 이놈 ㅇㅈㄹ ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270002786",
+    "parent_id": "270001758",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:24:53",
+    "depth": 1,
+    "body": "@아잉마르\n더 심해졌겠네 그럼",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@아잉마르</a> 더 심해졌겠네 그럼",
+    "deleted": false
+  },
+  {
+    "id": "270003454",
+    "parent_id": "270001758",
+    "author": "퀸쥴리",
+    "published": "12.20 17:38:54",
+    "depth": 1,
+    "body": "@아잉마르\n그거 중국이라 봐준거 아닐까...쎼쎄",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@아잉마르</a> 그거 중국이라 봐준거 아닐까...쎼쎄",
+    "deleted": false
+  },
+  {
+    "id": "270004555",
+    "parent_id": "270001758",
+    "author": "ㅇㅇ",
+    "published": "12.20 18:01:52",
+    "depth": 1,
+    "body": "@아잉마르\n그래서 움직이는 승합차 안에서 쓰거나 섬에서만 썼잖음 그냥 집에서 고추벅벅긁던 야붕이가 쓰면 순식간에 특정되지ㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@아잉마르</a> 그래서 움직이는 승합차 안에서 쓰거나 섬에서만 썼잖음 그냥 집에서 고추벅벅긁던 야붕이가 쓰면 순식간에 특정되지ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270001759",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 15:54:10",
+    "depth": 0,
+    "body": "바부",
+    "body_html": "바부",
+    "deleted": false
+  },
+  {
+    "id": "270001760",
+    "parent_id": "",
+    "author": "ㅇㅇ3",
+    "published": "12.20 16:46:47",
+    "depth": 0,
+    "body": "이거 좆도의미없음 그리고 진짜 외국인범죄자가 작정하고 들어와서 분탕치는 수준 아닌이상 순식간에 특정가능함",
+    "body_html": "이거 좆도의미없음 그리고 진짜 외국인범죄자가 작정하고 들어와서 분탕치는 수준 아닌이상 순식간에 특정가능함",
+    "deleted": false
+  },
+  {
+    "id": "270001801",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:01:59",
+    "depth": 0,
+    "body": "어우 특슬람씹새끼들 좆들갑떠는거봐",
+    "body_html": "어우 특슬람씹새끼들 좆들갑떠는거봐",
+    "deleted": false
+  },
+  {
+    "id": "270001811",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:02:23",
+    "depth": 0,
+    "body": "서비스는 이용하고싶고 돈은 내기싫고 그러면 운영은 뭐 조상님이 돈내줌?",
+    "body_html": "서비스는 이용하고싶고 돈은 내기싫고 그러면 운영은 뭐 조상님이 돈내줌?",
+    "deleted": false
+  },
+  {
+    "id": "270001825",
+    "parent_id": "270001811",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:02:38",
+    "depth": 1,
+    "body": "수급자들 많노 ㄹㅇ ㅋㅋ",
+    "body_html": "수급자들 많노 ㄹㅇ ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270001835",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:02:49",
+    "depth": 0,
+    "body": "요즘 유심쓰는 병신도 있나? 이심으로 갈아탄지 오래인데 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "요즘 유심쓰는 병신도 있나? 이심으로 갈아탄지 오래인데 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270001840",
+    "parent_id": "270001835",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:02:56",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"ㅋㅋ\"><source src=\"../assets/comment-media/3626c2059f6c456f29a107ac.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270001851",
+    "parent_id": "270001835",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:03:08",
+    "depth": 1,
+    "body": "이심은 샌드박스라 저딴거 안 통함 ㅋㅋㅋㅋ",
+    "body_html": "이심은 샌드박스라 저딴거 안 통함 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270002365",
+    "parent_id": "270001835",
+    "author": "호동생",
+    "published": "12.20 17:15:11",
+    "depth": 1,
+    "body": "버카찍을라면써야제,,",
+    "body_html": "버카찍을라면써야제,,",
+    "deleted": false
+  },
+  {
+    "id": "270001847",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:03:05",
+    "depth": 0,
+    "body": "이거 그거 갸라도스 파괴광선 에피소드에 나오는건데",
+    "body_html": "이거 그거 갸라도스 파괴광선 에피소드에 나오는건데",
+    "deleted": false
+  },
+  {
+    "id": "270001860",
+    "parent_id": "270001847",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:03:24",
+    "depth": 1,
+    "body": "꼬마돌 진화해서 롱스톤되는거",
+    "body_html": "꼬마돌 진화해서 롱스톤되는거",
+    "deleted": false
+  },
+  {
+    "id": "270001897",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:04:25",
+    "depth": 0,
+    "body": "KT랑 SK랑 LG가 가만히 있을 것 같음? ㅋ",
+    "body_html": "KT랑 SK랑 LG가 가만히 있을 것 같음? ㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270001911",
+    "parent_id": "270001897",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:04:47",
+    "depth": 1,
+    "body": "찾아서 잘 조짐 신호 위치는 그냥 잡힌다 ㅋㅋㅋㅋ 니가 있는 위치여",
+    "body_html": "찾아서 잘 조짐 신호 위치는 그냥 잡힌다 ㅋㅋㅋㅋ 니가 있는 위치여",
+    "deleted": false
+  },
+  {
+    "id": "270001957",
+    "parent_id": "270001897",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:05:58",
+    "depth": 1,
+    "body": "그래서 걔네가 어쩔건데 이미 개같이 다 털린 새끼들인데",
+    "body_html": "그래서 걔네가 어쩔건데 이미 개같이 다 털린 새끼들인데",
+    "deleted": false
+  },
+  {
+    "id": "270002137",
+    "parent_id": "270001897",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:09:49",
+    "depth": 1,
+    "body": "@ㅇㅇ(121.135)\n개같이 터는 새끼들은 좆고수라 그렇고 저런거 하는 좆밥새끼들은 걍 털지",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(121.135)</a> 개같이 터는 새끼들은 좆고수라 그렇고 저런거 하는 좆밥새끼들은 걍 털지",
+    "deleted": false
+  },
+  {
+    "id": "270002144",
+    "parent_id": "270001897",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:10:04",
+    "depth": 1,
+    "body": "ㅋㅋㅋㅋ 털리는 것도 모르던 병신들인데 뭔 빠가냐?",
+    "body_html": "ㅋㅋㅋㅋ 털리는 것도 모르던 병신들인데 뭔 빠가냐?",
+    "deleted": false
+  },
+  {
+    "id": "270002246",
+    "parent_id": "270001897",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:11:55",
+    "depth": 1,
+    "body": "kt 펨토셀 사건도 얘네 소형 기지국 관리도 안해서 털린 어이없는 사건임 게다가 저거 짱깨가 한건데 저런거 할 얘들은 애초에 외국놈같은 뒤 없는 새끼들일것임",
+    "body_html": "kt 펨토셀 사건도 얘네 소형 기지국 관리도 안해서 털린 어이없는 사건임 게다가 저거 짱깨가 한건데 저런거 할 얘들은 애초에 외국놈같은 뒤 없는 새끼들일것임",
+    "deleted": false
+  },
+  {
+    "id": "270001899",
+    "parent_id": "",
+    "author": "말랑보추",
+    "published": "12.20 17:04:26",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"6\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/f8c635c6ea3d15d05040ac99.png\" title=\"6\">",
+    "deleted": false
+  },
+  {
+    "id": "270001927",
+    "parent_id": "270001899",
+    "author": "かなたん",
+    "published": "12.20 17:05:12",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"2\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/83a3ea389c2526316e9522a5.png\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "270002380",
+    "parent_id": "270001899",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:15:34",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"2(5)\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/fc53a289229b411b997f7237.png\" title=\"2(5)\">",
+    "deleted": false
+  },
+  {
+    "id": "270002511",
+    "parent_id": "270001899",
+    "author": "2456778",
+    "published": "12.20 17:18:30",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"3\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/5a2bbb8ada064ce0330c2629.png\" title=\"3\">",
+    "deleted": false
+  },
+  {
+    "id": "270001918",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:04:55",
+    "depth": 0,
+    "body": "잘모르는 새끼들이나 근들갑이지 할려면 해봐라 ㅋㅋ 우리나라가 전파관련해서 만만한 곳이 절대 아니란다",
+    "body_html": "잘모르는 새끼들이나 근들갑이지 할려면 해봐라 ㅋㅋ 우리나라가 전파관련해서 만만한 곳이 절대 아니란다",
+    "deleted": false
+  },
+  {
+    "id": "270001923",
+    "parent_id": "",
+    "author": "かなたん",
+    "published": "12.20 17:05:06",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"69\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/1ad79f91b7ecc6b4fc4801fb.png\" title=\"69\">",
+    "deleted": false
+  },
+  {
+    "id": "270002022",
+    "parent_id": "270001923",
+    "author": "말랑보추",
+    "published": "12.20 17:06:58",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"31\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b626fbe21dcbd71083fbf3e0.png\" title=\"31\">",
+    "deleted": false
+  },
+  {
+    "id": "270002385",
+    "parent_id": "270001923",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:15:46",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"2(4)\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/c10cffe7ad7a2280eb8ae9a9.png\" title=\"2(4)\">",
+    "deleted": false
+  },
+  {
+    "id": "270002519",
+    "parent_id": "270001923",
+    "author": "2456778",
+    "published": "12.20 17:18:40",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"12\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/3c278a609240cfc2d2d9a9ca.png\" title=\"12\">",
+    "deleted": false
+  },
+  {
+    "id": "270001940",
+    "parent_id": "",
+    "author": "타이밍뒷통수한방",
+    "published": "12.20 17:05:36",
+    "depth": 0,
+    "body": "국회의원 월급 450만원 인상됨 ㅋㅋㅋ작년에 이어 또 연봉 상승 ㅋㅋㅋ국회의원 숫자도 더늘릴려함 ㅋㅋㅋ",
+    "body_html": "국회의원 월급 450만원 인상됨 ㅋㅋㅋ작년에 이어 또 연봉 상승 ㅋㅋㅋ국회의원 숫자도 더늘릴려함 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270002039",
+    "parent_id": "270001940",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:07:16",
+    "depth": 1,
+    "body": "뭔 월급이 450 인상....\n얜 월급 연봉 구분을 못하나",
+    "body_html": "뭔 월급이 450 인상....\n얜 월급 연봉 구분을 못하나",
+    "deleted": false
+  },
+  {
+    "id": "270001950",
+    "parent_id": "",
+    "author": "2456778",
+    "published": "12.20 17:05:53",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"3\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/e0bda04063153dbb4c4b980e.png\" title=\"3\">",
+    "deleted": false
+  },
+  {
+    "id": "270002279",
+    "parent_id": "270001950",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:12:34",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"24\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/28a5c9fbd2a0ac2627944c0e.png\" title=\"24\">",
+    "deleted": false
+  },
+  {
+    "id": "270002572",
+    "parent_id": "270001950",
+    "author": "조미",
+    "published": "12.20 17:20:34",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"47\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a380971b0e2bb57856998e17.png\" title=\"47\">",
+    "deleted": false
+  },
+  {
+    "id": "270002588",
+    "parent_id": "270001950",
+    "author": "かなたん",
+    "published": "12.20 17:21:03",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"63\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/f8c518f953c3cdc77f06135e.png\" title=\"63\">",
+    "deleted": false
+  },
+  {
+    "id": "270001956",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:05:58",
+    "depth": 0,
+    "body": "우리나라 통신, 유통, 석유산업들은 절대 불가침 영역이다 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 개병신같은나라 진짜 ㅋㅋㅋ",
+    "body_html": "우리나라 통신, 유통, 석유산업들은 절대 불가침 영역이다 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 개병신같은나라 진짜 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270001993",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.20 17:06:31",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"개추\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b1d17b1da48019612fb3ae00.png\" title=\"개추\">",
+    "deleted": false
+  },
+  {
+    "id": "270002525",
+    "parent_id": "270001993",
+    "author": "2456778",
+    "published": "12.20 17:18:54",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"11\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/bf44dcbf09c34ee67fe1270c.png\" title=\"11\">",
+    "deleted": false
+  },
+  {
+    "id": "270002537",
+    "parent_id": "270001993",
+    "author": "조미",
+    "published": "12.20 17:19:21",
+    "depth": 1,
+    "body": "@2456778",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@2456778</a> <img alt=\"아뇨ㅏ\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/4388f7065652f06048d34396.png\" title=\"아뇨ㅏ\"><img alt=\"1\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/72c98f537e4c08b8f2c74ba8.png\" title=\"1\">",
+    "deleted": false
+  },
+  {
+    "id": "270002004",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:06:38",
+    "depth": 0,
+    "body": "제도권 내에서도 비동기통신에 응용하면 되겠네 뭐가됐든 아직도 캐리어 용량은 가끔 부족하고 이런쪽 아이디어는 성능향상에 도움됨",
+    "body_html": "제도권 내에서도 비동기통신에 응용하면 되겠네 뭐가됐든 아직도 캐리어 용량은 가끔 부족하고 이런쪽 아이디어는 성능향상에 도움됨",
+    "deleted": false
+  },
+  {
+    "id": "270002012",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:06:48",
+    "depth": 0,
+    "body": "호들갑ㅁㅈㅎ",
+    "body_html": "호들갑ㅁㅈㅎ",
+    "deleted": false
+  },
+  {
+    "id": "270002014",
+    "parent_id": "",
+    "author": "160",
+    "published": "12.20 17:06:49",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"73\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/9bdb9c205508cb6e5f6fecf0.jpg\" title=\"73\">",
+    "deleted": false
+  },
+  {
+    "id": "270002491",
+    "parent_id": "270002014",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:17:53",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"001\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/5994b72d3e0cb4ff2ac6dc28.png\" title=\"001\">",
+    "deleted": false
+  },
+  {
+    "id": "270002529",
+    "parent_id": "270002014",
+    "author": "2456778",
+    "published": "12.20 17:19:08",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"2\"><source src=\"../assets/comment-media/d9ffe48d39981b01f62ca63e.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"2\"><source src=\"../assets/comment-media/29cb5fb92b90e67c06b4fecc.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270002035",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:07:13",
+    "depth": 0,
+    "body": "저거 다 로그 남지 않나",
+    "body_html": "저거 다 로그 남지 않나",
+    "deleted": false
+  },
+  {
+    "id": "270002041",
+    "parent_id": "",
+    "author": "타이밍뒷통수한방",
+    "published": "12.20 17:07:17",
+    "depth": 0,
+    "body": "국회의원 월급 450만원 인상됨 ㅋㅋㅋ작년에 이어 또 연봉 상승 ㅋㅋㅋ국회의원 숫자도 더늘릴려함 ㅋㅋㅋ",
+    "body_html": "국회의원 월급 450만원 인상됨 ㅋㅋㅋ작년에 이어 또 연봉 상승 ㅋㅋㅋ국회의원 숫자도 더늘릴려함 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270002074",
+    "parent_id": "270002041",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:07:57",
+    "depth": 1,
+    "body": "일 열심히 했으면 더 받아야지",
+    "body_html": "일 열심히 했으면 더 받아야지",
+    "deleted": false
+  },
+  {
+    "id": "270004076",
+    "parent_id": "270002041",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:52:16",
+    "depth": 1,
+    "body": "@ㅇㅇ(106.101)\n야동보고 딸치고 자는데?\"",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(106.101)</a> 야동보고 딸치고 자는데?\"",
+    "deleted": false
+  },
+  {
+    "id": "270002043",
+    "parent_id": "",
+    "author": "퐁퐁스키드",
+    "published": "12.20 17:07:19",
+    "depth": 0,
+    "body": "전파법 위반해보셈 ㄹㅇ 뚝빼기 깨진다",
+    "body_html": "전파법 위반해보셈 ㄹㅇ 뚝빼기 깨진다",
+    "deleted": false
+  },
+  {
+    "id": "270002103",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:08:45",
+    "depth": 0,
+    "body": "팩트) 기존에도 가능했다. 다만 쓰면 무조건 1000% 접속기록 다 남아서 안쓰는 것 뿐",
+    "body_html": "팩트) 기존에도 가능했다. 다만 쓰면 무조건 1000% 접속기록 다 남아서 안쓰는 것 뿐",
+    "deleted": false
+  },
+  {
+    "id": "270002112",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:09:02",
+    "depth": 0,
+    "body": "통신사 뚫린게 아니고 원래 SoftSIM 지원하는 통신사랑 연결안거잖아 뒤질래?\n신기한건 그게 아니고 WIFI모듈을 SDR로 개조해서 LTE연결한게 ㄹㅇ 신기한 부분이고",
+    "body_html": "통신사 뚫린게 아니고 원래 SoftSIM 지원하는 통신사랑 연결안거잖아 뒤질래?\n신기한건 그게 아니고 WIFI모듈을 SDR로 개조해서 LTE연결한게 ㄹㅇ 신기한 부분이고",
+    "deleted": false
+  },
+  {
+    "id": "270002122",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:09:21",
+    "depth": 0,
+    "body": "빨리 경쟁사 들어와서 통신사 망했으면 좋겠다 담합 ㅈ같음",
+    "body_html": "빨리 경쟁사 들어와서 통신사 망했으면 좋겠다 담합 ㅈ같음",
+    "deleted": false
+  },
+  {
+    "id": "270002136",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:09:48",
+    "depth": 0,
+    "body": "대포폰을 만들어 버리네",
+    "body_html": "대포폰을 만들어 버리네",
+    "deleted": false
+  },
+  {
+    "id": "270002176",
+    "parent_id": "",
+    "author": "랜덤워크",
+    "published": "12.20 17:11:04",
+    "depth": 0,
+    "body": "유심통신 허벌창 전파법 위반 논란",
+    "body_html": "유심통신 허벌창 전파법 위반 논란",
+    "deleted": false
+  },
+  {
+    "id": "270002179",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:11:04",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"3\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/cc9c466e5939e368a745f5b3.png\" title=\"3\">",
+    "deleted": false
+  },
+  {
+    "id": "270002567",
+    "parent_id": "270002179",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:20:22",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"불편\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/ade1d57d3ccc55357b6e8e3e.png\" title=\"불편\">",
+    "deleted": false
+  },
+  {
+    "id": "270002287",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:12:42",
+    "depth": 0,
+    "body": "저게 뭔데 다들 무서워함",
+    "body_html": "저게 뭔데 다들 무서워함",
+    "deleted": false
+  },
+  {
+    "id": "270002299",
+    "parent_id": "",
+    "author": "에브르",
+    "published": "12.20 17:13:04",
+    "depth": 0,
+    "body": "예전부터 있던 거 근들갑 영포티 새끼들 수준 ㅇㅇ",
+    "body_html": "예전부터 있던 거 근들갑 영포티 새끼들 수준 ㅇㅇ",
+    "deleted": false
+  },
+  {
+    "id": "270002341",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:14:28",
+    "depth": 0,
+    "body": "불법이고 뭐고 범죄자들이 신경이나 쓰냐?\n걍 좆된거다 앞으로는 ㅋㅋ",
+    "body_html": "불법이고 뭐고 범죄자들이 신경이나 쓰냐?\n걍 좆된거다 앞으로는 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270002363",
+    "parent_id": "",
+    "author": "ㅇㅇㅇ",
+    "published": "12.20 17:15:09",
+    "depth": 0,
+    "body": "병신인가...",
+    "body_html": "병신인가...",
+    "deleted": false
+  },
+  {
+    "id": "270002453",
+    "parent_id": "270002363",
+    "author": "ㅇㅇㅇ",
+    "published": "12.20 17:16:38",
+    "depth": 1,
+    "body": "빨간불에 길 건널 수 있는 법. ㅇㅈㄹ하는거랑 동급",
+    "body_html": "빨간불에 길 건널 수 있는 법. ㅇㅈㄹ하는거랑 동급",
+    "deleted": false
+  },
+  {
+    "id": "270002388",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:15:56",
+    "depth": 0,
+    "body": "파이프로 피떡이 된 20대 남성을 아십니까?",
+    "body_html": "파이프로 피떡이 된 20대 남성을 아십니까?",
+    "deleted": false
+  },
+  {
+    "id": "270002546",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:19:41",
+    "depth": 0,
+    "body": "좆센이라면 통신사가 보안 허벌을 이미 내놨기떄문에 저걸로 보이스 피싱 중계기 만들수 있겠지 통신 3사가 usim 정보 다털렷는데 못하겠냐",
+    "body_html": "좆센이라면 통신사가 보안 허벌을 이미 내놨기떄문에 저걸로 보이스 피싱 중계기 만들수 있겠지 통신 3사가 usim 정보 다털렷는데 못하겠냐",
+    "deleted": false
+  },
+  {
+    "id": "270002552",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:19:54",
+    "depth": 0,
+    "body": "한두명이 쓰면 걸리지만 1000만명이상 쓰면 그냥 손놔야는거 아님?",
+    "body_html": "한두명이 쓰면 걸리지만 1000만명이상 쓰면 그냥 손놔야는거 아님?",
+    "deleted": false
+  },
+  {
+    "id": "270002708",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:23:05",
+    "depth": 0,
+    "body": "이심으로 바꾸자",
+    "body_html": "이심으로 바꾸자",
+    "deleted": false
+  },
+  {
+    "id": "270002733",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:23:37",
+    "depth": 0,
+    "body": "저거 이미 짱깨들이 한국에서 봉고 타고다니면서 예전부터 하던거 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "저거 이미 짱깨들이 한국에서 봉고 타고다니면서 예전부터 하던거 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270002869",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:26:10",
+    "depth": 0,
+    "body": "개재명 민주당 다음 전자투표 입맛대로 조질생각에 싱글벙글  - dc App",
+    "body_html": "개재명 민주당 다음 전자투표 입맛대로 조질생각에 싱글벙글  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270002876",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:26:18",
+    "depth": 0,
+    "body": "유비 이 미친 새끼\n\n역시 조조가 짱인듯\n조심 해야지",
+    "body_html": "유비 이 미친 새끼\n\n역시 조조가 짱인듯\n조심 해야지",
+    "deleted": false
+  },
+  {
+    "id": "270002989",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:29:26",
+    "depth": 0,
+    "body": "대통령 음주전과는 되는거고?",
+    "body_html": "대통령 음주전과는 되는거고?",
+    "deleted": false
+  },
+  {
+    "id": "270003274",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:33:49",
+    "depth": 0,
+    "body": "통신사가 국회에 대는돈이 얼마인데 저딴짓하면 성추행마냥 징역받을준비해라 ㅇㅇ",
+    "body_html": "통신사가 국회에 대는돈이 얼마인데 저딴짓하면 성추행마냥 징역받을준비해라 ㅇㅇ",
+    "deleted": false
+  },
+  {
+    "id": "270003444",
+    "parent_id": "",
+    "author": "않되",
+    "published": "12.20 17:38:26",
+    "depth": 0,
+    "body": "써봤자 걸린다",
+    "body_html": "써봤자 걸린다",
+    "deleted": false
+  },
+  {
+    "id": "270003468",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:39:22",
+    "depth": 0,
+    "body": "뭔소리인지 이해가 안 가는데,,, 적힌 내용에는 통신사가 뚫렸다는 내용이 없는거 아님? 셀룰라는 잘 몰라서,,,",
+    "body_html": "뭔소리인지 이해가 안 가는데,,, 적힌 내용에는 통신사가 뚫렸다는 내용이 없는거 아님? 셀룰라는 잘 몰라서,,,",
+    "deleted": false
+  },
+  {
+    "id": "270004059",
+    "parent_id": "270003468",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:51:49",
+    "depth": 1,
+    "body": "그냥 맘대로 무허가전파 막 쏜다는 뜻",
+    "body_html": "그냥 맘대로 무허가전파 막 쏜다는 뜻",
+    "deleted": false
+  },
+  {
+    "id": "270003517",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:40:54",
+    "depth": 0,
+    "body": "대학교에서 통신공부하다보면 교수님이 민간용 전파빼고 나머지는 불법이랬는데",
+    "body_html": "대학교에서 통신공부하다보면 교수님이 민간용 전파빼고 나머지는 불법이랬는데",
+    "deleted": false
+  },
+  {
+    "id": "270003942",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:49:50",
+    "depth": 0,
+    "body": "그래서 ai 안경 쓰기 더 좋아진거네",
+    "body_html": "그래서 ai 안경 쓰기 더 좋아진거네",
+    "deleted": false
+  },
+  {
+    "id": "270004097",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:52:31",
+    "depth": 0,
+    "body": "법원 우편물 수십 통 받는 거지",
+    "body_html": "법원 우편물 수십 통 받는 거지",
+    "deleted": false
+  },
+  {
+    "id": "270004119",
+    "parent_id": "",
+    "author": "ㅇㅅㅇ",
+    "published": "12.20 17:52:52",
+    "depth": 0,
+    "body": "오 노모",
+    "body_html": "오 노모",
+    "deleted": false
+  },
+  {
+    "id": "270004323",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:57:22",
+    "depth": 0,
+    "body": "1회용으로 쓰고 버리기 좋네",
+    "body_html": "1회용으로 쓰고 버리기 좋네",
+    "deleted": false
+  }
+]
