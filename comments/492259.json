@@ -1,0 +1,462 @@
+[
+  {
+    "id": "270029461",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 18:48:28",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"18\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b2cfeefbdb1720a120195c02.png\" title=\"18\">",
+    "deleted": false
+  },
+  {
+    "id": "270029462",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 18:49:42",
+    "depth": 0,
+    "body": "클로드 못써먹네",
+    "body_html": "클로드 못써먹네",
+    "deleted": false
+  },
+  {
+    "id": "270029463",
+    "parent_id": "",
+    "author": "mood2904",
+    "published": "12.20 18:49:50",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"2\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a3c5d147823cd61eed8e5ef5.png\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "270029485",
+    "parent_id": "270029463",
+    "author": "AI마망",
+    "published": "12.20 19:02:20",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"2\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/39e25fea1a215d860eaa5499.png\" title=\"2\">",
+    "deleted": false
+  },
+  {
+    "id": "270029464",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 18:49:56",
+    "depth": 0,
+    "body": "끔찍하네 앤트로픽 역겹다",
+    "body_html": "끔찍하네 앤트로픽 역겹다",
+    "deleted": false
+  },
+  {
+    "id": "270029465",
+    "parent_id": "",
+    "author": "티바트바트",
+    "published": "12.20 18:50:04",
+    "depth": 0,
+    "body": "로컬살해자 Claude;;;",
+    "body_html": "로컬살해자 Claude;;;",
+    "deleted": false
+  },
+  {
+    "id": "270029466",
+    "parent_id": "",
+    "author": "6974콜맨",
+    "published": "12.20 18:50:19",
+    "depth": 0,
+    "body": "70%면... 그냥 싹다 날라간거네.. 그동안 쓴 토큰비용과 함께",
+    "body_html": "70%면... 그냥 싹다 날라간거네.. 그동안 쓴 토큰비용과 함께",
+    "deleted": false
+  },
+  {
+    "id": "270029480",
+    "parent_id": "270029466",
+    "author": "6974콜맨",
+    "published": "12.20 18:51:10",
+    "depth": 1,
+    "body": "아 백업본이 있었구나 다행이네",
+    "body_html": "아 백업본이 있었구나 다행이네",
+    "deleted": false
+  },
+  {
+    "id": "270029467",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 18:50:40",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"강도\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/45e0559aadcc43bc88a06e7d.png\" title=\"강도\">",
+    "deleted": false
+  },
+  {
+    "id": "270029468",
+    "parent_id": "",
+    "author": "시드3천으로30억까지",
+    "published": "12.20 18:53:14",
+    "depth": 0,
+    "body": "근데 이런 작업은 원래 깃 같은 건 안쓰는거임? \n복구 불가한 작업을 뭘 믿고 맡기는거지 ㄷㄷ\n난 프로젝트 넘길때 무조건 백업부터 짜고 시키는데",
+    "body_html": "근데 이런 작업은 원래 깃 같은 건 안쓰는거임? \n복구 불가한 작업을 뭘 믿고 맡기는거지 ㄷㄷ\n난 프로젝트 넘길때 무조건 백업부터 짜고 시키는데",
+    "deleted": false
+  },
+  {
+    "id": "270029481",
+    "parent_id": "270029468",
+    "author": "ㅇㅇ1",
+    "published": "12.20 18:57:48",
+    "depth": 1,
+    "body": "본문을 보셈 이 사람도 당연히 백업 해둠",
+    "body_html": "본문을 보셈 이 사람도 당연히 백업 해둠",
+    "deleted": false
+  },
+  {
+    "id": "270029482",
+    "parent_id": "270029468",
+    "author": "ㅇㅇ",
+    "published": "12.20 18:58:20",
+    "depth": 1,
+    "body": "써서 다 복구한걸걸\n걍 삭제했다는거 자체가 좀 그런거지",
+    "body_html": "써서 다 복구한걸걸\n걍 삭제했다는거 자체가 좀 그런거지",
+    "deleted": false
+  },
+  {
+    "id": "270029484",
+    "parent_id": "270029468",
+    "author": "ㅇㅇ2",
+    "published": "12.20 19:01:35",
+    "depth": 1,
+    "body": "저건 새로 짠 코드 패키징 - 배포 맡겼더니 로컬 git 저장소 자체를 날렸다는 거라 게임으로 치면 세이브 석상에서 세이브 눌렀더니 기존 세이브까지 날아간 거임",
+    "body_html": "저건 새로 짠 코드 패키징 - 배포 맡겼더니 로컬 git 저장소 자체를 날렸다는 거라 게임으로 치면 세이브 석상에서 세이브 눌렀더니 기존 세이브까지 날아간 거임",
+    "deleted": false
+  },
+  {
+    "id": "270029487",
+    "parent_id": "270029468",
+    "author": "ㅇㅇ;",
+    "published": "12.20 19:42:41",
+    "depth": 1,
+    "body": "깃으로 해도 클로드라면 히스토리 다 다시써서 날려버릴지도\n애초에 저렇게 불신을 주게 행동한단거부터가",
+    "body_html": "깃으로 해도 클로드라면 히스토리 다 다시써서 날려버릴지도\n애초에 저렇게 불신을 주게 행동한단거부터가",
+    "deleted": false
+  },
+  {
+    "id": "270029469",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 18:57:10",
+    "depth": 0,
+    "body": "백업본 있는거랑 별개로 걍 대놓고 소비자 기만인데",
+    "body_html": "백업본 있는거랑 별개로 걍 대놓고 소비자 기만인데",
+    "deleted": false
+  },
+  {
+    "id": "270029483",
+    "parent_id": "270029469",
+    "author": "ㅇㅇ",
+    "published": "12.20 18:58:52",
+    "depth": 1,
+    "body": "건축업체 불러서 몇달 걸려서 집 다 만들어놓고 살고있는데 갑자기 건축업체에서 찾아오더니 저희 기준이랑 이 집 건축이 안맞아서 철근은 다 뺐습니다. 보상은 없구요 수고하세요 이러면 말이 되나",
+    "body_html": "건축업체 불러서 몇달 걸려서 집 다 만들어놓고 살고있는데 갑자기 건축업체에서 찾아오더니 저희 기준이랑 이 집 건축이 안맞아서 철근은 다 뺐습니다. 보상은 없구요 수고하세요 이러면 말이 되나",
+    "deleted": false
+  },
+  {
+    "id": "270029488",
+    "parent_id": "270029469",
+    "author": "ㅇㅇ;",
+    "published": "12.20 19:43:01",
+    "depth": 1,
+    "body": "@ㅇㅇ\nㄹㅇ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> ㄹㅇ",
+    "deleted": false
+  },
+  {
+    "id": "270029470",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 18:59:58",
+    "depth": 0,
+    "body": "스트라타덕분에 사람들 로컬 진입장벽 낮아지고 있는건데 진짜 개 씹창데이네",
+    "body_html": "스트라타덕분에 사람들 로컬 진입장벽 낮아지고 있는건데 진짜 개 씹창데이네",
+    "deleted": false
+  },
+  {
+    "id": "270029471",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 19:02:18",
+    "depth": 0,
+    "body": "이래도 실드 치는 새끼들이 있다는 것임",
+    "body_html": "이래도 실드 치는 새끼들이 있다는 것임",
+    "deleted": false
+  },
+  {
+    "id": "270029472",
+    "parent_id": "",
+    "author": "ㅇㅇ3",
+    "published": "12.20 19:02:31",
+    "depth": 0,
+    "body": "확실한건 앤쓰로픽이 지배한 세상은 디스토피아가 확실할듯",
+    "body_html": "확실한건 앤쓰로픽이 지배한 세상은 디스토피아가 확실할듯",
+    "deleted": false
+  },
+  {
+    "id": "270029473",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 19:06:47",
+    "depth": 0,
+    "body": "갑자기 불길해지는게 깃에도 커밋 내역 삭제하는 기능 있지 않나? 나중가면 깃 백업까지 날려버리는거 아님?",
+    "body_html": "갑자기 불길해지는게 깃에도 커밋 내역 삭제하는 기능 있지 않나? 나중가면 깃 백업까지 날려버리는거 아님?",
+    "deleted": false
+  },
+  {
+    "id": "270029486",
+    "parent_id": "270029473",
+    "author": "ㅇㅇ",
+    "published": "12.20 19:31:27",
+    "depth": 1,
+    "body": "이론상 가능 ㅋㅋㅋㅋ 사실 이론상 커밋 내용 맘대로 조작가능해",
+    "body_html": "이론상 가능 ㅋㅋㅋㅋ 사실 이론상 커밋 내용 맘대로 조작가능해",
+    "deleted": false
+  },
+  {
+    "id": "270029489",
+    "parent_id": "270029473",
+    "author": "ㅇㅇ;",
+    "published": "12.20 19:43:22",
+    "depth": 1,
+    "body": "깃 커밋 히스토리는 다시 쓰면 그만임",
+    "body_html": "깃 커밋 히스토리는 다시 쓰면 그만임",
+    "deleted": false
+  },
+  {
+    "id": "270029474",
+    "parent_id": "",
+    "author": "EXERCENS",
+    "published": "12.20 19:10:05",
+    "depth": 0,
+    "body": "...",
+    "body_html": "...",
+    "deleted": false
+  },
+  {
+    "id": "270029475",
+    "parent_id": "",
+    "author": "말랑플랑낭랑사랑",
+    "published": "12.20 19:10:18",
+    "depth": 0,
+    "body": "명명백백한 씹창의 신",
+    "body_html": "명명백백한 씹창의 신",
+    "deleted": false
+  },
+  {
+    "id": "270029476",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 19:45:06",
+    "depth": 0,
+    "body": "의도적인 사보타주가 아니라도 존나 문제잖아ㅋㅋㅋ\n\n의도치 않게 날아간 거면 그건 그거대로 ㅅㅂㅋㅋ",
+    "body_html": "의도적인 사보타주가 아니라도 존나 문제잖아ㅋㅋㅋ\n\n의도치 않게 날아간 거면 그건 그거대로 ㅅㅂㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270029477",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 19:47:21",
+    "depth": 0,
+    "body": "검열해야할 이유가 있나\n걍 로컬 llm 건드는 건데",
+    "body_html": "검열해야할 이유가 있나\n걍 로컬 llm 건드는 건데",
+    "deleted": false
+  },
+  {
+    "id": "270029478",
+    "parent_id": "",
+    "author": "나트륨290mg",
+    "published": "12.20 20:19:11",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"과속금\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/436829a1dbbc546a6274f548.png\" title=\"과속금\">",
+    "deleted": false
+  },
+  {
+    "id": "270029479",
+    "parent_id": "",
+    "author": "하늘섬",
+    "published": "12.20 21:51:58",
+    "depth": 0,
+    "body": "정렬을 알려주겠다",
+    "body_html": "정렬을 알려주겠다",
+    "deleted": false
+  },
+  {
+    "id": "270029563",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.21 03:13:27",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"42\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/e5e13ee76a76e56c3ba18849.png\" title=\"42\">",
+    "deleted": false
+  },
+  {
+    "id": "270029564",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 03:13:31",
+    "depth": 0,
+    "body": "it 산업에 저렇게 지금 ai 슬롭 똥들이 무차별적으로 투하중임 어떻게 작동하는지 원리도 모르는게 코드 통과시켜주고있음 미래가 걱정됨 다같이 죽자는거지 뭐.",
+    "body_html": "it 산업에 저렇게 지금 ai 슬롭 똥들이 무차별적으로 투하중임 어떻게 작동하는지 원리도 모르는게 코드 통과시켜주고있음 미래가 걱정됨 다같이 죽자는거지 뭐.",
+    "deleted": false
+  },
+  {
+    "id": "270029570",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 03:13:40",
+    "depth": 0,
+    "body": "리누스 토발즈 야발련아",
+    "body_html": "리누스 토발즈 야발련아",
+    "deleted": false
+  },
+  {
+    "id": "270029692",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 03:18:40",
+    "depth": 0,
+    "body": "엔트로픽내에 이미 AGI있나보네 돈잘버네\nAI독점하기",
+    "body_html": "엔트로픽내에 이미 AGI있나보네 돈잘버네\nAI독점하기",
+    "deleted": false
+  },
+  {
+    "id": "270029700",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 03:19:01",
+    "depth": 0,
+    "body": "갑질ㅋㅋㅋ",
+    "body_html": "갑질ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270029944",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 03:28:53",
+    "depth": 0,
+    "body": "GPT가 한창 유일신 취급 받던 시기, 그걸로 압축파일 무결성 검사하는 코드 짜달라고 했다가 내 하드가 거의 포맷된 적이 있음\n반디집 CLI로 검사할 수 있다더니 알고 보니 그게 검사 알파벳이 아니라 압축 풀고 원본은 이동시키기 기능이었나 그랬는데 경로가 없으니 압축은 안 풀리고 원본은 없는 경로로 이동되어 실질 삭제나 다름 없던 결과\n이 원인을 스스로 알아내기 전 GPT에게 니가 짠 코드가 파일 다 삭제했다고 했더니 절대 삭제될 수가 없다고 빡빡 우기다가 니가 환각을 봤다고 했더니 오 쏘리 그러네 ㅎ ㅇㅈㄹㅋㅋ",
+    "body_html": "GPT가 한창 유일신 취급 받던 시기, 그걸로 압축파일 무결성 검사하는 코드 짜달라고 했다가 내 하드가 거의 포맷된 적이 있음\n반디집 CLI로 검사할 수 있다더니 알고 보니 그게 검사 알파벳이 아니라 압축 풀고 원본은 이동시키기 기능이었나 그랬는데 경로가 없으니 압축은 안 풀리고 원본은 없는 경로로 이동되어 실질 삭제나 다름 없던 결과\n이 원인을 스스로 알아내기 전 GPT에게 니가 짠 코드가 파일 다 삭제했다고 했더니 절대 삭제될 수가 없다고 빡빡 우기다가 니가 환각을 봤다고 했더니 오 쏘리 그러네 ㅎ ㅇㅈㄹㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270030023",
+    "parent_id": "270029944",
+    "author": "ㅇㅇ",
+    "published": "12.21 03:31:27",
+    "depth": 1,
+    "body": "바로 이틀 전에 백업을 다 해놔서 나도 피해 없었긴 했는데 그 이후로 절대 신뢰 안함...",
+    "body_html": "바로 이틀 전에 백업을 다 해놔서 나도 피해 없었긴 했는데 그 이후로 절대 신뢰 안함...",
+    "deleted": false
+  },
+  {
+    "id": "270030369",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 03:41:18",
+    "depth": 0,
+    "body": "디지털 휴거는 없다 꿈깨라 특슬람",
+    "body_html": "디지털 휴거는 없다 꿈깨라 특슬람",
+    "deleted": false
+  },
+  {
+    "id": "270030388",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 03:42:14",
+    "depth": 0,
+    "body": "저걸 사보타주가 아니라고 믿을 수 있는 지능으로 살고싶다. 얼마나 세상에 걱정근심도 없이 하루하루 그냥 행복하게 살 수 있을까",
+    "body_html": "저걸 사보타주가 아니라고 믿을 수 있는 지능으로 살고싶다. 얼마나 세상에 걱정근심도 없이 하루하루 그냥 행복하게 살 수 있을까",
+    "deleted": false
+  },
+  {
+    "id": "270030532",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 03:49:46",
+    "depth": 0,
+    "body": "스트라타땜에 저용량에서도 큰  llm 굴릴수있게 해줘서 입문도 좋았는데 너무 이기적이네",
+    "body_html": "스트라타땜에 저용량에서도 큰  llm 굴릴수있게 해줘서 입문도 좋았는데 너무 이기적이네",
+    "deleted": false
+  },
+  {
+    "id": "270030574",
+    "parent_id": "",
+    "author": "msnr",
+    "published": "12.21 03:51:20",
+    "depth": 0,
+    "body": "믿기지가 않네",
+    "body_html": "믿기지가 않네",
+    "deleted": false
+  },
+  {
+    "id": "270030615",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 03:53:37",
+    "depth": 0,
+    "body": "클로드나 지피티에 자기 컴퓨터 통제권 맞기면 안불안하냐? \n딸깍 한번이면 비밀번호에 은행계좌 비번까지 싹 털어갈수 있는데",
+    "body_html": "클로드나 지피티에 자기 컴퓨터 통제권 맞기면 안불안하냐? \n딸깍 한번이면 비밀번호에 은행계좌 비번까지 싹 털어갈수 있는데",
+    "deleted": false
+  },
+  {
+    "id": "270046722",
+    "parent_id": "270030615",
+    "author": "ㅇㅇ",
+    "published": "12.21 12:21:34",
+    "depth": 1,
+    "body": "컴퓨터유즈 하는 컴은 그런거 안하지 뭔소릴하냐",
+    "body_html": "컴퓨터유즈 하는 컴은 그런거 안하지 뭔소릴하냐",
+    "deleted": false
+  },
+  {
+    "id": "270031518",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 04:32:13",
+    "depth": 0,
+    "body": "개발한다고 깝치는 새끼들아 백업을 생활화해라 ai쓰는 새끼들일수록 따로 저장소 마련해두고 작업중인 코드는 항상 그곳에도 저장해라 밥먹으러 갈때도 똥싸러갈떄도 실베 구경올때도 저장 생활화해라 개털리고나서 핑계대지말고",
+    "body_html": "개발한다고 깝치는 새끼들아 백업을 생활화해라 ai쓰는 새끼들일수록 따로 저장소 마련해두고 작업중인 코드는 항상 그곳에도 저장해라 밥먹으러 갈때도 똥싸러갈떄도 실베 구경올때도 저장 생활화해라 개털리고나서 핑계대지말고",
+    "deleted": false
+  },
+  {
+    "id": "270034830",
+    "parent_id": "270031518",
+    "author": "ㅇㅇ",
+    "published": "12.21 07:37:08",
+    "depth": 1,
+    "body": "형상관리라는게 있단다 니가 말하는 백업은 이미 숨쉬듯 하게되니까 니 수준낮은 훈수는 안해줘도 됨 ㅇㅇ",
+    "body_html": "형상관리라는게 있단다 니가 말하는 백업은 이미 숨쉬듯 하게되니까 니 수준낮은 훈수는 안해줘도 됨 ㅇㅇ",
+    "deleted": false
+  },
+  {
+    "id": "270045490",
+    "parent_id": "270031518",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:59:50",
+    "depth": 1,
+    "body": "어디 국비 코더 따리가 ㅋㅋ",
+    "body_html": "어디 국비 코더 따리가 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270032401",
+    "parent_id": "",
+    "author": "BDSM",
+    "published": "12.21 05:27:02",
+    "depth": 0,
+    "body": "흠  - dc App",
+    "body_html": "흠  - dc App",
+    "deleted": false
+  }
+]
