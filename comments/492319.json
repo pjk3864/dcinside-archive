@@ -1,0 +1,112 @@
+[
+  {
+    "id": "270032630",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:15:30",
+    "depth": 0,
+    "body": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270032631",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 17:15:34",
+    "depth": 0,
+    "body": "factos",
+    "body_html": "factos",
+    "deleted": false
+  },
+  {
+    "id": "270032632",
+    "parent_id": "",
+    "author": "르암무아스",
+    "published": "12.21 02:40:32",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"8\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/53d4e5f525bf6defb7fedd7f.png\" title=\"8\">",
+    "deleted": false
+  },
+  {
+    "id": "270032647",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.21 05:41:48",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"1\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b974ff4e8803a46f4f683a05.png\" title=\"1\">",
+    "deleted": false
+  },
+  {
+    "id": "270032655",
+    "parent_id": "270032647",
+    "author": "ㅇㅇ",
+    "published": "12.21 05:42:35",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"10\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/b0e06ea41378d0488682fb41.png\" title=\"10\">",
+    "deleted": false
+  },
+  {
+    "id": "270032666",
+    "parent_id": "270032647",
+    "author": "조미",
+    "published": "12.21 05:43:24",
+    "depth": 1,
+    "body": "@ㅇㅇ",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ</a> <img alt=\"뺘아앍\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/5b761f17204c85bcfe30f71b.png\" title=\"뺘아앍\">",
+    "deleted": false
+  },
+  {
+    "id": "270032682",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 05:44:31",
+    "depth": 0,
+    "body": "발로란트는 걍 잼민이가 9할이라 ㅈㄴ하기싫더라 그래서 다른서버하고 그랬는데",
+    "body_html": "발로란트는 걍 잼민이가 9할이라 ㅈㄴ하기싫더라 그래서 다른서버하고 그랬는데",
+    "deleted": false
+  },
+  {
+    "id": "270032820",
+    "parent_id": "270032682",
+    "author": "ㅇㅇ",
+    "published": "12.21 05:53:20",
+    "depth": 1,
+    "body": "게임은 원래 잼민이가 하는거야",
+    "body_html": "게임은 원래 잼민이가 하는거야",
+    "deleted": false
+  },
+  {
+    "id": "270032890",
+    "parent_id": "270032682",
+    "author": "ㅇㅇ",
+    "published": "12.21 05:59:41",
+    "depth": 1,
+    "body": "@ㅇㅇ(49.143)\n이게 뭔 개멍청한 소리냐",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(49.143)</a> 이게 뭔 개멍청한 소리냐",
+    "deleted": false
+  },
+  {
+    "id": "270034065",
+    "parent_id": "270032682",
+    "author": "ㅇㅇ",
+    "published": "12.21 07:00:53",
+    "depth": 1,
+    "body": "유입이 많다는건 뭐 겜 입장에선 좋은거지 정 잼민이 보기싫으면 외국섭에서 놀면 할만함",
+    "body_html": "유입이 많다는건 뭐 겜 입장에선 좋은거지 정 잼민이 보기싫으면 외국섭에서 놀면 할만함",
+    "deleted": false
+  },
+  {
+    "id": "270047586",
+    "parent_id": "",
+    "author": "00",
+    "published": "12.21 12:35:18",
+    "depth": 0,
+    "body": "발로 접었다가 다시할려고하니깐  힘들고 귀찮아서 다시접음  1판만 돌려도  기빨리노  - dc App",
+    "body_html": "발로 접었다가 다시할려고하니깐  힘들고 귀찮아서 다시접음  1판만 돌려도  기빨리노  - dc App",
+    "deleted": false
+  }
+]
