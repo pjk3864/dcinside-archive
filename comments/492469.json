@@ -1,0 +1,632 @@
+[
+  {
+    "id": "270043904",
+    "parent_id": "",
+    "author": "삭제됨",
+    "published": "12.20 22:20:39",
+    "depth": 0,
+    "body": "삭제된 댓글입니다.",
+    "body_html": "삭제된 댓글입니다.",
+    "deleted": true
+  },
+  {
+    "id": "270043905",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 22:20:55",
+    "depth": 0,
+    "body": "꽃길 걷는거존좋",
+    "body_html": "꽃길 걷는거존좋",
+    "deleted": false
+  },
+  {
+    "id": "270043906",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:11:18",
+    "depth": 0,
+    "body": "1짤 따봉동훈",
+    "body_html": "1짤 따봉동훈",
+    "deleted": false
+  },
+  {
+    "id": "270043925",
+    "parent_id": "270043906",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:11:41",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"따봉\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/70218c8a09bf5f6cc7591da6.png\" title=\"따봉\">",
+    "deleted": false
+  },
+  {
+    "id": "270043907",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:11:32",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"이예이\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/e0f8bec75fb86913fa080ecb.png\" title=\"이예이\">",
+    "deleted": false
+  },
+  {
+    "id": "270043908",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:11:45",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"사랑\"><source src=\"../assets/comment-media/13844d2170e40e35f98b3232.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270043909",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:22:05",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"더줘\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/78bdfc761f07b7a161c5b3a1.png\" title=\"더줘\">",
+    "deleted": false
+  },
+  {
+    "id": "270043910",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:22:07",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"불꺼줘\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/3d5f2b886808f59082fc0e6d.png\" title=\"불꺼줘\">",
+    "deleted": false
+  },
+  {
+    "id": "270043911",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:22:13",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"사랑\"><source src=\"../assets/comment-media/13844d2170e40e35f98b3232.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270043912",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:22:15",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"좋아해\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/2912503334edf0b74ecc1ca1.png\" title=\"좋아해\">",
+    "deleted": false
+  },
+  {
+    "id": "270043913",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:22:20",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"좋아\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/066d5cf3ef55af179a23f998.png\" title=\"좋아\">",
+    "deleted": false
+  },
+  {
+    "id": "270043914",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:22:22",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"슬퍼\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/c28a2e76edd82555c338a8f6.png\" title=\"슬퍼\">",
+    "deleted": false
+  },
+  {
+    "id": "270043915",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:22:27",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"yes\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b191324c370ec0e358b351a6.png\" title=\"yes\">",
+    "deleted": false
+  },
+  {
+    "id": "270043916",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:22:30",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"슬퍼\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/c28a2e76edd82555c338a8f6.png\" title=\"슬퍼\">",
+    "deleted": false
+  },
+  {
+    "id": "270043917",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.20 23:55:12",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"굿\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/987c048b4f98b4833b6d17c9.png\" title=\"굿\">",
+    "deleted": false
+  },
+  {
+    "id": "270043918",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 00:28:50",
+    "depth": 0,
+    "body": "2짤 너무 해맑음 50넘은 아재가 저런게 가능??",
+    "body_html": "2짤 너무 해맑음 50넘은 아재가 저런게 가능??",
+    "deleted": false
+  },
+  {
+    "id": "270043919",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 07:17:16",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"사랑\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/0e93620996ec262b28bfbf5c.png\" title=\"사랑\">",
+    "deleted": false
+  },
+  {
+    "id": "270043920",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 07:17:29",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"개추\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/d5abbf868466cec9f200ea50.png\" title=\"개추\">",
+    "deleted": false
+  },
+  {
+    "id": "270043921",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 08:35:34",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"사랑\"><source src=\"../assets/comment-media/13844d2170e40e35f98b3232.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270043922",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 08:35:53",
+    "depth": 0,
+    "body": "한동훈 복당해서 당대표 됨",
+    "body_html": "한동훈 복당해서 당대표 됨",
+    "deleted": false
+  },
+  {
+    "id": "270043923",
+    "parent_id": "",
+    "author": "긷갤러2",
+    "published": "12.21 08:54:11",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"사랑\"><source src=\"../assets/comment-media/13844d2170e40e35f98b3232.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270043924",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 09:19:22",
+    "depth": 0,
+    "body": "장소 좋아 ㅋㅋㅋ - dc App",
+    "body_html": "장소 좋아 ㅋㅋㅋ - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270043962",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:31:37",
+    "depth": 0,
+    "body": "어디냐?",
+    "body_html": "어디냐?",
+    "deleted": false
+  },
+  {
+    "id": "270043988",
+    "parent_id": "",
+    "author": "감성삼림",
+    "published": "12.21 11:32:03",
+    "depth": 0,
+    "body": "한교주 - dc App",
+    "body_html": "한교주 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270044524",
+    "parent_id": "270043988",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:41:47",
+    "depth": 1,
+    "body": "차기대통령\n대동훈",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">차기대통령<br>대동훈</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "270044023",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:32:49",
+    "depth": 0,
+    "body": "정보) 한가발이 당선된 부산북구는\n투표자수가 투표지교부수 보다 많은 이상한 지역이다.\n표를 안줬는데 어떻게 투표를 했을까???ㅋㅋㅋ",
+    "body_html": "정보) 한가발이 당선된 부산북구는\n투표자수가 투표지교부수 보다 많은 이상한 지역이다.\n표를 안줬는데 어떻게 투표를 했을까???ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270052166",
+    "parent_id": "270044023",
+    "author": "ㅇㅇ",
+    "published": "12.21 13:54:43",
+    "depth": 1,
+    "body": "부즈엉",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">부즈엉</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "270044082",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:34:04",
+    "depth": 0,
+    "body": "좆같은 할망구 새끼들아 작작 좀 쳐올려 징그러운 늙다리 면상 보기 싫으니까",
+    "body_html": "좆같은 할망구 새끼들아 작작 좀 쳐올려 징그러운 늙다리 면상 보기 싫으니까",
+    "deleted": false
+  },
+  {
+    "id": "270044109",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:34:45",
+    "depth": 0,
+    "body": "민주당에서 좋아하는 한가발. 국힘에서는 다 싫어함",
+    "body_html": "민주당에서 좋아하는 한가발. 국힘에서는 다 싫어함",
+    "deleted": false
+  },
+  {
+    "id": "270044500",
+    "parent_id": "270044109",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:41:27",
+    "depth": 1,
+    "body": "갤럽\n보수층\n차기1위\n대동훈",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">갤럽<br>보수층<br>차기1위<br>대동훈</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "270044179",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:36:03",
+    "depth": 0,
+    "body": "밀란 도곡점",
+    "body_html": "밀란 도곡점",
+    "deleted": false
+  },
+  {
+    "id": "270044259",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:36:55",
+    "depth": 0,
+    "body": "가발줌 할매들은 한가발 부고소식만 가져와라",
+    "body_html": "가발줌 할매들은 한가발 부고소식만 가져와라",
+    "deleted": false
+  },
+  {
+    "id": "270044311",
+    "parent_id": "",
+    "author": "1111",
+    "published": "12.21 11:37:57",
+    "depth": 0,
+    "body": "할마시들 표정봐라 ㅋㅋㅋ 진짜 미친다",
+    "body_html": "할마시들 표정봐라 ㅋㅋㅋ 진짜 미친다",
+    "deleted": false
+  },
+  {
+    "id": "270044343",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:38:44",
+    "depth": 0,
+    "body": "정당 지지도 1등 장동혁 당대표 재선 확실에 차기 대선 후보 지지도 1위 오세훈 시장이 대통령 될거 확실 하구만 왜 배신자 민주당 앞잡이 한가발 빨아줌? 개딸임?  - dc App",
+    "body_html": "정당 지지도 1등 장동혁 당대표 재선 확실에 차기 대선 후보 지지도 1위 오세훈 시장이 대통령 될거 확실 하구만 왜 배신자 민주당 앞잡이 한가발 빨아줌? 개딸임?  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270044513",
+    "parent_id": "270044343",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:41:35",
+    "depth": 1,
+    "body": "갤럽\n보수층\n차기1위\n대동훈",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">갤럽<br>보수층<br>차기1위<br>대동훈</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "270044447",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:41:07",
+    "depth": 0,
+    "body": "차기대통령\n대동훈",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">차기대통령<br>대동훈</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "270044541",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:42:17",
+    "depth": 0,
+    "body": "중도가 볼때 한동훈이 답이긴함!",
+    "body_html": "중도가 볼때 한동훈이 답이긴함!",
+    "deleted": false
+  },
+  {
+    "id": "270044632",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:44:24",
+    "depth": 0,
+    "body": "할매 할배들만 모여서 뭐하노 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ \n\n목사삘 나누",
+    "body_html": "할매 할배들만 모여서 뭐하노 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ \n\n목사삘 나누",
+    "deleted": false
+  },
+  {
+    "id": "270044691",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:45:32",
+    "depth": 0,
+    "body": "화면의 9할이 노인이네",
+    "body_html": "화면의 9할이 노인이네",
+    "deleted": false
+  },
+  {
+    "id": "270044730",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:46:20",
+    "depth": 0,
+    "body": "탄핵후  한동훈을  대통령에\n절대다수 국민의  명령이다",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">탄핵후  한동훈을  대통령에</p></div><div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">절대다수 국민의  명령이다</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "270044819",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:47:13",
+    "depth": 0,
+    "body": "어우 역겨워",
+    "body_html": "어우 역겨워",
+    "deleted": false
+  },
+  {
+    "id": "270045052",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:51:25",
+    "depth": 0,
+    "body": "할머니들의 대통령임?ㅋㅋ",
+    "body_html": "할머니들의 대통령임?ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270045083",
+    "parent_id": "",
+    "author": "1111",
+    "published": "12.21 11:52:09",
+    "depth": 0,
+    "body": "캬 한동훈 등판해서 국힘 지지율 뗴어가줘~",
+    "body_html": "캬 한동훈 등판해서 국힘 지지율 뗴어가줘~",
+    "deleted": false
+  },
+  {
+    "id": "270045089",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:52:21",
+    "depth": 0,
+    "body": "대동훈",
+    "body_html": "대동훈",
+    "deleted": false
+  },
+  {
+    "id": "270045388",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 11:57:34",
+    "depth": 0,
+    "body": "이딴 게 실베라니 말세긴 말세다",
+    "body_html": "이딴 게 실베라니 말세긴 말세다",
+    "deleted": false
+  },
+  {
+    "id": "270045501",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 12:00:10",
+    "depth": 0,
+    "body": "가발견 행진하는거보니 60세이상 할매들이더라ㅋㅋ",
+    "body_html": "가발견 행진하는거보니 60세이상 할매들이더라ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270045527",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 12:00:36",
+    "depth": 0,
+    "body": "한동훈이 국힘에서 윤두창 내란견들과 장동혁일당 전부 쫓아내고 보수 다시 세웠으면 좋겠다 ㅋㅋㅋ",
+    "body_html": "한동훈이 국힘에서 윤두창 내란견들과 장동혁일당 전부 쫓아내고 보수 다시 세웠으면 좋겠다 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270046176",
+    "parent_id": "270045527",
+    "author": "ㅇㅇ",
+    "published": "12.21 12:12:02",
+    "depth": 1,
+    "body": "한동훈은 국힘 들어올 생각말고 창당해라",
+    "body_html": "한동훈은 국힘 들어올 생각말고 창당해라",
+    "deleted": false
+  },
+  {
+    "id": "270046737",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 12:21:48",
+    "depth": 0,
+    "body": "뽀삐좌빨 만선이노 ㅎㄷㄷ",
+    "body_html": "뽀삐좌빨 만선이노 ㅎㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "270046763",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 12:22:15",
+    "depth": 0,
+    "body": "한망구들 많다",
+    "body_html": "한망구들 많다",
+    "deleted": false
+  },
+  {
+    "id": "270047127",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 12:28:26",
+    "depth": 0,
+    "body": "긷갤은 실베좀 그만 보내라",
+    "body_html": "긷갤은 실베좀 그만 보내라",
+    "deleted": false
+  },
+  {
+    "id": "270047135",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 12:28:36",
+    "depth": 0,
+    "body": "얼굴이 점점 넓어지네",
+    "body_html": "얼굴이 점점 넓어지네",
+    "deleted": false
+  },
+  {
+    "id": "270047371",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 12:32:07",
+    "depth": 0,
+    "body": "우리 대깨문은 한동훈을 열렬히 지지합니다.",
+    "body_html": "우리 대깨문은 한동훈을 열렬히 지지합니다.",
+    "deleted": false
+  },
+  {
+    "id": "270047553",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 12:34:45",
+    "depth": 0,
+    "body": "드라마갤에서 이딴걸 왜쳐올려?",
+    "body_html": "드라마갤에서 이딴걸 왜쳐올려?",
+    "deleted": false
+  },
+  {
+    "id": "270048537",
+    "parent_id": "",
+    "author": "oo",
+    "published": "12.21 12:51:02",
+    "depth": 0,
+    "body": "빨리 신당 창당 고고",
+    "body_html": "빨리 신당 창당 고고",
+    "deleted": false
+  },
+  {
+    "id": "270049915",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 13:15:14",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"51\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a31986d921826b61c50a8175.png\" title=\"51\">",
+    "deleted": false
+  },
+  {
+    "id": "270050325",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 13:24:13",
+    "depth": 0,
+    "body": "차기는 한동훈",
+    "body_html": "차기는 한동훈",
+    "deleted": false
+  },
+  {
+    "id": "270051217",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 13:39:33",
+    "depth": 0,
+    "body": "한카",
+    "body_html": "한카",
+    "deleted": false
+  },
+  {
+    "id": "270052722",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.21 14:02:50",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"개추\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/78d25ea69e85797d1fa36941.png\" title=\"개추\">",
+    "deleted": false
+  },
+  {
+    "id": "270054164",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 14:27:50",
+    "depth": 0,
+    "body": "한가발\n왜\n빨아줌?",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">한가발<br>왜<br>빨아줌?</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "270061134",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 16:38:23",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"따봉\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/70218c8a09bf5f6cc7591da6.png\" title=\"따봉\">",
+    "deleted": false
+  },
+  {
+    "id": "270064683",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 17:39:04",
+    "depth": 0,
+    "body": "학생 집회에 쓸데없이 참석해서 스폿라이터 빼앗은 부끄러운 국회의원 ㅋㅋㅋㅋㅋㅋ",
+    "body_html": "학생 집회에 쓸데없이 참석해서 스폿라이터 빼앗은 부끄러운 국회의원 ㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270064726",
+    "parent_id": "270064683",
+    "author": "ㅇㅇ",
+    "published": "12.21 17:40:12",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"협박\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/5f14c885a7c30d3ba197dfb3.png\" title=\"협박\">",
+    "deleted": false
+  }
+]
