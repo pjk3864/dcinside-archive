@@ -1,9 +1,9 @@
 {
-  "active_media_bytes": 16690771424,
-  "media_files": 85806,
+  "active_media_bytes": 16793737129,
+  "media_files": 86036,
   "soft_warning_bytes": 2147483648,
   "warning": true,
-  "free_disk_bytes": 57726976000,
+  "free_disk_bytes": 57622130688,
   "policy": "Warn only; never delete archives or rewrite Git history automatically.",
-  "checked_at": "2026-12-22T16:52:34+07:00"
+  "checked_at": "2026-12-22T16:54:47+07:00"
 }
