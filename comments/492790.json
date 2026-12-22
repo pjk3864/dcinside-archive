@@ -1,0 +1,112 @@
+[
+  {
+    "id": "270083110",
+    "parent_id": "",
+    "author": "타츠로",
+    "published": "12.21 22:29:38",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"32\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/4e33c144d4c465c51403f5fb.png\" title=\"32\">",
+    "deleted": false
+  },
+  {
+    "id": "270083113",
+    "parent_id": "270083110",
+    "author": "나백진구찌뺏어입는배지훈",
+    "published": "12.21 22:40:17",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"10\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/2d1a95b67ef3d25001500b79.png\" title=\"10\">",
+    "deleted": false
+  },
+  {
+    "id": "270083111",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.21 22:48:17",
+    "depth": 0,
+    "body": "난쟁이 둘다 싸맞고 얼차려 당하겠지 ㅋㅋ",
+    "body_html": "난쟁이 둘다 싸맞고 얼차려 당하겠지 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270083112",
+    "parent_id": "",
+    "author": "유붕이1",
+    "published": "12.21 23:05:24",
+    "depth": 0,
+    "body": "둘이 슈퍼파이트 하면 좋겠노",
+    "body_html": "둘이 슈퍼파이트 하면 좋겠노",
+    "deleted": false
+  },
+  {
+    "id": "270083397",
+    "parent_id": "",
+    "author": "크리스티아노",
+    "published": "12.22 00:15:40",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"아원트\"><source src=\"../assets/comment-media/fe2a932acd64a89571eecd1b.mp4\" type=\"video/mp4\"></video><img alt=\"아원트\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/3d5cf094efac291aeef87174.png\" title=\"아원트\">",
+    "deleted": false
+  },
+  {
+    "id": "270083662",
+    "parent_id": "270083397",
+    "author": "크리스티아노",
+    "published": "12.22 00:21:19",
+    "depth": 1,
+    "body": "@ㅇㅇ",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ</a> <img alt=\"닥터덴\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/dbed8d2cac9bd8e7be9a7539.png\" title=\"닥터덴\">",
+    "deleted": false
+  },
+  {
+    "id": "270083671",
+    "parent_id": "",
+    "author": "u갤러",
+    "published": "12.22 00:21:31",
+    "depth": 0,
+    "body": "ㅋㅋㅋ 황인수 선수 계약설에 블견들 반응은 안뜨나?",
+    "body_html": "ㅋㅋㅋ 황인수 선수 계약설에 블견들 반응은 안뜨나?",
+    "deleted": false
+  },
+  {
+    "id": "270083990",
+    "parent_id": "270083671",
+    "author": "ㅇㅇ",
+    "published": "12.22 00:33:31",
+    "depth": 1,
+    "body": "탈북하면 오히려 좋지",
+    "body_html": "탈북하면 오히려 좋지",
+    "deleted": false
+  },
+  {
+    "id": "270087904",
+    "parent_id": "",
+    "author": "골든골드",
+    "published": "12.22 02:17:50",
+    "depth": 0,
+    "body": "카마루 우스만이랑 뭔일 있었나 하고 갸우뚱 하는 나는 늙크킄",
+    "body_html": "카마루 우스만이랑 뭔일 있었나 하고 갸우뚱 하는 나는 늙크킄",
+    "deleted": false
+  },
+  {
+    "id": "270099331",
+    "parent_id": "270087904",
+    "author": "준비아님말고",
+    "published": "12.22 09:28:38",
+    "depth": 1,
+    "body": "나도 점마인줄 모르고 들어옴 - dc App",
+    "body_html": "나도 점마인줄 모르고 들어옴 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270093268",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.22 05:42:33",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"5\"><source src=\"../assets/comment-media/f5228fcf6b9b9da668a4bde4.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  }
+]
