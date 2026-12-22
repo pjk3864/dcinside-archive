@@ -16,7 +16,13 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8342개 · 21/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="492464" href="posts/492464.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8345개 · 21/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="492469" href="posts/492469.html">
+  <span class="row-title">한동훈 오늘 기사사진</span>
+</a><a class="post-row" data-post-id="492467" href="posts/492467.html">
+  <span class="row-title">[속보]靑 &quot;한은 이전과 국가 신임도, 무슨 관련 있는지 설명해달라&quot;</span>
+</a><a class="post-row" data-post-id="492465" href="posts/492465.html">
+  <span class="row-title">한국은행“청년들의 수도권 집중이 지방경제를 망치고 있다.”</span>
+</a><a class="post-row" data-post-id="492464" href="posts/492464.html">
   <span class="row-title">남편 잃은 슬픔 틈타 성폭행 시도…1억 내고 풀려났다</span>
 </a><a class="post-row" data-post-id="492460" href="posts/492460.html">
   <span class="row-title">룬붕이가 한 말 해석</span>
@@ -50,12 +56,6 @@
   <span class="row-title">오픈ai: 입 안떠벌리고 조용히 정렬 연구 성공에 다가감 / 앤트로픽:</span>
 </a><a class="post-row" data-post-id="492433" href="posts/492433.html">
   <span class="row-title">[단독] 롯데리아 여성 탈의실서 7년간 불법 촬영.jpg</span>
-</a><a class="post-row" data-post-id="492431" href="posts/492431.html">
-  <span class="row-title">위례트램이 만들어내는 기이한 도시미관</span>
-</a><a class="post-row" data-post-id="492429" href="posts/492429.html">
-  <span class="row-title">미국이 용산 업체 중국 수출통제 블랙리스트로 올렸네요</span>
-</a><a class="post-row" data-post-id="492428" href="posts/492428.html">
-  <span class="row-title">아랫집 여교사 옷 벗기고 흉기로 찌른 남성…&#x27;12년 감옥살이&#x27; 성범죄자.jpg</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-20.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link current" href="page-21.html" aria-current="page">21</a><a class="page-link" href="page-22.html">22</a><a class="page-link" href="page-23.html">23</a><a class="page-link" href="page-24.html">24</a><a class="page-link" href="page-25.html">25</a><a class="page-link" href="page-26.html">26</a><a class="page-link" href="page-27.html">27</a><a class="page-link" href="page-28.html">28</a><a class="page-link" href="page-29.html">29</a><a class="page-link" href="page-30.html">30</a><a class="page-link page-shift" href="page-31.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=63068c3728375a43", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=e6ffc05631af6d7c", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

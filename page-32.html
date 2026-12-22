@@ -16,7 +16,13 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8342개 · 32/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="492011" href="posts/492011.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8345개 · 32/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="492018" href="posts/492018.html">
+  <span class="row-title">고클 손심바앨범 샤라웃한 이유</span>
+</a><a class="post-row" data-post-id="492016" href="posts/492016.html">
+  <span class="row-title">랄에게 2연벙 당한 앤트맨, 인스타로 돼지 저격</span>
+</a><a class="post-row" data-post-id="492014" href="posts/492014.html">
+  <span class="row-title">유심칩 없이 통신사 뚫림 ㄷㄷ</span>
+</a><a class="post-row" data-post-id="492011" href="posts/492011.html">
   <span class="row-title">임창민 “삼성 최근 한국시리즈 중 가장 극적인 우승”.gisa</span>
 </a><a class="post-row" data-post-id="492007" href="posts/492007.html">
   <span class="row-title">8308 입단식 삼성에 대입해보기</span>
@@ -50,12 +56,6 @@
   <span class="row-title">앤트로픽 연구중단 입갤ㅋㅋㅋㅋ</span>
 </a><a class="post-row" data-post-id="491974" href="posts/491974.html">
   <span class="row-title">친구랑 다녀온 20대 마지막 일본 여행 (오사카) with X100vi / s5m2</span>
-</a><a class="post-row" data-post-id="491973" href="posts/491973.html">
-  <span class="row-title">릿은 니들이 아무리 까도</span>
-</a><a class="post-row" data-post-id="491971" href="posts/491971.html">
-  <span class="row-title">오싹오싹 의사가 겪은 실화 기반 만화</span>
-</a><a class="post-row" data-post-id="491969" href="posts/491969.html">
-  <span class="row-title">이창용 세대 마인드가 하루이틀 된 게 아님</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-30.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-31.html">31</a><a class="page-link current" href="page-32.html" aria-current="page">32</a><a class="page-link" href="page-33.html">33</a><a class="page-link" href="page-34.html">34</a><a class="page-link" href="page-35.html">35</a><a class="page-link" href="page-36.html">36</a><a class="page-link" href="page-37.html">37</a><a class="page-link" href="page-38.html">38</a><a class="page-link" href="page-39.html">39</a><a class="page-link" href="page-40.html">40</a><a class="page-link page-shift" href="page-41.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=63068c3728375a43", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=e6ffc05631af6d7c", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

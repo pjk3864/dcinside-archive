@@ -16,7 +16,13 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8342개 · 128/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487985" href="posts/487985.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8345개 · 128/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="487991" href="posts/487991.html">
+  <span class="row-title">싱글벙글 올해 2026년 월드투어 수익 TOP 10</span>
+</a><a class="post-row" data-post-id="487989" href="posts/487989.html">
+  <span class="row-title">샤오미 좆망, 스마트폰 시장 삼성애플로 재편</span>
+</a><a class="post-row" data-post-id="487987" href="posts/487987.html">
+  <span class="row-title">기성품은 절대로 안된다고 여러차례 강조하던 대표님</span>
+</a><a class="post-row" data-post-id="487985" href="posts/487985.html">
   <span class="row-title">속보) 카이스트 시국선언 찬성 88.48%</span>
 </a><a class="post-row" data-post-id="487983" href="posts/487983.html">
   <span class="row-title">피자 소스 바르는거봐라 ㅅㅂ ㅋㅋ</span>
@@ -50,12 +56,6 @@
   <span class="row-title">오싹오싹 싱갤을 건드렸다 박살난 기업</span>
 </a><a class="post-row" data-post-id="487951" href="posts/487951.html">
   <span class="row-title">[최종본] 와 아스트라 모델링 뽑았는데 신세계노 ㄷㄷㄷ</span>
-</a><a class="post-row" data-post-id="487949" href="posts/487949.html">
-  <span class="row-title">충북대학교 인문대학 사학과 시국선언문</span>
-</a><a class="post-row" data-post-id="487947" href="posts/487947.html">
-  <span class="row-title">진영 최유리 인스타</span>
-</a><a class="post-row" data-post-id="487945" href="posts/487945.html">
-  <span class="row-title">하야부사의 써모스탯을 교체 해보자!</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-120.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-121.html">121</a><a class="page-link" href="page-122.html">122</a><a class="page-link" href="page-123.html">123</a><a class="page-link" href="page-124.html">124</a><a class="page-link" href="page-125.html">125</a><a class="page-link" href="page-126.html">126</a><a class="page-link" href="page-127.html">127</a><a class="page-link current" href="page-128.html" aria-current="page">128</a><a class="page-link" href="page-129.html">129</a><a class="page-link" href="page-130.html">130</a><a class="page-link page-shift" href="page-131.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=63068c3728375a43", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=e6ffc05631af6d7c", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

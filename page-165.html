@@ -16,7 +16,13 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8342개 · 165/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="486394" href="posts/486394.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8345개 · 165/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="486400" href="posts/486400.html">
+  <span class="row-title">중앙대 일부 학생들 시국선언</span>
+</a><a class="post-row" data-post-id="486398" href="posts/486398.html">
+  <span class="row-title">오늘 경기 신다로프 한 짤 요약</span>
+</a><a class="post-row" data-post-id="486396" href="posts/486396.html">
+  <span class="row-title">부기 먹튀 타임라인</span>
+</a><a class="post-row" data-post-id="486394" href="posts/486394.html">
   <span class="row-title">씨발 너네는 Y70같은거 사지 마라...</span>
 </a><a class="post-row" data-post-id="486388" href="posts/486388.html">
   <span class="row-title">앤트로픽: &quot;우린 中간첩 불륜없어…추문보다 칩통제가 본질&quot;</span>
@@ -50,12 +56,6 @@
   <span class="row-title">삼붕아, 아빠랑 야구보러 갈까?</span>
 </a><a class="post-row" data-post-id="486352" href="posts/486352.html">
   <span class="row-title">너네 헬다 타이틀 그림 그린사람 한국인인거 알고있었냐??</span>
-</a><a class="post-row" data-post-id="486350" href="posts/486350.html">
-  <span class="row-title">새벽에 사람 많은것 같으니 올리는 현재까지 유력한 2028드랲 후보 한명 짤 쪄옴</span>
-</a><a class="post-row" data-post-id="486349" href="posts/486349.html">
-  <span class="row-title">싱글벙글 새벽 맥도날드 상황</span>
-</a><a class="post-row" data-post-id="486346" href="posts/486346.html">
-  <span class="row-title">내가 ai로 하는 것</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-160.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-161.html">161</a><a class="page-link" href="page-162.html">162</a><a class="page-link" href="page-163.html">163</a><a class="page-link" href="page-164.html">164</a><a class="page-link current" href="page-165.html" aria-current="page">165</a><a class="page-link" href="page-166.html">166</a><a class="page-link" href="page-167.html">167</a><a class="page-link" href="page-168.html">168</a><a class="page-link" href="page-169.html">169</a><a class="page-link" href="page-170.html">170</a><a class="page-link page-shift" href="page-171.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=63068c3728375a43", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=e6ffc05631af6d7c", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

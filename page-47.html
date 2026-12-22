@@ -16,7 +16,13 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8342개 · 47/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="491379" href="posts/491379.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8345개 · 47/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="491385" href="posts/491385.html">
+  <span class="row-title">FA 이적한 선수들 공식 인스타 굿바이 모아보기</span>
+</a><a class="post-row" data-post-id="491383" href="posts/491383.html">
+  <span class="row-title">김민석 표정 떴다....ㅠ</span>
+</a><a class="post-row" data-post-id="491381" href="posts/491381.html">
+  <span class="row-title">한달반동안 바둑해서 ai 한번더 이긴 이세돌 ㄷㄷ (손석희)ㄷㄷㄷ</span>
+</a><a class="post-row" data-post-id="491379" href="posts/491379.html">
   <span class="row-title">지우 인스타 염탐하다가 실수로 좋아요 누르고 화들짝 취소함</span>
 </a><a class="post-row" data-post-id="491377" href="posts/491377.html">
   <span class="row-title">페이블5급 오픈소스가 나와버렸음 ㅋㅋㅋㅋ</span>
@@ -50,12 +56,6 @@
   <span class="row-title">와 좆블 이 새끼들</span>
 </a><a class="post-row" data-post-id="491347" href="posts/491347.html">
   <span class="row-title">ai로 정리한 mcu 현재상황</span>
-</a><a class="post-row" data-post-id="491344" href="posts/491344.html">
-  <span class="row-title">어제 페이커 방송중에 좀 짠했던 장면</span>
-</a><a class="post-row" data-post-id="491342" href="posts/491342.html">
-  <span class="row-title">김정철 페북업) 나는 오늘 고려대학교 후배들이 한없이 자랑스럽고,  당신이 한없이 부끄럽습니다.</span>
-</a><a class="post-row" data-post-id="491340" href="posts/491340.html">
-  <span class="row-title">볼코프:아스피날이랑 재대결ㅈㄴ하고싶다</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-40.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-41.html">41</a><a class="page-link" href="page-42.html">42</a><a class="page-link" href="page-43.html">43</a><a class="page-link" href="page-44.html">44</a><a class="page-link" href="page-45.html">45</a><a class="page-link" href="page-46.html">46</a><a class="page-link current" href="page-47.html" aria-current="page">47</a><a class="page-link" href="page-48.html">48</a><a class="page-link" href="page-49.html">49</a><a class="page-link" href="page-50.html">50</a><a class="page-link page-shift" href="page-51.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=63068c3728375a43", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=e6ffc05631af6d7c", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

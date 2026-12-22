@@ -16,7 +16,13 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8342개 · 179/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="485755" href="posts/485755.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8345개 · 179/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="485761" href="posts/485761.html">
+  <span class="row-title">근데 진짜 올해는 이거 때문에 뭔 소리를 들어도 안 긁힘</span>
+</a><a class="post-row" data-post-id="485759" href="posts/485759.html">
+  <span class="row-title">LPL 선출 관계자 : &quot;실력적으론 쵸비가 1위&quot;</span>
+</a><a class="post-row" data-post-id="485757" href="posts/485757.html">
+  <span class="row-title">백종원 드디어 미국 접수?ㄷㄷ</span>
+</a><a class="post-row" data-post-id="485755" href="posts/485755.html">
   <span class="row-title">영철이 아직도 현숙이 보네 ㅠㅠㅠㅠㅠㅠㅠ</span>
 </a><a class="post-row" data-post-id="485753" href="posts/485753.html">
   <span class="row-title">주관적인 게임계에 큰 영향을 미친 걸작 9선</span>
@@ -50,12 +56,6 @@
   <span class="row-title">싱글벙글 게임은 기다리면 무조건 싸진다</span>
 </a><a class="post-row" data-post-id="485723" href="posts/485723.html">
   <span class="row-title">&quot;한국여행 왔다가 없던 병 생겼다&quot; 외국인들 단체로 난리.jpg</span>
-</a><a class="post-row" data-post-id="485721" href="posts/485721.html">
-  <span class="row-title">깡소주 때리고 그냥 22살 인생얘기 끄적여봄 좀 길다</span>
-</a><a class="post-row" data-post-id="485720" href="posts/485720.html">
-  <span class="row-title">싱글벙글 붕어빵 가격 보기</span>
-</a><a class="post-row" data-post-id="485717" href="posts/485717.html">
-  <span class="row-title">하이플럭스 z1필터를 홈카페러들한테 뿌리고 실험한 결과</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-170.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-171.html">171</a><a class="page-link" href="page-172.html">172</a><a class="page-link" href="page-173.html">173</a><a class="page-link" href="page-174.html">174</a><a class="page-link" href="page-175.html">175</a><a class="page-link" href="page-176.html">176</a><a class="page-link" href="page-177.html">177</a><a class="page-link" href="page-178.html">178</a><a class="page-link current" href="page-179.html" aria-current="page">179</a><a class="page-link" href="page-180.html">180</a><a class="page-link page-shift" href="page-181.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=63068c3728375a43", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=e6ffc05631af6d7c", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

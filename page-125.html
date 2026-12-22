@@ -16,7 +16,13 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8342개 · 125/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="488107" href="posts/488107.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8345개 · 125/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="488113" href="posts/488113.html">
+  <span class="row-title">OpenAI한테 증명 공개 선빵 맞은 알푀게 근황</span>
+</a><a class="post-row" data-post-id="488111" href="posts/488111.html">
+  <span class="row-title">금리 올라서 떨어지는거보단 재건축 끝났다는게 제일 크지</span>
+</a><a class="post-row" data-post-id="488109" href="posts/488109.html">
+  <span class="row-title">키키 지유 뉴짤.</span>
+</a><a class="post-row" data-post-id="488107" href="posts/488107.html">
   <span class="row-title">OAI 연구팀) 코드 작성은 물론 리뷰도 거의 안함</span>
 </a><a class="post-row" data-post-id="488105" href="posts/488105.html">
   <span class="row-title">싱글벙글 배달기사들도 배달꺼린다는 40년된 아파트</span>
@@ -50,12 +56,6 @@
   <span class="row-title">비노드 코슬라 : &quot;AI가 15조 달러 규모 노동을 없애 디플레이션 호황 야기할 것&quot;</span>
 </a><a class="post-row" data-post-id="488073" href="posts/488073.html">
   <span class="row-title">아무도 안먹는 피자</span>
-</a><a class="post-row" data-post-id="488071" href="posts/488071.html">
-  <span class="row-title">쿠바 가톨릭교회, 공산 정권 탄압 규탄</span>
-</a><a class="post-row" data-post-id="488069" href="posts/488069.html">
-  <span class="row-title">[인터뷰] 페레이라 : 역대 최초 3체급석권 보여드림</span>
-</a><a class="post-row" data-post-id="488067" href="posts/488067.html">
-  <span class="row-title">강아지가 짖지도 않고 순하네~~</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-120.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-121.html">121</a><a class="page-link" href="page-122.html">122</a><a class="page-link" href="page-123.html">123</a><a class="page-link" href="page-124.html">124</a><a class="page-link current" href="page-125.html" aria-current="page">125</a><a class="page-link" href="page-126.html">126</a><a class="page-link" href="page-127.html">127</a><a class="page-link" href="page-128.html">128</a><a class="page-link" href="page-129.html">129</a><a class="page-link" href="page-130.html">130</a><a class="page-link page-shift" href="page-131.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=63068c3728375a43", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=e6ffc05631af6d7c", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });

@@ -16,7 +16,13 @@
     @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8342개 · 224/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="483772" href="posts/483772.html">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>디시 아카이브</h1></header><p class="updated">보관된 글 8345개 · 224/418 페이지 · 마지막 수집 2026-12-22 17:05 (방콕)</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="483778" href="posts/483778.html">
+  <span class="row-title">싱글벙글 같은 남자로서 ㄹㅇ 이해 안가는거</span>
+</a><a class="post-row" data-post-id="483776" href="posts/483776.html">
+  <span class="row-title">이 팀은 조용한 날이 없노</span>
+</a><a class="post-row" data-post-id="483774" href="posts/483774.html">
+  <span class="row-title">손예진 집밥에 놀란 의외의 반응들..jpg</span>
+</a><a class="post-row" data-post-id="483772" href="posts/483772.html">
   <span class="row-title">평양냉면 예찬론자들 다 박살내버린 발언</span>
 </a><a class="post-row" data-post-id="483770" href="posts/483770.html">
   <span class="row-title">한국 정착한 탈북자들이 가소롭게 느낀다는 개똥철학 대사</span>
@@ -50,12 +56,6 @@
   <span class="row-title">남자친구 부모님 직업 알고 울음 터뜨린 여자.jpg</span>
 </a><a class="post-row" data-post-id="483734" href="posts/483734.html">
   <span class="row-title">아하아하 한국인의 유전자가 정말 몽골인과 비슷할까?</span>
-</a><a class="post-row" data-post-id="483732" href="posts/483732.html">
-  <span class="row-title">임종령 통역사가 우리나라 영어 독보적 원탑이지?</span>
-</a><a class="post-row" data-post-id="483730" href="posts/483730.html">
-  <span class="row-title">낙서했어</span>
-</a><a class="post-row" data-post-id="483728" href="posts/483728.html">
-  <span class="row-title">어짜피 할수있는게 없으니 다시 올리는 리자몽 그린거</span>
 </a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link page-shift" href="page-220.html" aria-label="이전 페이지 묶음">이전</a><a class="page-link" href="page-221.html">221</a><a class="page-link" href="page-222.html">222</a><a class="page-link" href="page-223.html">223</a><a class="page-link current" href="page-224.html" aria-current="page">224</a><a class="page-link" href="page-225.html">225</a><a class="page-link" href="page-226.html">226</a><a class="page-link" href="page-227.html">227</a><a class="page-link" href="page-228.html">228</a><a class="page-link" href="page-229.html">229</a><a class="page-link" href="page-230.html">230</a><a class="page-link page-shift" href="page-231.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dcinside-archive-read-posts";
@@ -113,7 +113,7 @@
     if (!query) return reset();
     status.textContent = "검색 중…";
     try {
-      entries ||= await fetch("archive.json?v=63068c3728375a43", { cache: "force-cache" }).then((response) => {
+      entries ||= await fetch("archive.json?v=e6ffc05631af6d7c", { cache: "force-cache" }).then((response) => {
         if (!response.ok) throw new Error("archive index unavailable");
         return response.json();
       });
