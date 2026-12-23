@@ -1,0 +1,542 @@
+[
+  {
+    "id": "270158505",
+    "parent_id": "",
+    "author": "dd",
+    "published": "12.23 05:22:59",
+    "depth": 0,
+    "body": "니나 사",
+    "body_html": "니나 사",
+    "deleted": false
+  },
+  {
+    "id": "270158506",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:23:01",
+    "depth": 0,
+    "body": "근데 회로에서 물리적거리를 좁히는게 큰의미가있냐",
+    "body_html": "근데 회로에서 물리적거리를 좁히는게 큰의미가있냐",
+    "deleted": false
+  },
+  {
+    "id": "270158515",
+    "parent_id": "270158506",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:23:31",
+    "depth": 1,
+    "body": "걍 클럭속도가 대역폭에 대해 절대적인게아닌가",
+    "body_html": "걍 클럭속도가 대역폭에 대해 절대적인게아닌가",
+    "deleted": false
+  },
+  {
+    "id": "270163724",
+    "parent_id": "270158506",
+    "author": "ㅇㅇ",
+    "published": "12.23 08:39:21",
+    "depth": 1,
+    "body": "회로에서 물리적 거리는 = 임피던스 매칭부터 해서 매우 중요한 사항 전송거리 를 반으로 줄이면 물리측의 프로파게이션 딜레이가 반으로 준다는것",
+    "body_html": "회로에서 물리적 거리는 = 임피던스 매칭부터 해서 매우 중요한 사항 전송거리 를 반으로 줄이면 물리측의 프로파게이션 딜레이가 반으로 준다는것",
+    "deleted": false
+  },
+  {
+    "id": "270164276",
+    "parent_id": "270158506",
+    "author": "ㅇㅇ",
+    "published": "12.23 08:54:20",
+    "depth": 1,
+    "body": "@ㅇㅇ(106.101)\n문과새끼임? 뭘알지도 못하면서 씨부려 보틀넥이 뭔지나 알고는있음?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(106.101)</a> 문과새끼임? 뭘알지도 못하면서 씨부려 보틀넥이 뭔지나 알고는있음?",
+    "deleted": false
+  },
+  {
+    "id": "270167504",
+    "parent_id": "270158506",
+    "author": "ㅇㅇ",
+    "published": "12.23 10:02:26",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.54)\n보틀넥 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.54)</a> 보틀넥 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270169272",
+    "parent_id": "270158506",
+    "author": "딱정이",
+    "published": "12.23 10:35:18",
+    "depth": 1,
+    "body": "ㅁㅣ친놈ㅋㅋㅋ - dc App",
+    "body_html": "ㅁㅣ친놈ㅋㅋㅋ - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270158553",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:25:32",
+    "depth": 0,
+    "body": "적층구조면 발열은 또 어케잡노..",
+    "body_html": "적층구조면 발열은 또 어케잡노..",
+    "deleted": false
+  },
+  {
+    "id": "270158563",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.23 05:25:53",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"39\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/472c71fe24c13880a57da83c.png\" title=\"39\">",
+    "deleted": false
+  },
+  {
+    "id": "270158580",
+    "parent_id": "",
+    "author": "(˃ᯅ˂)",
+    "published": "12.23 05:26:16",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"3\"><source src=\"../assets/comment-media/d1ded4da55b892e644f878fa.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270158581",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:26:16",
+    "depth": 0,
+    "body": "삼성이 다시 하닉 쳐바르노",
+    "body_html": "삼성이 다시 하닉 쳐바르노",
+    "deleted": false
+  },
+  {
+    "id": "270158596",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:26:52",
+    "depth": 0,
+    "body": "어짜피 망한주식",
+    "body_html": "어짜피 망한주식",
+    "deleted": false
+  },
+  {
+    "id": "270158782",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:33:35",
+    "depth": 0,
+    "body": "팩트) 창신메모리때문에 둘다 좃됨",
+    "body_html": "팩트) 창신메모리때문에 둘다 좃됨",
+    "deleted": false
+  },
+  {
+    "id": "270158965",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:40:30",
+    "depth": 1,
+    "body": "팩트) 창신은 삼성 하닉은 커녕 마이크론에 개쳐발린다. 창신 DDR5 개발했다도르 자위해도 HBM 수율 20%따리를 비롯해 전송속도, 발열, 성능은 개쳐발림\n\n中 빅테크 알리바바·텐센트·바이트댄스, 삼전닉스에 D램 장기계약 ‘SOS’\n미국 빅테크에 이어 중국의 알리바바와 텐센트, 바이트댄스 등 대형 클라우드 서비스 제공업체(CSP)들이 삼성전자와 SK하이닉스에 서버용 메모리 장기공급계약(LTA)을 요청하고 나섰다. 통상 3~5년인 장기공급 기간을 넘어 일부 고객은 2035년까지 10년간 메모리를 공급하는 초장기 계약을 요구한 것으로 파악됐다.\n\n알리바바, 텐센트, 바이트댄스 자국 짱깨 기업한테도 버려진게 창신이고,\n중국은 상반기에만 한국산 메모리 반도체 수입 239% 폭증시킴",
+    "body_html": "팩트) 창신은 삼성 하닉은 커녕 마이크론에 개쳐발린다. 창신 DDR5 개발했다도르 자위해도 HBM 수율 20%따리를 비롯해 전송속도, 발열, 성능은 개쳐발림\n\n中 빅테크 알리바바·텐센트·바이트댄스, 삼전닉스에 D램 장기계약 ‘SOS’\n미국 빅테크에 이어 중국의 알리바바와 텐센트, 바이트댄스 등 대형 클라우드 서비스 제공업체(CSP)들이 삼성전자와 SK하이닉스에 서버용 메모리 장기공급계약(LTA)을 요청하고 나섰다. 통상 3~5년인 장기공급 기간을 넘어 일부 고객은 2035년까지 10년간 메모리를 공급하는 초장기 계약을 요구한 것으로 파악됐다.\n\n알리바바, 텐센트, 바이트댄스 자국 짱깨 기업한테도 버려진게 창신이고,\n중국은 상반기에만 한국산 메모리 반도체 수입 239% 폭증시킴",
+    "deleted": false
+  },
+  {
+    "id": "270158969",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:40:38",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"3\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/cc9c466e5939e368a745f5b3.png\" title=\"3\">",
+    "deleted": false
+  },
+  {
+    "id": "270159024",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:41:25",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.34)\n팩트) 2차 전지, 전기차때도 이랬다",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.34)</a> 팩트) 2차 전지, 전기차때도 이랬다",
+    "deleted": false
+  },
+  {
+    "id": "270159196",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:46:59",
+    "depth": 1,
+    "body": "@ㅇㅇ\n팩트) 산업의 성격 자체가 다르다.\n2차전지, 특히 전기차는 내연기관에 비해 기술력이 필요 없고 지극히 간단한 구조여서 \n소재공정과 특히 저임금과 내수빨 공적자금 투입 덤핑 양산 등이 중요한 사업이고\n\n반도체는 설계·미세공정·장비·투자 규모의 고도화 기술이 핵심이며 \n팹리스(설계)·파운드리(위탁생산)·IDM(종합반도체)·OSAT(패키징·테스트)처럼 분업 구조가 고도화 되어 있다.\n\n저능아 시나징 푸하하하하",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 팩트) 산업의 성격 자체가 다르다.\n2차전지, 특히 전기차는 내연기관에 비해 기술력이 필요 없고 지극히 간단한 구조여서 \n소재공정과 특히 저임금과 내수빨 공적자금 투입 덤핑 양산 등이 중요한 사업이고\n\n반도체는 설계·미세공정·장비·투자 규모의 고도화 기술이 핵심이며 \n팹리스(설계)·파운드리(위탁생산)·IDM(종합반도체)·OSAT(패키징·테스트)처럼 분업 구조가 고도화 되어 있다.\n\n저능아 시나징 푸하하하하",
+    "deleted": false
+  },
+  {
+    "id": "270159206",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:47:29",
+    "depth": 1,
+    "body": "@ㅇㅇ\n참고로 중국이 자칭 노광장비 자체개발 했다고 한 것도\n첨단반도체용 EUV도 아닌 구세대 반도체용 DUV\n\n중국이 노광장비 자체 개발했다는건, ASML의 2008년 제품모델 배껴만든\n28나노급 수준인 1950i기반의 SSA800 장비, 즉 ASML DUV 출력의 2/3 수준, 정밀도도 1/3 수준\n\n사실 저정도면 어느나라나 DUV 자체개발 할수 있지만, 단가가 맞지 않기에 그냥 사서 쓰는 것\n반면 중국은 미국에게 반도체 제재로 얻어맞아 터져서 사용 못하고 있으니까\n부족한대로 DUV라도 개발해 쓰고 싶다며 쑈하는 것이다 푸하하하하",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 참고로 중국이 자칭 노광장비 자체개발 했다고 한 것도\n첨단반도체용 EUV도 아닌 구세대 반도체용 DUV\n\n중국이 노광장비 자체 개발했다는건, ASML의 2008년 제품모델 배껴만든\n28나노급 수준인 1950i기반의 SSA800 장비, 즉 ASML DUV 출력의 2/3 수준, 정밀도도 1/3 수준\n\n사실 저정도면 어느나라나 DUV 자체개발 할수 있지만, 단가가 맞지 않기에 그냥 사서 쓰는 것\n반면 중국은 미국에게 반도체 제재로 얻어맞아 터져서 사용 못하고 있으니까\n부족한대로 DUV라도 개발해 쓰고 싶다며 쑈하는 것이다 푸하하하하",
+    "deleted": false
+  },
+  {
+    "id": "270159208",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:47:32",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.34)\n(돈을 날리며) 😂😂😂",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.34)</a> (돈을 날리며) 😂😂😂",
+    "deleted": false
+  },
+  {
+    "id": "270159212",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:47:57",
+    "depth": 1,
+    "body": "@ㅇㅇ\n뭐 탕핑족 소분홍 엠생 버러지 시나징에게 설명해줘도\n\n소용없나\n\n차단할게 수고해라 시나징 w",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 뭐 탕핑족 소분홍 엠생 버러지 시나징에게 설명해줘도\n\n소용없나\n\n차단할게 수고해라 시나징 w",
+    "deleted": false
+  },
+  {
+    "id": "270159220",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:48:15",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.34)\n니 돈 쩔더라 ㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.34)</a> 니 돈 쩔더라 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270159224",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:48:30",
+    "depth": 1,
+    "body": "@ㅇㅇ\n'중국 개미'들도 '계좌 반토막'은 못 참지..\"내 돈 내놔\" 폭발에 입단속 나선 정부 (자막뉴스) / SBS\n2026. 12. 2.\n\n중국 상하이 증시의 기술주 중심 지수 STAR50은\n지난 여름 고점 대비 40% 넘게 폭락하며\n시가총액 약 4800억 달러, 우리 돈 600조원 이상이 증발했습니다.\n==\n소분홍 난징목베기 당한 것처럼 양쯔강에 투신!",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> '중국 개미'들도 '계좌 반토막'은 못 참지..\"내 돈 내놔\" 폭발에 입단속 나선 정부 (자막뉴스) / SBS\n2026. 12. 2.\n\n중국 상하이 증시의 기술주 중심 지수 STAR50은\n지난 여름 고점 대비 40% 넘게 폭락하며\n시가총액 약 4800억 달러, 우리 돈 600조원 이상이 증발했습니다.\n==\n소분홍 난징목베기 당한 것처럼 양쯔강에 투신!",
+    "deleted": false
+  },
+  {
+    "id": "270159227",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:48:36",
+    "depth": 1,
+    "body": "@ㅇㅇ",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ</a> <img alt=\"3\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/cc9c466e5939e368a745f5b3.png\" title=\"3\">",
+    "deleted": false
+  },
+  {
+    "id": "270159238",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:49:04",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.34)\n(전재산 날리며) 푸하하😂",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.34)</a> (전재산 날리며) 푸하하😂",
+    "deleted": false
+  },
+  {
+    "id": "270159241",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:49:07",
+    "depth": 1,
+    "body": "@ㅇㅇ\n진짜 차단할게 수고해라\n\n중국인의 유일한 장점은\n\n인류 최초로 하얼빈 731마루타 생체실험 당해줘서\n\n의학 발전에 기여한 것뿐이었다\n\n수고 ww",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 진짜 차단할게 수고해라\n\n중국인의 유일한 장점은\n\n인류 최초로 하얼빈 731마루타 생체실험 당해줘서\n\n의학 발전에 기여한 것뿐이었다\n\n수고 ww",
+    "deleted": false
+  },
+  {
+    "id": "270159245",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:49:24",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.34)\n응 니돈쩔더라 ㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.34)</a> 응 니돈쩔더라 ㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270159259",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:50:28",
+    "depth": 1,
+    "body": "2차전지랑은 확실히 다르지 ㅋㅋ 2차전지는 진짜 개나소나 하겠다고 덤벼들었던거고 반도체는 그게안됨 ㅋㅋ",
+    "body_html": "2차전지랑은 확실히 다르지 ㅋㅋ 2차전지는 진짜 개나소나 하겠다고 덤벼들었던거고 반도체는 그게안됨 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270159301",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:51:06",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.33)\n팩트) JP모간은 내년 창신메모리 수율을 70%로 예상함",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.33)</a> 팩트) JP모간은 내년 창신메모리 수율을 70%로 예상함",
+    "deleted": false
+  },
+  {
+    "id": "270160814",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 07:06:55",
+    "depth": 1,
+    "body": "@ㅇㅇ\n근데 짱개나 조선족은 왜 한국 사이트에서 지랄떰? 니네 나라는 표현의 자유가 보장된 웹사이트 하나 없음?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 근데 짱개나 조선족은 왜 한국 사이트에서 지랄떰? 니네 나라는 표현의 자유가 보장된 웹사이트 하나 없음?",
+    "deleted": false
+  },
+  {
+    "id": "270162395",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 08:04:18",
+    "depth": 1,
+    "body": "@ㅇㅇ\n네가 졌구나 선족아..\n헝다 파산이후 중국내수도 씹창이던데\n같은 어글리 에이시언 끼리 잘 살아남이보자구..",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 네가 졌구나 선족아..\n헝다 파산이후 중국내수도 씹창이던데\n같은 어글리 에이시언 끼리 잘 살아남이보자구..",
+    "deleted": false
+  },
+  {
+    "id": "270167459",
+    "parent_id": "270158782",
+    "author": "ㅇㅇ",
+    "published": "12.23 10:01:14",
+    "depth": 1,
+    "body": "@ㅇㅇ\n좆병신새끼 ㅋㅋㅋㅋㅋㅋ 팩트앞에서 찍소리도 못하노",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 좆병신새끼 ㅋㅋㅋㅋㅋㅋ 팩트앞에서 찍소리도 못하노",
+    "deleted": false
+  },
+  {
+    "id": "270158918",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:38:16",
+    "depth": 0,
+    "body": "목표가 좆같이 부르는 애널(똥꼬아님)들은 목표주가 기간내에 달성못하면 거액의 배상금 물려야한다",
+    "body_html": "목표가 좆같이 부르는 애널(똥꼬아님)들은 목표주가 기간내에 달성못하면 거액의 배상금 물려야한다",
+    "deleted": false
+  },
+  {
+    "id": "270158963",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:40:27",
+    "depth": 0,
+    "body": "CXMT YMTC 화이팅 !!!!!",
+    "body_html": "CXMT YMTC 화이팅 !!!!!",
+    "deleted": false
+  },
+  {
+    "id": "270158966",
+    "parent_id": "270158963",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:40:33",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"고고혓\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/49cfa8b47c30466fac7398a7.png\" title=\"고고혓\">",
+    "deleted": false
+  },
+  {
+    "id": "270158971",
+    "parent_id": "270158963",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:40:48",
+    "depth": 1,
+    "body": "@ㅇㅇ(112.212)\n팩트) 창신은 삼성 하닉은 커녕 마이크론에 개쳐발린다. 창신 DDR5 개발했다도르 자위해도 HBM 수율 20%따리를 비롯해 전송속도, 발열, 성능은 개쳐발림\n\n中 빅테크 알리바바·텐센트·바이트댄스, 삼전닉스에 D램 장기계약 ‘SOS’\n미국 빅테크에 이어 중국의 알리바바와 텐센트, 바이트댄스 등 대형 클라우드 서비스 제공업체(CSP)들이 삼성전자와 SK하이닉스에 서버용 메모리 장기공급계약(LTA)을 요청하고 나섰다. 통상 3~5년인 장기공급 기간을 넘어 일부 고객은 2035년까지 10년간 메모리를 공급하는 초장기 계약을 요구한 것으로 파악됐다.\n\n알리바바, 텐센트, 바이트댄스 자국 짱깨 기업한테도 버려진게 창신이고,\n중국은 상반기에만 한국산 메모리 반도체 수입 239% 폭증시킴",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(112.212)</a> 팩트) 창신은 삼성 하닉은 커녕 마이크론에 개쳐발린다. 창신 DDR5 개발했다도르 자위해도 HBM 수율 20%따리를 비롯해 전송속도, 발열, 성능은 개쳐발림\n\n中 빅테크 알리바바·텐센트·바이트댄스, 삼전닉스에 D램 장기계약 ‘SOS’\n미국 빅테크에 이어 중국의 알리바바와 텐센트, 바이트댄스 등 대형 클라우드 서비스 제공업체(CSP)들이 삼성전자와 SK하이닉스에 서버용 메모리 장기공급계약(LTA)을 요청하고 나섰다. 통상 3~5년인 장기공급 기간을 넘어 일부 고객은 2035년까지 10년간 메모리를 공급하는 초장기 계약을 요구한 것으로 파악됐다.\n\n알리바바, 텐센트, 바이트댄스 자국 짱깨 기업한테도 버려진게 창신이고,\n중국은 상반기에만 한국산 메모리 반도체 수입 239% 폭증시킴",
+    "deleted": false
+  },
+  {
+    "id": "270158973",
+    "parent_id": "270158963",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:40:53",
+    "depth": 1,
+    "body": "@ㅇㅇ(112.212)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(112.212)</a> <img alt=\"3\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/cc9c466e5939e368a745f5b3.png\" title=\"3\">",
+    "deleted": false
+  },
+  {
+    "id": "270159077",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:43:35",
+    "depth": 0,
+    "body": "하이닉스는 광주공장이 해결책이다",
+    "body_html": "하이닉스는 광주공장이 해결책이다",
+    "deleted": false
+  },
+  {
+    "id": "270159117",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:45:13",
+    "depth": 0,
+    "body": "창신한테 다 따일텐데뭐",
+    "body_html": "창신한테 다 따일텐데뭐",
+    "deleted": false
+  },
+  {
+    "id": "270170262",
+    "parent_id": "270159117",
+    "author": "가츠",
+    "published": "12.23 10:51:23",
+    "depth": 1,
+    "body": "창신대 - dc App",
+    "body_html": "창신대 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270171501",
+    "parent_id": "270159117",
+    "author": "ㅇㅇ",
+    "published": "12.23 11:14:27",
+    "depth": 1,
+    "body": "중국인도 안쓰는 창신 ㅠㅠ",
+    "body_html": "중국인도 안쓰는 창신 ㅠㅠ",
+    "deleted": false
+  },
+  {
+    "id": "270159319",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:51:47",
+    "depth": 0,
+    "body": "뭔 소리노 판뒤집힌다길래 따잇당하는줄 알았네\n얘네 이미 물량 부족 선주문 받고있었는데?",
+    "body_html": "뭔 소리노 판뒤집힌다길래 따잇당하는줄 알았네\n얘네 이미 물량 부족 선주문 받고있었는데?",
+    "deleted": false
+  },
+  {
+    "id": "270159405",
+    "parent_id": "",
+    "author": "일억이소원",
+    "published": "12.23 05:55:41",
+    "depth": 0,
+    "body": "성과급 압수해  - dc App",
+    "body_html": "성과급 압수해  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270159719",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 06:08:41",
+    "depth": 0,
+    "body": "외인들 수백조 배불려 놓고 아직도 모자라노 ㅋㅋ",
+    "body_html": "외인들 수백조 배불려 놓고 아직도 모자라노 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270159789",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 06:12:01",
+    "depth": 0,
+    "body": "수익줄면 직원들 채권추심하자",
+    "body_html": "수익줄면 직원들 채권추심하자",
+    "deleted": false
+  },
+  {
+    "id": "270160503",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 06:47:55",
+    "depth": 0,
+    "body": "올들어 7월 이후 주가 폭락기에 KB증권 유안타증권이 계속해서 600만닉스 70만전자 부르짖음ㅋㅋ 내년에도 상승한다고 할듯ㅋ  600만원, 70만원은 가능함  20년후에나 ㅋㅋ",
+    "body_html": "올들어 7월 이후 주가 폭락기에 KB증권 유안타증권이 계속해서 600만닉스 70만전자 부르짖음ㅋㅋ 내년에도 상승한다고 할듯ㅋ  600만원, 70만원은 가능함  20년후에나 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270160704",
+    "parent_id": "",
+    "author": ".",
+    "published": "12.23 07:00:45",
+    "depth": 0,
+    "body": "하이닉스는 처망해도 싸지",
+    "body_html": "하이닉스는 처망해도 싸지",
+    "deleted": false
+  },
+  {
+    "id": "270161474",
+    "parent_id": "",
+    "author": "ㅇㅇㅇ",
+    "published": "12.23 07:33:59",
+    "depth": 0,
+    "body": "그래봐야 뭐하노 주가는 안오를텐데",
+    "body_html": "그래봐야 뭐하노 주가는 안오를텐데",
+    "deleted": false
+  },
+  {
+    "id": "270162747",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 08:14:57",
+    "depth": 0,
+    "body": "외국 애널들은 자기가 주가 목표 와 기간 주면 그거 추척해서 몇퍼센트 확률로 적중했는지 조사해서 랭킹 매기는데 한국은 책임 없는 쾌락이라 안 믿음. 한편으론  셀 리포트 내면 증권사 찾아가서 칼침 놓는다는것이 이게 정상적이냐 ㅋㅋㅋ",
+    "body_html": "외국 애널들은 자기가 주가 목표 와 기간 주면 그거 추척해서 몇퍼센트 확률로 적중했는지 조사해서 랭킹 매기는데 한국은 책임 없는 쾌락이라 안 믿음. 한편으론  셀 리포트 내면 증권사 찾아가서 칼침 놓는다는것이 이게 정상적이냐 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270163291",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 08:27:17",
+    "depth": 0,
+    "body": "수급하고 차트만 봐라. 아직 바닥 멀었다.",
+    "body_html": "수급하고 차트만 봐라. 아직 바닥 멀었다.",
+    "deleted": false
+  },
+  {
+    "id": "270163534",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 08:33:31",
+    "depth": 0,
+    "body": "일단 쳐 사고 얘기해라 쳐 팔지말고",
+    "body_html": "일단 쳐 사고 얘기해라 쳐 팔지말고",
+    "deleted": false
+  },
+  {
+    "id": "270164998",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 09:10:09",
+    "depth": 0,
+    "body": "아직도 메모리, 비메모리 반도체 이러고 있는 거임? 미국은 이미 TPU, NPU처럼 자체 AI 반도체로 운영하는데",
+    "body_html": "아직도 메모리, 비메모리 반도체 이러고 있는 거임? 미국은 이미 TPU, NPU처럼 자체 AI 반도체로 운영하는데",
+    "deleted": false
+  },
+  {
+    "id": "270165205",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 09:14:19",
+    "depth": 0,
+    "body": "주식은 안해야함 세상 모든일을 주식상승으로 회로돌려야하는 불쌍한 애들이 많음",
+    "body_html": "주식은 안해야함 세상 모든일을 주식상승으로 회로돌려야하는 불쌍한 애들이 많음",
+    "deleted": false
+  },
+  {
+    "id": "270165813",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 09:27:06",
+    "depth": 0,
+    "body": "기레기년아. 이게 왜 충격인데?",
+    "body_html": "기레기년아. 이게 왜 충격인데?",
+    "deleted": false
+  },
+  {
+    "id": "270175481",
+    "parent_id": "",
+    "author": "으이구",
+    "published": "12.23 12:13:32",
+    "depth": 0,
+    "body": "미친새기들ㅋㅋㅋㅋㅋAI 개거품 물고 나락가고 있는데 지들끼리만 잔치하노ㅋㅋㅋㅋㅋ",
+    "body_html": "미친새기들ㅋㅋㅋㅋㅋAI 개거품 물고 나락가고 있는데 지들끼리만 잔치하노ㅋㅋㅋㅋㅋ",
+    "deleted": false
+  }
+]

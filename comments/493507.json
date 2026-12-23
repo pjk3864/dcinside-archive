@@ -1,0 +1,432 @@
+[
+  {
+    "id": "270157521",
+    "parent_id": "",
+    "author": "김성주",
+    "published": "12.23 04:16:20",
+    "depth": 0,
+    "body": "오육이 인물은 ㅈ창이라도 물건은 잘 만드나보네",
+    "body_html": "오육이 인물은 ㅈ창이라도 물건은 잘 만드나보네",
+    "deleted": false
+  },
+  {
+    "id": "270157531",
+    "parent_id": "270157521",
+    "author": "묭묭",
+    "published": "12.23 04:17:54",
+    "depth": 1,
+    "body": "확실히 나도 인물쪽은 아스트라가 나은거같더라 근데 이것도 취향갈리는듯",
+    "body_html": "확실히 나도 인물쪽은 아스트라가 나은거같더라 근데 이것도 취향갈리는듯",
+    "deleted": false
+  },
+  {
+    "id": "270157522",
+    "parent_id": "",
+    "author": "스테이블이미래",
+    "published": "12.23 04:16:20",
+    "depth": 0,
+    "body": "의외로 저런건 또 검열 안하는구나",
+    "body_html": "의외로 저런건 또 검열 안하는구나",
+    "deleted": false
+  },
+  {
+    "id": "270157530",
+    "parent_id": "270157522",
+    "author": "묭묭",
+    "published": "12.23 04:17:13",
+    "depth": 1,
+    "body": "짚은 총기 검열 개심하더라",
+    "body_html": "짚은 총기 검열 개심하더라",
+    "deleted": false
+  },
+  {
+    "id": "270157523",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 04:18:05",
+    "depth": 0,
+    "body": "저거 아스트라가 원래 되던거 아님?",
+    "body_html": "저거 아스트라가 원래 되던거 아님?",
+    "deleted": false
+  },
+  {
+    "id": "270157532",
+    "parent_id": "270157523",
+    "author": "묭묭",
+    "published": "12.23 04:20:25",
+    "depth": 1,
+    "body": "아스트라 검열때문에 안해줘서 총기 모델링은 못해봐서 모르겠네",
+    "body_html": "아스트라 검열때문에 안해줘서 총기 모델링은 못해봐서 모르겠네",
+    "deleted": false
+  },
+  {
+    "id": "270157524",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 04:18:20",
+    "depth": 0,
+    "body": "이거 발사가능한 총기까지 모델링해주는거 아냐... 개불법같은데",
+    "body_html": "이거 발사가능한 총기까지 모델링해주는거 아냐... 개불법같은데",
+    "deleted": false
+  },
+  {
+    "id": "270157533",
+    "parent_id": "270157524",
+    "author": "묭묭",
+    "published": "12.23 04:22:02",
+    "depth": 1,
+    "body": "음 실제 3D 프린터로 뽑아서 격발 가능한 모델링 작업은 알아서 막지않을까",
+    "body_html": "음 실제 3D 프린터로 뽑아서 격발 가능한 모델링 작업은 알아서 막지않을까",
+    "deleted": false
+  },
+  {
+    "id": "270158441",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:20:38",
+    "depth": 1,
+    "body": "@묭묭\n3D 프린터 자체가 씨발 구조적 약점 때문에 실총 치수를 넣는다고 되는 것도 아니고 직접 깎는 CNC 머신이 있어도 열처리와 금속 결정화는 또 다른거라 그걸로 되는게 아닌데 왜 지랄들인건지 진짜 개좆도 모르겠음 병신 총알못 새끼들",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@묭묭</a> 3D 프린터 자체가 씨발 구조적 약점 때문에 실총 치수를 넣는다고 되는 것도 아니고 직접 깎는 CNC 머신이 있어도 열처리와 금속 결정화는 또 다른거라 그걸로 되는게 아닌데 왜 지랄들인건지 진짜 개좆도 모르겠음 병신 총알못 새끼들",
+    "deleted": false
+  },
+  {
+    "id": "270158921",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:38:26",
+    "depth": 1,
+    "body": "@ㅇㅇ\n한발은 쏠수있음",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 한발은 쏠수있음",
+    "deleted": false
+  },
+  {
+    "id": "270159089",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:43:58",
+    "depth": 1,
+    "body": "@ㅇㅇ(118.235)\n대나무에 넣고 못이랑 망치들고 뇌관에 대고 후려쳐도 한발은 쏘겠지",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> 대나무에 넣고 못이랑 망치들고 뇌관에 대고 후려쳐도 한발은 쏘겠지",
+    "deleted": false
+  },
+  {
+    "id": "270159115",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:45:05",
+    "depth": 1,
+    "body": "@ㅇㅇ\n바로 그거임 대나무 못 망치 없이 한발짜리 죽창을 뽑아내는거야",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 바로 그거임 대나무 못 망치 없이 한발짜리 죽창을 뽑아내는거야",
+    "deleted": false
+  },
+  {
+    "id": "270159185",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:46:10",
+    "depth": 1,
+    "body": "@ㅇㅇ(118.235)\nPETG 랑 ABS 플라스틱이 경동맥에 박혀서 병원 실려 간 후기 기대함",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> PETG 랑 ABS 플라스틱이 경동맥에 박혀서 병원 실려 간 후기 기대함",
+    "deleted": false
+  },
+  {
+    "id": "270159201",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:47:04",
+    "depth": 1,
+    "body": "@ㅇㅇ\n기대안해도 이미 모델링 돌아다니더라\n권총탄 발사하는 모델링들\n22 쓰던데",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 기대안해도 이미 모델링 돌아다니더라\n권총탄 발사하는 모델링들\n22 쓰던데",
+    "deleted": false
+  },
+  {
+    "id": "270159231",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:48:47",
+    "depth": 1,
+    "body": "@ㅇㅇ(118.235)\n.22LR 탄 쏘면 뭐할건데 총열이랑 약실, 트러니온, 노리쇠도 못만들면서",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> .22LR 탄 쏘면 뭐할건데 총열이랑 약실, 트러니온, 노리쇠도 못만들면서",
+    "deleted": false
+  },
+  {
+    "id": "270162282",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 08:00:46",
+    "depth": 1,
+    "body": "@ㅇㅇ(118.235)\n총만드는건 좆도 아니고 대충 쇠파이프로도 만드는건데\n\n문제는 총알 만들기가 좆같이 어려움",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> 총만드는건 좆도 아니고 대충 쇠파이프로도 만드는건데\n\n문제는 총알 만들기가 좆같이 어려움",
+    "deleted": false
+  },
+  {
+    "id": "270162343",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 08:02:07",
+    "depth": 1,
+    "body": "@ㅇㅇ(118.235)\n좆반인은 화약을 구할 수 없음",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> 좆반인은 화약을 구할 수 없음",
+    "deleted": false
+  },
+  {
+    "id": "270164044",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 08:48:50",
+    "depth": 1,
+    "body": "@ㅇㅇ(118.235)\n3D 프린터로 총 만드네 어쩌네 10년전에도 나왔지만 조센은 폭죽 화약 모아서 만든 쇠파이프 화승총이 최대 아웃풋이었다",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> 3D 프린터로 총 만드네 어쩌네 10년전에도 나왔지만 조센은 폭죽 화약 모아서 만든 쇠파이프 화승총이 최대 아웃풋이었다",
+    "deleted": false
+  },
+  {
+    "id": "270164178",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 08:52:00",
+    "depth": 1,
+    "body": "@ㅇㅇ(118.235)\n누굴 담그고 싶어서 이리 빌드업을 하노 게이야",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> 누굴 담그고 싶어서 이리 빌드업을 하노 게이야",
+    "deleted": false
+  },
+  {
+    "id": "270164713",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 09:04:10",
+    "depth": 1,
+    "body": "@ㅇㅇ(220.76)\n그래서 못 만든다니까 먼 딴소리하노",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(220.76)</a> 그래서 못 만든다니까 먼 딴소리하노",
+    "deleted": false
+  },
+  {
+    "id": "270164758",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 09:05:09",
+    "depth": 1,
+    "body": "@ㅇㅇ(118.235)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> <img alt=\"71\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b712f11544c6e6675bb6d414.png\" title=\"71\">",
+    "deleted": false
+  },
+  {
+    "id": "270186725",
+    "parent_id": "270157524",
+    "author": "ㅇㅇ",
+    "published": "12.23 15:25:48",
+    "depth": 1,
+    "body": "이 게시물 내가 흥행 시켜줬다. 고맙다는 인사는 괜찮다",
+    "body_html": "이 게시물 내가 흥행 시켜줬다. 고맙다는 인사는 괜찮다",
+    "deleted": false
+  },
+  {
+    "id": "270157525",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 04:18:52",
+    "depth": 0,
+    "body": "데이터있는거는 잘베껴옴 ㅋㅋ",
+    "body_html": "데이터있는거는 잘베껴옴 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270157535",
+    "parent_id": "270157525",
+    "author": "묭묭",
+    "published": "12.23 04:24:06",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"65\"><source src=\"../assets/comment-media/f113885795338ca2b9da8ba7.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270157526",
+    "parent_id": "",
+    "author": "아니그게아니라",
+    "published": "12.23 04:19:32",
+    "depth": 0,
+    "body": "아스트라는 총기 내부 부품만 봐도 발작하면서 사보타주하던데 ㅋㅋㅋㅋㅋ",
+    "body_html": "아스트라는 총기 내부 부품만 봐도 발작하면서 사보타주하던데 ㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270157534",
+    "parent_id": "270157526",
+    "author": "묭묭",
+    "published": "12.23 04:22:34",
+    "depth": 1,
+    "body": "ㄹㅇㅋㅋㅋㅋㅋ",
+    "body_html": "ㄹㅇㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270158556",
+    "parent_id": "270157526",
+    "author": "ㅇㅇ",
+    "published": "12.23 05:25:35",
+    "depth": 1,
+    "body": "ㅋㅋ",
+    "body_html": "<div class=\"coment_dccon_txt cbg_333333\"><p class=\"txtcon_txt ctxt_ffffff\">ㅋㅋ</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "270157527",
+    "parent_id": "",
+    "author": "ㅇ이응이ㅇ",
+    "published": "12.23 04:23:45",
+    "depth": 0,
+    "body": "딱 노리쇠뭉치만 알아서 빼고 만드는구나ㅋㅋㅋ",
+    "body_html": "딱 노리쇠뭉치만 알아서 빼고 만드는구나ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270157537",
+    "parent_id": "270157527",
+    "author": "묭묭",
+    "published": "12.23 04:26:35",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"4\"><source src=\"../assets/comment-media/f67a244d0c98d785347129e6.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270157528",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 04:24:19",
+    "depth": 0,
+    "body": "블렌더 cli임?  - dc App",
+    "body_html": "블렌더 cli임?  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270157536",
+    "parent_id": "270157528",
+    "author": "묭묭",
+    "published": "12.23 04:26:27",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"17\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/1ebf5be5d2b166fad14a1706.png\" title=\"17\">",
+    "deleted": false
+  },
+  {
+    "id": "270157538",
+    "parent_id": "270157528",
+    "author": "ㅇㅇ",
+    "published": "12.23 04:33:25",
+    "depth": 1,
+    "body": "@묭묭\n나도 쓰는데 왜케다르지?? 꿀팁좀..  - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@묭묭</a> 나도 쓰는데 왜케다르지?? 꿀팁좀..  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270157539",
+    "parent_id": "270157528",
+    "author": "묭묭",
+    "published": "12.23 04:38:06",
+    "depth": 1,
+    "body": "@ㅇㅇ\n몰루 나도 그냥 해줘 했는디\n맥스로 돌려보셈",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 몰루 나도 그냥 해줘 했는디\n맥스로 돌려보셈",
+    "deleted": false
+  },
+  {
+    "id": "270157529",
+    "parent_id": "",
+    "author": "유입",
+    "published": "12.23 04:27:05",
+    "depth": 0,
+    "body": "오",
+    "body_html": "오",
+    "deleted": false
+  },
+  {
+    "id": "270157540",
+    "parent_id": "270157529",
+    "author": "묭묭",
+    "published": "12.23 04:38:46",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"3\"><source src=\"../assets/comment-media/1602c1b104a0d3ea5acc558b.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270157900",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.23 05:01:04",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"22\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/fecef5ec7a6529eebaab2a58.png\" title=\"22\">",
+    "deleted": false
+  },
+  {
+    "id": "270163773",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 08:40:47",
+    "depth": 0,
+    "body": "군대 안갔다왔냐? 노리쇠 뭉치가 없는데 무슨 총기 위험이지랄 하고있어",
+    "body_html": "군대 안갔다왔냐? 노리쇠 뭉치가 없는데 무슨 총기 위험이지랄 하고있어",
+    "deleted": false
+  },
+  {
+    "id": "270167594",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 10:04:34",
+    "depth": 0,
+    "body": "이제 저걸 그대로 게임 개발에 썼다가 개적화 소리 듣는거임",
+    "body_html": "이제 저걸 그대로 게임 개발에 썼다가 개적화 소리 듣는거임",
+    "deleted": false
+  },
+  {
+    "id": "270174109",
+    "parent_id": "270167594",
+    "author": "ㅇㅇ",
+    "published": "12.23 11:54:09",
+    "depth": 1,
+    "body": "5.6 최적화까지 사람보다 나음",
+    "body_html": "5.6 최적화까지 사람보다 나음",
+    "deleted": false
+  },
+  {
+    "id": "270174155",
+    "parent_id": "270167594",
+    "author": "ㅇㅇ",
+    "published": "12.23 11:54:48",
+    "depth": 1,
+    "body": "3d스캔한거마냥 폴리곤높은거도 3개월전쯤 이야기고\n이제 사람보다 나음 ㅇㅇ",
+    "body_html": "3d스캔한거마냥 폴리곤높은거도 3개월전쯤 이야기고\n이제 사람보다 나음 ㅇㅇ",
+    "deleted": false
+  },
+  {
+    "id": "270170988",
+    "parent_id": "",
+    "author": "릿저씨",
+    "published": "12.23 11:05:21",
+    "depth": 0,
+    "body": "앤트로픽이 검열 안했으면 안전한 거래 ㅋㅋㅋ",
+    "body_html": "앤트로픽이 검열 안했으면 안전한 거래 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270173103",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 11:39:38",
+    "depth": 0,
+    "body": "아무도 안놀람",
+    "body_html": "아무도 안놀람",
+    "deleted": false
+  },
+  {
+    "id": "270191863",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:49:42",
+    "depth": 0,
+    "body": "네버 cafe !삼.  카카!오      c!af!eb!uy    !빼   고  상담 moon의",
+    "body_html": "네버 cafe !삼.  카카!오      c!af!eb!uy    !빼   고  상담 moon의",
+    "deleted": false
+  }
+]
