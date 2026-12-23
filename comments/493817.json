@@ -1,0 +1,892 @@
+[
+  {
+    "id": "270190552",
+    "parent_id": "",
+    "author": "백갤러1",
+    "published": "12.23 13:47:06",
+    "depth": 0,
+    "body": "얼마나 분통이 터지겠는지! - dc App",
+    "body_html": "얼마나 분통이 터지겠는지! - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270190553",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 13:59:28",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"14\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/009b016364764b85cde56078.png\" title=\"14\">",
+    "deleted": false
+  },
+  {
+    "id": "270190659",
+    "parent_id": "270190553",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:27:54",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"17\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/68967bcda2c8fadeb7d24f7b.png\" title=\"17\">",
+    "deleted": false
+  },
+  {
+    "id": "270190602",
+    "parent_id": "",
+    "author": "ㅋㅋ",
+    "published": "12.23 16:26:46",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"07\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/29de80ccc1e4ae04f9d212ea.png\" title=\"07\">",
+    "deleted": false
+  },
+  {
+    "id": "270190666",
+    "parent_id": "270190602",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:28:00",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"7\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/44f010ce50b010a1e5ca3fc6.png\" title=\"7\">",
+    "deleted": false
+  },
+  {
+    "id": "270190723",
+    "parent_id": "270190602",
+    "author": "ㅋㅋ",
+    "published": "12.23 16:29:15",
+    "depth": 1,
+    "body": "@ㅇㅇ(119.196)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(119.196)</a> <img alt=\"10\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/cc47821b88591d02ac850168.png\" title=\"10\">",
+    "deleted": false
+  },
+  {
+    "id": "270190760",
+    "parent_id": "270190602",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:30:01",
+    "depth": 1,
+    "body": "@ㅋㅋ",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅋㅋ</a> <img alt=\"27\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/22bbf1bb6c9d50db59701581.jpg\" title=\"27\">",
+    "deleted": false
+  },
+  {
+    "id": "270190768",
+    "parent_id": "270190602",
+    "author": "씹덕1052일차",
+    "published": "12.23 16:30:18",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"63\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/daa45114c395e7f7c0f3fe3e.png\" title=\"63\">",
+    "deleted": false
+  },
+  {
+    "id": "270191110",
+    "parent_id": "270190602",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:36:07",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"34\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a809bd3593cfc6ce72d05b7f.png\" title=\"34\">",
+    "deleted": false
+  },
+  {
+    "id": "270191120",
+    "parent_id": "270190602",
+    "author": "ㅋㅋ",
+    "published": "12.23 16:36:25",
+    "depth": 1,
+    "body": "@ㅇㅇ",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ</a> <img alt=\"7\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/3d37ed5ea93dfb307bf2b77d.png\" title=\"7\">",
+    "deleted": false
+  },
+  {
+    "id": "270190619",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:27:09",
+    "depth": 0,
+    "body": "쌈장소스 베이스 피자ㄷㄷㄷㄷㄷㄷㄷ\n도마도 소스 유기 ㄷㄷㄷ",
+    "body_html": "쌈장소스 베이스 피자ㄷㄷㄷㄷㄷㄷㄷ\n도마도 소스 유기 ㄷㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "270190657",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:27:54",
+    "depth": 0,
+    "body": "쌈장소스가 베이스면 그게 피자임? 쌈 아니고?",
+    "body_html": "쌈장소스가 베이스면 그게 피자임? 쌈 아니고?",
+    "deleted": false
+  },
+  {
+    "id": "270190664",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:28:00",
+    "depth": 0,
+    "body": "자존감이 낮아서 그래",
+    "body_html": "자존감이 낮아서 그래",
+    "deleted": false
+  },
+  {
+    "id": "270190673",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:28:14",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"사람X\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/44a307e5744c2ef1ab7428df.png\" title=\"사람X\">",
+    "deleted": false
+  },
+  {
+    "id": "270190754",
+    "parent_id": "270190673",
+    "author": "씹덕1052일차",
+    "published": "12.23 16:29:52",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"17\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/4e2e8f36fcf680c0565f1b7f.png\" title=\"17\">",
+    "deleted": false
+  },
+  {
+    "id": "270194429",
+    "parent_id": "270190673",
+    "author": "조미",
+    "published": "12.23 17:35:01",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"배불러\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/ec87092e265b17576e99ead3.png\" title=\"배불러\">",
+    "deleted": false
+  },
+  {
+    "id": "270195193",
+    "parent_id": "270190673",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:50:14",
+    "depth": 1,
+    "body": "@조미",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@조미</a> <video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"소금2\"><source src=\"../assets/comment-media/d006eea886b114a61a5e56c6.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270195306",
+    "parent_id": "270190673",
+    "author": "조미",
+    "published": "12.23 17:52:12",
+    "depth": 1,
+    "body": "@ㅇㅇ(119.196)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(119.196)</a> <video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"낼름\"><source src=\"../assets/comment-media/b9dbbea3f7aa4cd7996a7190.mp4\" type=\"video/mp4\"></video><img alt=\"27\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/9226165ef1b3353c6e7273ec.png\" title=\"27\">",
+    "deleted": false
+  },
+  {
+    "id": "270195364",
+    "parent_id": "270190673",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:53:06",
+    "depth": 1,
+    "body": "@조미",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@조미</a> <video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"말랑이\"><source src=\"../assets/comment-media/e4bf08d9214784deb0d95eae.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"말랑이\"><source src=\"../assets/comment-media/e4bf08d9214784deb0d95eae.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270190734",
+    "parent_id": "",
+    "author": "랄랄라",
+    "published": "12.23 16:29:23",
+    "depth": 0,
+    "body": "쌈장 어울리는 거 맞음\n토마토소스+쌈장 해도 꽤 맛이 어울림 (토마토소스+된장 보다 쌈장이 좀 더 낫지만 단맛이 따라옴)\n파절이를 올리려면 던 달게 해서 올려야 함--이게 싫으면 생파를 올려서 살짝 태우는 것도 괜찮음",
+    "body_html": "쌈장 어울리는 거 맞음\n토마토소스+쌈장 해도 꽤 맛이 어울림 (토마토소스+된장 보다 쌈장이 좀 더 낫지만 단맛이 따라옴)\n파절이를 올리려면 던 달게 해서 올려야 함--이게 싫으면 생파를 올려서 살짝 태우는 것도 괜찮음",
+    "deleted": false
+  },
+  {
+    "id": "270190736",
+    "parent_id": "",
+    "author": "엳돌",
+    "published": "12.23 16:29:29",
+    "depth": 0,
+    "body": "아직까지 백종원 깐다 = 디시 펨코남들의 열등감 해소 출구",
+    "body_html": "아직까지 백종원 깐다 = 디시 펨코남들의 열등감 해소 출구",
+    "deleted": false
+  },
+  {
+    "id": "270190899",
+    "parent_id": "270190736",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:32:24",
+    "depth": 1,
+    "body": "백종원을 옹호한다 = 참된 인성을 가진 대인배다",
+    "body_html": "백종원을 옹호한다 = 참된 인성을 가진 대인배다",
+    "deleted": false
+  },
+  {
+    "id": "270191030",
+    "parent_id": "270190736",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:34:51",
+    "depth": 1,
+    "body": "빽어게인!!",
+    "body_html": "빽어게인!!",
+    "deleted": false
+  },
+  {
+    "id": "270191269",
+    "parent_id": "270190736",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:38:52",
+    "depth": 1,
+    "body": "ㄹㅇ",
+    "body_html": "ㄹㅇ",
+    "deleted": false
+  },
+  {
+    "id": "270192312",
+    "parent_id": "270190736",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:57:30",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"12\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/bbedcd99be91fceac4614013.png\" title=\"12\">",
+    "deleted": false
+  },
+  {
+    "id": "270192333",
+    "parent_id": "270190736",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:57:52",
+    "depth": 1,
+    "body": "@ㅇㅇ",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ</a> <img alt=\"17\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/90c4437253afdb24e710d36b.png\" title=\"17\">",
+    "deleted": false
+  },
+  {
+    "id": "270194616",
+    "parent_id": "270190736",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:39:13",
+    "depth": 1,
+    "body": "뭘그렇게 잘못했는지 모르겠긴함",
+    "body_html": "뭘그렇게 잘못했는지 모르겠긴함",
+    "deleted": false
+  },
+  {
+    "id": "270190743",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:29:35",
+    "depth": 0,
+    "body": "진짜 농담끼싹다거르고 면상좀그만보고싶음..",
+    "body_html": "진짜 농담끼싹다거르고 면상좀그만보고싶음..",
+    "deleted": false
+  },
+  {
+    "id": "270191059",
+    "parent_id": "270190743",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:35:35",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"53\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/30fc8532ec4d539d14022413.png\" title=\"53\">",
+    "deleted": false
+  },
+  {
+    "id": "270191132",
+    "parent_id": "270190743",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:36:41",
+    "depth": 1,
+    "body": "[백갤] 글만 안보면 볼 일 많이 준다",
+    "body_html": "[백갤] 글만 안보면 볼 일 많이 준다",
+    "deleted": false
+  },
+  {
+    "id": "270191850",
+    "parent_id": "270190743",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:49:18",
+    "depth": 1,
+    "body": "막말로 디시에서 제일 많이 띄워주는곳이 여길거다",
+    "body_html": "막말로 디시에서 제일 많이 띄워주는곳이 여길거다",
+    "deleted": false
+  },
+  {
+    "id": "270190752",
+    "parent_id": "",
+    "author": "씹덕1052일차",
+    "published": "12.23 16:29:45",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"05\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/6b05e1ca085ac605d8217ee0.png\" title=\"05\">",
+    "deleted": false
+  },
+  {
+    "id": "270190769",
+    "parent_id": "270190752",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:30:18",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"부담\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a77a9122bde617123f2ecfba.png\" title=\"부담\">",
+    "deleted": false
+  },
+  {
+    "id": "270190785",
+    "parent_id": "270190752",
+    "author": "ㅋㅋ",
+    "published": "12.23 16:30:41",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"96\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/789d9bd5e76001936e431315.png\" title=\"96\">",
+    "deleted": false
+  },
+  {
+    "id": "270190998",
+    "parent_id": "270190752",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:34:05",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"중복16\"><source src=\"../assets/comment-media/22d2fab9e5fc40229a20c363.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270190789",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:30:45",
+    "depth": 0,
+    "body": "피자에 어묵을 넣지 말란 법이 있을까?",
+    "body_html": "피자에 어묵을 넣지 말란 법이 있을까?",
+    "deleted": false
+  },
+  {
+    "id": "270190960",
+    "parent_id": "270190789",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:33:27",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"54\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/49cbadf3636374139a8b22d9.png\" title=\"54\">",
+    "deleted": false
+  },
+  {
+    "id": "270190793",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:30:46",
+    "depth": 0,
+    "body": "독두꺼비\n빨간약",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">독두꺼비<br>빨간약</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "270190798",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:30:50",
+    "depth": 0,
+    "body": "어묵제육피자 만들어야쥬~~",
+    "body_html": "어묵제육피자 만들어야쥬~~",
+    "deleted": false
+  },
+  {
+    "id": "270190812",
+    "parent_id": "",
+    "author": "밤에는흑마법사",
+    "published": "12.23 16:31:03",
+    "depth": 0,
+    "body": "이래놓고 빽보이 피자 메뉴로 출시함",
+    "body_html": "이래놓고 빽보이 피자 메뉴로 출시함",
+    "deleted": false
+  },
+  {
+    "id": "270191016",
+    "parent_id": "270190812",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:34:27",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"23\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/1c6fd1d6175d7120ea636016.png\" title=\"23\">",
+    "deleted": false
+  },
+  {
+    "id": "270190840",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:31:14",
+    "depth": 0,
+    "body": "이거 제일 한심한건데 진짜 있던 일로 까는게 아니라 이사람은 이 상황에서 저렇게 할 것이다 하고 허수아비 만들어서 쉐도우복싱하는거.. 백종원을 까고 싶어도 만들어서 까진 말지",
+    "body_html": "이거 제일 한심한건데 진짜 있던 일로 까는게 아니라 이사람은 이 상황에서 저렇게 할 것이다 하고 허수아비 만들어서 쉐도우복싱하는거.. 백종원을 까고 싶어도 만들어서 까진 말지",
+    "deleted": false
+  },
+  {
+    "id": "270190848",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:31:19",
+    "depth": 0,
+    "body": "진짜 얼굴 존나 꼴 뵈기 싫게도 생겼네",
+    "body_html": "진짜 얼굴 존나 꼴 뵈기 싫게도 생겼네",
+    "deleted": false
+  },
+  {
+    "id": "270190875",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:31:49",
+    "depth": 0,
+    "body": "너는 장난이고! 나는 새로운 혁신이고! ㅋㅋㅋ",
+    "body_html": "너는 장난이고! 나는 새로운 혁신이고! ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270190921",
+    "parent_id": "",
+    "author": "베갤러",
+    "published": "12.23 16:32:48",
+    "depth": 0,
+    "body": "😡",
+    "body_html": "<div class=\"coment_dccon_txt cbg_3b4890\"><p class=\"txtcon_txt ctxt_ffffff\">😡</p></div>",
+    "deleted": false
+  },
+  {
+    "id": "270190940",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:33:06",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"51\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/09c18a713495a4d370a1ef54.png\" title=\"51\">",
+    "deleted": false
+  },
+  {
+    "id": "270192586",
+    "parent_id": "270190940",
+    "author": "씹덕1052일차",
+    "published": "12.23 17:02:18",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"창고3\"><source src=\"../assets/comment-media/f4e92ae34ce570f89cd83806.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270190995",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:34:02",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"3\"><source src=\"../assets/comment-media/d1ded4da55b892e644f878fa.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270191067",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:35:51",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"12\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/53670f76420b5ecc763c1b1c.png\" title=\"12\">",
+    "deleted": false
+  },
+  {
+    "id": "270191069",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:35:54",
+    "depth": 0,
+    "body": "아아 백선생님 너무나 잘생기셨다 차은우보다 미남 화내는 표정 카리스마 ㄷㄷㄷ",
+    "body_html": "아아 백선생님 너무나 잘생기셨다 차은우보다 미남 화내는 표정 카리스마 ㄷㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "270191082",
+    "parent_id": "270191069",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:36:03",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"17\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/337faed081a9215cc5646844.png\" title=\"17\">",
+    "deleted": false
+  },
+  {
+    "id": "270191135",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:36:43",
+    "depth": 0,
+    "body": "왜 그러는 줄 아냐?\n타 가게가 새로운 시도를 하다가 잘못될 수도 있으니 최대한 안전한 길을 알려주신 거고\n백대표님은 새로운 시도를 하다가 실패하여도 극복 가능하시니 그런 것이다\n그만큼 점주들을 생각하는 마음을 폄하하지 말아라",
+    "body_html": "왜 그러는 줄 아냐?\n타 가게가 새로운 시도를 하다가 잘못될 수도 있으니 최대한 안전한 길을 알려주신 거고\n백대표님은 새로운 시도를 하다가 실패하여도 극복 가능하시니 그런 것이다\n그만큼 점주들을 생각하는 마음을 폄하하지 말아라",
+    "deleted": false
+  },
+  {
+    "id": "270191235",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:38:27",
+    "depth": 0,
+    "body": "먹어보지도않고 억까하노ㅋㅋㅋ",
+    "body_html": "먹어보지도않고 억까하노ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270191265",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:38:48",
+    "depth": 0,
+    "body": "사실 유럽으로 갈수록 빵을 먹기위한 토핑이고\n한국으로 올수록 토핑을 먹기위한 빵이라 큰문제없지",
+    "body_html": "사실 유럽으로 갈수록 빵을 먹기위한 토핑이고\n한국으로 올수록 토핑을 먹기위한 빵이라 큰문제없지",
+    "deleted": false
+  },
+  {
+    "id": "270191289",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:39:08",
+    "depth": 0,
+    "body": "돈이조아 리",
+    "body_html": "돈이조아 리",
+    "deleted": false
+  },
+  {
+    "id": "270191302",
+    "parent_id": "",
+    "author": "기혼자교폭격기",
+    "published": "12.23 16:39:28",
+    "depth": 0,
+    "body": "조사도 못 하는나라 계속국민위한?다면서 정책이지랄로끌고가는 240년전 부터 이지랄인 나라",
+    "body_html": "조사도 못 하는나라 계속국민위한?다면서 정책이지랄로끌고가는 240년전 부터 이지랄인 나라",
+    "deleted": false
+  },
+  {
+    "id": "270191335",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:40:15",
+    "depth": 0,
+    "body": "고소당하기 싫으면 윗댓글들처럼 좋은 말만 써라",
+    "body_html": "고소당하기 싫으면 윗댓글들처럼 좋은 말만 써라",
+    "deleted": false
+  },
+  {
+    "id": "270191466",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:42:06",
+    "depth": 0,
+    "body": "베지마이트 같은 것도 있어서 조합이 이상하다고 생각하지 않는데 불고기 피자 자체가 그렇게 새로운 메뉴는 아니기도 하고 재료가 좋은 고급 브랜드도 아닌데 존나 비싸게 쳐 받으려 하는 게 별로인 거지",
+    "body_html": "베지마이트 같은 것도 있어서 조합이 이상하다고 생각하지 않는데 불고기 피자 자체가 그렇게 새로운 메뉴는 아니기도 하고 재료가 좋은 고급 브랜드도 아닌데 존나 비싸게 쳐 받으려 하는 게 별로인 거지",
+    "deleted": false
+  },
+  {
+    "id": "270191727",
+    "parent_id": "",
+    "author": "pyuru",
+    "published": "12.23 16:46:23",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"48\"><source src=\"../assets/comment-media/24eccee72ebedb39db1dbf0b.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270192559",
+    "parent_id": "270191727",
+    "author": "씹덕1052일차",
+    "published": "12.23 17:01:52",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"서버\"><source src=\"../assets/comment-media/c4396073a4191b53f6c8a6c9.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270194345",
+    "parent_id": "270191727",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:32:47",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"바니캣\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/f7af2461497d6736a2f89704.png\" title=\"바니캣\">",
+    "deleted": false
+  },
+  {
+    "id": "270191760",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:47:00",
+    "depth": 0,
+    "body": "불고기버거에도 쌈장소스에 파절이 넣으면 되겠네",
+    "body_html": "불고기버거에도 쌈장소스에 파절이 넣으면 되겠네",
+    "deleted": false
+  },
+  {
+    "id": "270191914",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:50:36",
+    "depth": 0,
+    "body": "돼지두꺼비",
+    "body_html": "돼지두꺼비",
+    "deleted": false
+  },
+  {
+    "id": "270191920",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:50:44",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"53\"><source src=\"../assets/comment-media/638b5eb8a455557be8374d52.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"53\"><source src=\"../assets/comment-media/058cdaa71bd1f8a4c3c87a91.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270192429",
+    "parent_id": "270191920",
+    "author": "씹덕1052일차",
+    "published": "12.23 16:59:40",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"흥\"><source src=\"../assets/comment-media/70069c356ea7d38ac00d6af4.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270192034",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:52:18",
+    "depth": 0,
+    "body": "근데 진지하게 피자가 맛있으면 파절이니 쌈장이니 올려서 먹을 생각이 남? 맛없으니까 이렇게라도 해야 좀 먹을만하네 아님?",
+    "body_html": "근데 진지하게 피자가 맛있으면 파절이니 쌈장이니 올려서 먹을 생각이 남? 맛없으니까 이렇게라도 해야 좀 먹을만하네 아님?",
+    "deleted": false
+  },
+  {
+    "id": "270192220",
+    "parent_id": "",
+    "author": "타이밍뒷통.수한방",
+    "published": "12.23 16:55:57",
+    "depth": 0,
+    "body": "국회의원 월급 450만원 인상됨 ㅋㅋㅋ작년에 이어 또 연봉 상승 ㅋㅋㅋ국회의원 숫자도 더늘릴려함 ㅋㅋㅋ",
+    "body_html": "국회의원 월급 450만원 인상됨 ㅋㅋㅋ작년에 이어 또 연봉 상승 ㅋㅋㅋ국회의원 숫자도 더늘릴려함 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270192421",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 16:59:34",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"48\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/8bd6409c80db474d76814161.png\" title=\"48\">",
+    "deleted": false
+  },
+  {
+    "id": "270194352",
+    "parent_id": "270192421",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:32:56",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"안본눈\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/caf4b8260ab2f6662684c34f.png\" title=\"안본눈\">",
+    "deleted": false
+  },
+  {
+    "id": "270192668",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:03:38",
+    "depth": 0,
+    "body": "뭔소리임? 마르게리따나 고르곤졸라 빼고 근본 피자가 어딨노 ㅋㅋㅋ 그리고 냉혹한 피자 시장에서 저 두가지로 어떻게 승부보고 ㅋㅋㅋ 불고기 피자라는 변형에 쌈장이나 파절이처럼 불고기의 특성을 더 넣어도 맛있다고 하는게 왜 문제가 되노 ㅋㅋㅋㅋ 골목식당에서 새로 개발한 요리여도 맛있으면 개선하는 쪽으로 가지 새로운 요리 개발을 거부하는게 아닌데 이상하게 인식시켜서 억까하노 ㅋㅋㅋㅋ - dc App",
+    "body_html": "뭔소리임? 마르게리따나 고르곤졸라 빼고 근본 피자가 어딨노 ㅋㅋㅋ 그리고 냉혹한 피자 시장에서 저 두가지로 어떻게 승부보고 ㅋㅋㅋ 불고기 피자라는 변형에 쌈장이나 파절이처럼 불고기의 특성을 더 넣어도 맛있다고 하는게 왜 문제가 되노 ㅋㅋㅋㅋ 골목식당에서 새로 개발한 요리여도 맛있으면 개선하는 쪽으로 가지 새로운 요리 개발을 거부하는게 아닌데 이상하게 인식시켜서 억까하노 ㅋㅋㅋㅋ - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270193066",
+    "parent_id": "",
+    "author": "딸랑딸랑고추",
+    "published": "12.23 17:10:10",
+    "depth": 0,
+    "body": "지금 파는 저 쌈장인가 뭔가 넣었다는 저 고기 잘 굽는 사장님 하고 협업 한걸 가지고 이번에 미국 가서 푸드트럭 가서 판거임?\n\n지금 막 광고 바이럴 돌리는거 저 피자를 들고 미국 가서 푸드트럭 가서 시연 하고 왔다는거여?? 미국에서 트럭에서 장사를 한건 아는데 뭘 팔었는지 몰라서 물어봄",
+    "body_html": "지금 파는 저 쌈장인가 뭔가 넣었다는 저 고기 잘 굽는 사장님 하고 협업 한걸 가지고 이번에 미국 가서 푸드트럭 가서 판거임?\n\n지금 막 광고 바이럴 돌리는거 저 피자를 들고 미국 가서 푸드트럭 가서 시연 하고 왔다는거여?? 미국에서 트럭에서 장사를 한건 아는데 뭘 팔었는지 몰라서 물어봄",
+    "deleted": false
+  },
+  {
+    "id": "270193563",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:18:37",
+    "depth": 0,
+    "body": "저 ㅂㅈ",
+    "body_html": "저 ㅂㅈ",
+    "deleted": false
+  },
+  {
+    "id": "270193576",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:18:48",
+    "depth": 0,
+    "body": "아 빽갤 이 병신새끼들 하루종일 지랄염병이네 재미도 없는거",
+    "body_html": "아 빽갤 이 병신새끼들 하루종일 지랄염병이네 재미도 없는거",
+    "deleted": false
+  },
+  {
+    "id": "270194049",
+    "parent_id": "270193576",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:27:51",
+    "depth": 1,
+    "body": "(굳이 기어들어와 댓글을 달며)",
+    "body_html": "(굳이 기어들어와 댓글을 달며)",
+    "deleted": false
+  },
+  {
+    "id": "270194124",
+    "parent_id": "270193576",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:28:51",
+    "depth": 1,
+    "body": "@ㅇㅇ(112.171)\n좆병신새끼들 하루이틀도 아니고 계속 보이니까 기어들어와서 댓글달았다 정신병자새끼들아",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(112.171)</a> 좆병신새끼들 하루이틀도 아니고 계속 보이니까 기어들어와서 댓글달았다 정신병자새끼들아",
+    "deleted": false
+  },
+  {
+    "id": "270193959",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.23 17:26:07",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"39\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/472c71fe24c13880a57da83c.png\" title=\"39\">",
+    "deleted": false
+  },
+  {
+    "id": "270194357",
+    "parent_id": "270193959",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:33:07",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"짜증\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/21ef804b1cc899f9866cdbff.png\" title=\"짜증\">",
+    "deleted": false
+  },
+  {
+    "id": "270194419",
+    "parent_id": "270193959",
+    "author": "조미",
+    "published": "12.23 17:34:34",
+    "depth": 1,
+    "body": "@ㅇㅇ(119.196)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(119.196)</a> <img alt=\"10\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/95816bb50cb449b3e209f3e4.png\" title=\"10\"><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"원해요\"><source src=\"../assets/comment-media/afde688bd6d55e91863a0e3d.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270195393",
+    "parent_id": "270193959",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:53:38",
+    "depth": 1,
+    "body": "@조미",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@조미</a> <img alt=\"생각좀\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/434ed6129e9ab40987990f58.png\" title=\"생각좀\">",
+    "deleted": false
+  },
+  {
+    "id": "270195532",
+    "parent_id": "270193959",
+    "author": "조미",
+    "published": "12.23 17:55:56",
+    "depth": 1,
+    "body": "@ㅇㅇ(119.196)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(119.196)</a> <video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"서럽2\"><source src=\"../assets/comment-media/acd5654451a40f562a2ef1c1.mp4\" type=\"video/mp4\"></video><img alt=\"죽창\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/7a81fe44fccb7366fa3ab414.png\" title=\"죽창\">",
+    "deleted": false
+  },
+  {
+    "id": "270195641",
+    "parent_id": "270193959",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:57:00",
+    "depth": 1,
+    "body": "@조미",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@조미</a> <img alt=\"선넘네\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/6b772f169bb4ca2521e5542f.png\" title=\"선넘네\">",
+    "deleted": false
+  },
+  {
+    "id": "270196078",
+    "parent_id": "270193959",
+    "author": "조미",
+    "published": "12.23 18:07:27",
+    "depth": 1,
+    "body": "@ㅇㅇ(119.196)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(119.196)</a> <video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"정색\"><source src=\"../assets/comment-media/06e443fa6e31a624cb061f9f.mp4\" type=\"video/mp4\"></video><img alt=\"물냥이\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/fd36287b5e9a67bdc6a3f533.png\" title=\"물냥이\">",
+    "deleted": false
+  },
+  {
+    "id": "270196233",
+    "parent_id": "270193959",
+    "author": "ㅇㅇ",
+    "published": "12.23 18:11:24",
+    "depth": 1,
+    "body": "@조미",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@조미</a> <img alt=\"허어\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b8e41cdd26a6a0ffe38cddca.png\" title=\"허어\"><img alt=\"밥줘\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/c090e6cf74336c8f04dc3be7.png\" title=\"밥줘\">",
+    "deleted": false
+  },
+  {
+    "id": "270196409",
+    "parent_id": "270193959",
+    "author": "조미",
+    "published": "12.23 18:15:14",
+    "depth": 1,
+    "body": "@ㅇㅇ(119.196)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ(119.196)</a> <img alt=\"18\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/7d8aac183e648fe35832ecc4.png\" title=\"18\"><img alt=\"19\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/50b1202d42f4b9568e2b34cc.png\" title=\"19\">",
+    "deleted": false
+  },
+  {
+    "id": "270196611",
+    "parent_id": "270193959",
+    "author": "ㅇㅇ",
+    "published": "12.23 18:18:09",
+    "depth": 1,
+    "body": "@조미",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@조미</a> <video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"열받아\"><source src=\"../assets/comment-media/6d8d1d5e06310f5dc17418cf.mp4\" type=\"video/mp4\"></video><video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"쾅쾅\"><source src=\"../assets/comment-media/1ecdb905680c73697cfdad19.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270194832",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 17:43:34",
+    "depth": 0,
+    "body": "표정 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "표정 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270196225",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 18:11:15",
+    "depth": 0,
+    "body": "이쯤 가면 이탈리아 정부서 항의 전문 올라올듯",
+    "body_html": "이쯤 가면 이탈리아 정부서 항의 전문 올라올듯",
+    "deleted": false
+  },
+  {
+    "id": "270196504",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 18:16:12",
+    "depth": 0,
+    "body": "잘 아노\n맛이 없어 \n그래서 너 체임점  안감",
+    "body_html": "잘 아노\n맛이 없어 \n그래서 너 체임점  안감",
+    "deleted": false
+  },
+  {
+    "id": "270196708",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 18:19:39",
+    "depth": 0,
+    "body": "쌈장 자체가 ㅈ맛이라",
+    "body_html": "쌈장 자체가 ㅈ맛이라",
+    "deleted": false
+  }
+]
