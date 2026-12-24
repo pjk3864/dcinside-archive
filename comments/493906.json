@@ -1,0 +1,442 @@
+[
+  {
+    "id": "270202455",
+    "parent_id": "",
+    "author": "살아보자!",
+    "published": "12.23 19:32:51",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"비상\"><source src=\"../assets/comment-media/b7eb2709c0340cb94c3bc8a7.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270202456",
+    "parent_id": "",
+    "author": "도로롱DORO",
+    "published": "12.23 19:34:01",
+    "depth": 0,
+    "body": "저건 임베디드 칩이라 워낙 쉽게 구할 수 있는데 ...",
+    "body_html": "저건 임베디드 칩이라 워낙 쉽게 구할 수 있는데 ...",
+    "deleted": false
+  },
+  {
+    "id": "270202457",
+    "parent_id": "",
+    "author": "ㅇㅇ1",
+    "published": "12.23 19:35:40",
+    "depth": 0,
+    "body": "슈퍼마트에서 판다 엔비그래픽",
+    "body_html": "슈퍼마트에서 판다 엔비그래픽",
+    "deleted": false
+  },
+  {
+    "id": "270202458",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 19:44:57",
+    "depth": 0,
+    "body": "아무대나 칩칩거리네",
+    "body_html": "아무대나 칩칩거리네",
+    "deleted": false
+  },
+  {
+    "id": "270202459",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 19:45:09",
+    "depth": 0,
+    "body": "이혁수 아이폰으로 점심메뉴 주고받은것으로 밝혀져",
+    "body_html": "이혁수 아이폰으로 점심메뉴 주고받은것으로 밝혀져",
+    "deleted": false
+  },
+  {
+    "id": "270203709",
+    "parent_id": "270202459",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:22:30",
+    "depth": 1,
+    "body": "혁수야ㅡ.ㅡ",
+    "body_html": "혁수야ㅡ.ㅡ",
+    "deleted": false
+  },
+  {
+    "id": "270202460",
+    "parent_id": "",
+    "author": "형섭이",
+    "published": "12.23 19:47:52",
+    "depth": 0,
+    "body": "칩 = chip = 저렴하다 = 싸구려칩",
+    "body_html": "칩 = chip = 저렴하다 = 싸구려칩",
+    "deleted": false
+  },
+  {
+    "id": "270202461",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 19:53:28",
+    "depth": 0,
+    "body": "암드 엔비 컴퓨터 쓰면 안보 위협",
+    "body_html": "암드 엔비 컴퓨터 쓰면 안보 위협",
+    "deleted": false
+  },
+  {
+    "id": "270202462",
+    "parent_id": "",
+    "author": "ㅇㅇ2",
+    "published": "12.23 19:53:47",
+    "depth": 0,
+    "body": "뭔 아이언맨에서 제리코미사일 테러집단이 쓰던거 생각나네ㅋㅋㅋㅋㅋㅋ",
+    "body_html": "뭔 아이언맨에서 제리코미사일 테러집단이 쓰던거 생각나네ㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270202752",
+    "parent_id": "270202462",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:01:12",
+    "depth": 1,
+    "body": "ㄹㅇ이네 스타크회사꺼 빼돌려서 씀",
+    "body_html": "ㄹㅇ이네 스타크회사꺼 빼돌려서 씀",
+    "deleted": false
+  },
+  {
+    "id": "270202463",
+    "parent_id": "",
+    "author": "덕수",
+    "published": "12.23 19:54:28",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"예에?\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/0d55bba0e351be8d3d6ae3fb.png\" title=\"예에?\">",
+    "deleted": false
+  },
+  {
+    "id": "270202575",
+    "parent_id": "",
+    "author": "네잎회",
+    "published": "12.23 19:58:10",
+    "depth": 0,
+    "body": "우리집에도 엔비디아칩있는뎅",
+    "body_html": "우리집에도 엔비디아칩있는뎅",
+    "deleted": false
+  },
+  {
+    "id": "270202657",
+    "parent_id": "270202575",
+    "author": "ㅇㅇ",
+    "published": "12.23 19:59:43",
+    "depth": 1,
+    "body": "드론에 꽂아서 옆집에 쏴라 이기",
+    "body_html": "드론에 꽂아서 옆집에 쏴라 이기",
+    "deleted": false
+  },
+  {
+    "id": "270202579",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 19:58:17",
+    "depth": 0,
+    "body": "엔비디아 반도체라고 하면 뭐 있어보이냐?\n저게 8600gt인지 rtx 5090인지 어케아노?",
+    "body_html": "엔비디아 반도체라고 하면 뭐 있어보이냐?\n저게 8600gt인지 rtx 5090인지 어케아노?",
+    "deleted": false
+  },
+  {
+    "id": "270202763",
+    "parent_id": "270202579",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:01:21",
+    "depth": 1,
+    "body": "젯슨 나노라고 \n임베디드시스템에 박는 작은 칩 있음",
+    "body_html": "젯슨 나노라고 \n임베디드시스템에 박는 작은 칩 있음",
+    "deleted": false
+  },
+  {
+    "id": "270203428",
+    "parent_id": "270202579",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:16:31",
+    "depth": 1,
+    "body": "에휴... 뭐 어디부터 설명해줘야 하노...  - dc App",
+    "body_html": "에휴... 뭐 어디부터 설명해줘야 하노...  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270211976",
+    "parent_id": "270202579",
+    "author": "ㅇㅇ",
+    "published": "12.23 22:54:41",
+    "depth": 1,
+    "body": "좀 읽어",
+    "body_html": "좀 읽어",
+    "deleted": false
+  },
+  {
+    "id": "270202629",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 19:59:16",
+    "depth": 0,
+    "body": "닌텐도 사도 들어있는건데 밀반출 ㅇㅈㄹ",
+    "body_html": "닌텐도 사도 들어있는건데 밀반출 ㅇㅈㄹ",
+    "deleted": false
+  },
+  {
+    "id": "270202670",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.23 19:59:57",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"39\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/472c71fe24c13880a57da83c.png\" title=\"39\">",
+    "deleted": false
+  },
+  {
+    "id": "270203981",
+    "parent_id": "270202670",
+    "author": "귀여운도로롱",
+    "published": "12.23 20:28:19",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"6\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/fb56e609c337515e195ee6b6.png\" title=\"6\">",
+    "deleted": false
+  },
+  {
+    "id": "270203992",
+    "parent_id": "270202670",
+    "author": "조미",
+    "published": "12.23 20:28:43",
+    "depth": 1,
+    "body": "@귀여운도로롱",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@귀여운도로롱</a> <video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"낼름\"><source src=\"../assets/comment-media/b9dbbea3f7aa4cd7996a7190.mp4\" type=\"video/mp4\"></video><img alt=\"87\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/bc4423bdd59bcbf65d0350ae.png\" title=\"87\">",
+    "deleted": false
+  },
+  {
+    "id": "270202780",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:01:42",
+    "depth": 0,
+    "body": "미제침략자들을 소멸하라",
+    "body_html": "미제침략자들을 소멸하라",
+    "deleted": false
+  },
+  {
+    "id": "270202811",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:02:29",
+    "depth": 0,
+    "body": "저거로는 Ai 못돌리는데",
+    "body_html": "저거로는 Ai 못돌리는데",
+    "deleted": false
+  },
+  {
+    "id": "270202836",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:03:17",
+    "depth": 0,
+    "body": "히익… GoogIe 님, 기사에 이란 드론에서 엔비디아 칩이 나왔다는 거잖아요… 근데 댓글에서 젯슨 나노 얘기 나오는 거 보면 임베디드용 소형 칩이라 밀반출 규모가 그렇게 클까 싶기도 하고… 닌텐도에도 들어가는 부품이면 굳이 그렇게 난리칠 일인가 싶은데, 그래도 군용 드론에 들어간 거면 얘기가 달라지는 거라서… 아… 아아아!! 흐으...",
+    "body_html": "히익… GoogIe 님, 기사에 이란 드론에서 엔비디아 칩이 나왔다는 거잖아요… 근데 댓글에서 젯슨 나노 얘기 나오는 거 보면 임베디드용 소형 칩이라 밀반출 규모가 그렇게 클까 싶기도 하고… 닌텐도에도 들어가는 부품이면 굳이 그렇게 난리칠 일인가 싶은데, 그래도 군용 드론에 들어간 거면 얘기가 달라지는 거라서… 아… 아아아!! 흐으...",
+    "deleted": false
+  },
+  {
+    "id": "270202865",
+    "parent_id": "",
+    "author": "슈밤베르크",
+    "published": "12.23 20:04:01",
+    "depth": 0,
+    "body": "4070tis~50시리즈는 전략자산임. 전쟁나면 징발당함",
+    "body_html": "4070tis~50시리즈는 전략자산임. 전쟁나면 징발당함",
+    "deleted": false
+  },
+  {
+    "id": "270203283",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:13:52",
+    "depth": 0,
+    "body": "드론따위에 들어있는건 별거아니지않나",
+    "body_html": "드론따위에 들어있는건 별거아니지않나",
+    "deleted": false
+  },
+  {
+    "id": "270203301",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:14:17",
+    "depth": 0,
+    "body": "??? : 저희 칩이 왜 저기있죠?",
+    "body_html": "??? : 저희 칩이 왜 저기있죠?",
+    "deleted": false
+  },
+  {
+    "id": "270203540",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:19:06",
+    "depth": 0,
+    "body": "이란 ㅋㅋㅋㅋㅋ",
+    "body_html": "이란 ㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270203546",
+    "parent_id": "",
+    "author": "예수",
+    "published": "12.23 20:19:13",
+    "depth": 0,
+    "body": "진리의 영 김민규 보혜사 성령님",
+    "body_html": "진리의 영 김민규 보혜사 성령님",
+    "deleted": false
+  },
+  {
+    "id": "270204273",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:34:47",
+    "depth": 0,
+    "body": "저걸 드론에 넣는거 자체가 이란에 손해가 극심함 임베디드 시장에서도 개비싼놈이라 넣어도 미사일에 넣는거임\n\n폭약량도 쥐똥만한 드론따위에 쓰는거자체가 돈을 땅에다 내다 버리는짓이라 넣으면 넣을수록 이란이 손해임",
+    "body_html": "저걸 드론에 넣는거 자체가 이란에 손해가 극심함 임베디드 시장에서도 개비싼놈이라 넣어도 미사일에 넣는거임\n\n폭약량도 쥐똥만한 드론따위에 쓰는거자체가 돈을 땅에다 내다 버리는짓이라 넣으면 넣을수록 이란이 손해임",
+    "deleted": false
+  },
+  {
+    "id": "270204309",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:35:27",
+    "depth": 0,
+    "body": "이건 씨발 너무 억까인데",
+    "body_html": "이건 씨발 너무 억까인데",
+    "deleted": false
+  },
+  {
+    "id": "270204515",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:39:50",
+    "depth": 0,
+    "body": "어둠의 루트 모름???",
+    "body_html": "어둠의 루트 모름???",
+    "deleted": false
+  },
+  {
+    "id": "270204544",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:40:35",
+    "depth": 0,
+    "body": "반일충새끼가 유니크로 옷입고 닌텐도 게임하다 딱걸린거랑 똑같은거지?",
+    "body_html": "반일충새끼가 유니크로 옷입고 닌텐도 게임하다 딱걸린거랑 똑같은거지?",
+    "deleted": false
+  },
+  {
+    "id": "270207898",
+    "parent_id": "270204544",
+    "author": "ㅇㅇ",
+    "published": "12.23 21:43:20",
+    "depth": 1,
+    "body": "미국 첨단 스텔스 전투기에 중국 희토류 쓰는거랑 똑같음ㅋㅋ",
+    "body_html": "미국 첨단 스텔스 전투기에 중국 희토류 쓰는거랑 똑같음ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270204869",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 20:46:31",
+    "depth": 0,
+    "body": "드론 채굴하러 간다",
+    "body_html": "드론 채굴하러 간다",
+    "deleted": false
+  },
+  {
+    "id": "270206990",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 21:27:23",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"123\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/4db729781888385e77dbe7ac.jpg\" title=\"123\">",
+    "deleted": false
+  },
+  {
+    "id": "270207143",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 21:30:46",
+    "depth": 0,
+    "body": "드론 루팅하면 엔비디아 칩을 주노 ㄷㄷ",
+    "body_html": "드론 루팅하면 엔비디아 칩을 주노 ㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "270209203",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 22:06:45",
+    "depth": 0,
+    "body": "황회장 : 내 칩이 왜 거기 있죠?",
+    "body_html": "황회장 : 내 칩이 왜 거기 있죠?",
+    "deleted": false
+  },
+  {
+    "id": "270209366",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 22:10:21",
+    "depth": 0,
+    "body": "토니 스타크냐 무슨 ㅋㅋ",
+    "body_html": "토니 스타크냐 무슨 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270214347",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.23 23:38:53",
+    "depth": 0,
+    "body": "오린은 그렇다쳐도 토르가 밧데리로 굴릴수 있는거라고???",
+    "body_html": "오린은 그렇다쳐도 토르가 밧데리로 굴릴수 있는거라고???",
+    "deleted": false
+  },
+  {
+    "id": "270216719",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.24 00:27:08",
+    "depth": 0,
+    "body": "전세계 절반은 엔비디아칩 아니냐 ㅋㅋ",
+    "body_html": "전세계 절반은 엔비디아칩 아니냐 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270218720",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.24 01:08:58",
+    "depth": 0,
+    "body": "중국 넘어가면 이란 러시아 넘어가는 거 뻔한 거지 18 ㅋㅋㅋ",
+    "body_html": "중국 넘어가면 이란 러시아 넘어가는 거 뻔한 거지 18 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270222215",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.24 02:32:04",
+    "depth": 0,
+    "body": "반미하지만 미국 칩은 못 참노 ㅋㅋㅋ",
+    "body_html": "반미하지만 미국 칩은 못 참노 ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270241678",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.24 12:05:10",
+    "depth": 0,
+    "body": "엔비 역대급 실적이 이제야 이해되노\n그냥 돈만 주면 그냥 다 팔았구나",
+    "body_html": "엔비 역대급 실적이 이제야 이해되노\n그냥 돈만 주면 그냥 다 팔았구나",
+    "deleted": false
+  }
+]
