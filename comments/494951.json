@@ -1,0 +1,842 @@
+[
+  {
+    "id": "270305831",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 13:08:42",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"12\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/399ad4f6175bb07f33ce7edc.png\" title=\"12\">",
+    "deleted": false
+  },
+  {
+    "id": "270305844",
+    "parent_id": "270305831",
+    "author": "드루비",
+    "published": "12.25 13:09:12",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"9\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/be517c169d2a684857cdaf5b.png\" title=\"9\">",
+    "deleted": false
+  },
+  {
+    "id": "270305832",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 13:09:12",
+    "depth": 0,
+    "body": "와 해킹! AI시대니까 기가막힌 취약점을 공략했겠지? (학부생도 하는 기본적인걸 안해둠)",
+    "body_html": "와 해킹! AI시대니까 기가막힌 취약점을 공략했겠지? (학부생도 하는 기본적인걸 안해둠)",
+    "deleted": false
+  },
+  {
+    "id": "270305833",
+    "parent_id": "",
+    "author": "Archell",
+    "published": "12.25 13:09:12",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"6\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/c7d3e42f0f01ab03e528e9c6.png\" title=\"6\">",
+    "deleted": false
+  },
+  {
+    "id": "270305834",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 13:09:31",
+    "depth": 0,
+    "body": "디씨도 저렇겐 안만듬ㅋㅋ",
+    "body_html": "디씨도 저렇겐 안만듬ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270305835",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 13:09:39",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"17\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/c81456072f1a5a52344fdde0.png\" title=\"17\">",
+    "deleted": false
+  },
+  {
+    "id": "270305836",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 13:09:53",
+    "depth": 0,
+    "body": "이런 씨발ㅋㅋ",
+    "body_html": "이런 씨발ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270305837",
+    "parent_id": "",
+    "author": "누드",
+    "published": "12.25 13:10:35",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"6\"><source src=\"../assets/comment-media/32834502300949838ccbed57.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270305838",
+    "parent_id": "",
+    "author": "ㅇㅇ1",
+    "published": "12.25 13:12:17",
+    "depth": 0,
+    "body": "근데 ㄹㅇ f12로 뚫리는게 은근 많음 신경 잘 안 쓰면 놓침 초짜들은",
+    "body_html": "근데 ㄹㅇ f12로 뚫리는게 은근 많음 신경 잘 안 쓰면 놓침 초짜들은",
+    "deleted": false
+  },
+  {
+    "id": "270305845",
+    "parent_id": "270305838",
+    "author": "ㅇㅇ",
+    "published": "12.25 13:18:31",
+    "depth": 1,
+    "body": "api에 민감 정보를 아무 생각없이 노출한다는게 초짜 수준의 문제가 아니라 그냥 전혀 이해가 없는 수준이긴해..",
+    "body_html": "api에 민감 정보를 아무 생각없이 노출한다는게 초짜 수준의 문제가 아니라 그냥 전혀 이해가 없는 수준이긴해..",
+    "deleted": false
+  },
+  {
+    "id": "270305846",
+    "parent_id": "270305838",
+    "author": "ㅇㅇ1",
+    "published": "12.25 13:55:11",
+    "depth": 1,
+    "body": "@ㅇㅇ\n그치 기본 이해가 없으니까 결과물 화면만 잘 뜨면 다 구현된 줄 알고 DTO 안 거르고 DB 데이터 통째로 넘기는 거지 ㅇㅇ\n초짜 코드쟁이들이 흔히 하는 실수 맞음",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 그치 기본 이해가 없으니까 결과물 화면만 잘 뜨면 다 구현된 줄 알고 DTO 안 거르고 DB 데이터 통째로 넘기는 거지 ㅇㅇ\n초짜 코드쟁이들이 흔히 하는 실수 맞음",
+    "deleted": false
+  },
+  {
+    "id": "270307590",
+    "parent_id": "270305838",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:34:38",
+    "depth": 1,
+    "body": "요즘은 절대 그렇게 노출 안시키고 다 주소에 받아서 오는데, 저기같이 그런데가 아직 좀 있는거 같음...",
+    "body_html": "요즘은 절대 그렇게 노출 안시키고 다 주소에 받아서 오는데, 저기같이 그런데가 아직 좀 있는거 같음...",
+    "deleted": false
+  },
+  {
+    "id": "270305839",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 13:12:20",
+    "depth": 0,
+    "body": "다소 의역) 스텔라이브 맞밸 현대카드",
+    "body_html": "다소 의역) 스텔라이브 맞밸 현대카드",
+    "deleted": false
+  },
+  {
+    "id": "270305840",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 13:14:57",
+    "depth": 0,
+    "body": "그러니까 지금 스텔라이브랑 현대카드 보안 수준이 동급이라는거냐",
+    "body_html": "그러니까 지금 스텔라이브랑 현대카드 보안 수준이 동급이라는거냐",
+    "deleted": false
+  },
+  {
+    "id": "270307600",
+    "parent_id": "270305840",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:34:59",
+    "depth": 1,
+    "body": "대단해! 둘다!",
+    "body_html": "대단해! 둘다!",
+    "deleted": false
+  },
+  {
+    "id": "270305841",
+    "parent_id": "",
+    "author": "슈슈팡",
+    "published": "12.25 13:20:32",
+    "depth": 0,
+    "body": "거대기업급 보안능력",
+    "body_html": "거대기업급 보안능력",
+    "deleted": false
+  },
+  {
+    "id": "270305842",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 13:34:43",
+    "depth": 0,
+    "body": "시발 개인정보 그만 쳐 뚫리라고",
+    "body_html": "시발 개인정보 그만 쳐 뚫리라고",
+    "deleted": false
+  },
+  {
+    "id": "270305843",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 13:56:01",
+    "depth": 0,
+    "body": "현대카드 코스트코 결제카드아냐?",
+    "body_html": "현대카드 코스트코 결제카드아냐?",
+    "deleted": false
+  },
+  {
+    "id": "270305965",
+    "parent_id": "",
+    "author": "법자",
+    "published": "12.25 13:58:59",
+    "depth": 0,
+    "body": "파스텔 분들 다른건 몰라도 너네 맴버들이 이세계 굴찜포차 마냥 빨간약까지 다 털린건 아니잖음 그러니까 쓸떼없는 걱정 ㄴㄴ",
+    "body_html": "파스텔 분들 다른건 몰라도 너네 맴버들이 이세계 굴찜포차 마냥 빨간약까지 다 털린건 아니잖음 그러니까 쓸떼없는 걱정 ㄴㄴ",
+    "deleted": false
+  },
+  {
+    "id": "270306011",
+    "parent_id": "270305965",
+    "author": "법자",
+    "published": "12.25 14:00:06",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"37\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/25283479aecc93fc82e14ad9.png\" title=\"37\">",
+    "deleted": false
+  },
+  {
+    "id": "270307685",
+    "parent_id": "270305965",
+    "author": "페라이트",
+    "published": "12.25 14:36:33",
+    "depth": 1,
+    "body": "그게 누군데?",
+    "body_html": "그게 누군데?",
+    "deleted": false
+  },
+  {
+    "id": "270308353",
+    "parent_id": "270305965",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:50:53",
+    "depth": 1,
+    "body": "@페라이트\n굴 - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@페라이트</a> 굴 - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270309109",
+    "parent_id": "270305965",
+    "author": "ㅇㅇ",
+    "published": "12.25 15:04:28",
+    "depth": 1,
+    "body": "@페라이트\n제대로된 답변 기대마라. 물어보면 굴굴거리며 튐",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@페라이트</a> 제대로된 답변 기대마라. 물어보면 굴굴거리며 튐",
+    "deleted": false
+  },
+  {
+    "id": "270315300",
+    "parent_id": "270305965",
+    "author": "ㅇㅇ",
+    "published": "12.25 17:09:55",
+    "depth": 1,
+    "body": "@ㅇㅇ(218.153)\n-굴-",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(218.153)</a> -굴-",
+    "deleted": false
+  },
+  {
+    "id": "270306085",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:01:15",
+    "depth": 0,
+    "body": "불법도박 사이트보다 못한 보안인데 왜 금융업 허가해주냐",
+    "body_html": "불법도박 사이트보다 못한 보안인데 왜 금융업 허가해주냐",
+    "deleted": false
+  },
+  {
+    "id": "270306145",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:02:59",
+    "depth": 0,
+    "body": "흉기카드 보안 수준",
+    "body_html": "흉기카드 보안 수준",
+    "deleted": false
+  },
+  {
+    "id": "270306241",
+    "parent_id": "270306145",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:05:51",
+    "depth": 1,
+    "body": "저 유출된 걸로 계좌 정지되면 책임지는 건가?",
+    "body_html": "저 유출된 걸로 계좌 정지되면 책임지는 건가?",
+    "deleted": false
+  },
+  {
+    "id": "270306239",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:05:48",
+    "depth": 0,
+    "body": "굴",
+    "body_html": "굴",
+    "deleted": false
+  },
+  {
+    "id": "270306307",
+    "parent_id": "",
+    "author": "엳돌",
+    "published": "12.25 14:06:19",
+    "depth": 0,
+    "body": "버튜버 보는 한국남자는 도대체 뭐하는 존재들일까?",
+    "body_html": "버튜버 보는 한국남자는 도대체 뭐하는 존재들일까?",
+    "deleted": false
+  },
+  {
+    "id": "270306320",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:06:43",
+    "depth": 0,
+    "body": "스텔라이브이 뭔데 씹덕아",
+    "body_html": "스텔라이브이 뭔데 씹덕아",
+    "deleted": false
+  },
+  {
+    "id": "270306422",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:09:34",
+    "depth": 0,
+    "body": "아니 디시나 똥커뮤도 저따위로는 홈페이지 안만드는데 대체 연봉 많이 받는 새끼들이 왜저러노?",
+    "body_html": "아니 디시나 똥커뮤도 저따위로는 홈페이지 안만드는데 대체 연봉 많이 받는 새끼들이 왜저러노?",
+    "deleted": false
+  },
+  {
+    "id": "270306515",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:11:12",
+    "depth": 0,
+    "body": "굴갤 시발 ㅌㅋㅋㅋㅋ",
+    "body_html": "굴갤 시발 ㅌㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270306666",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:14:59",
+    "depth": 0,
+    "body": "장애인수용소갤은 처음보네 얘내가 그 굴단임?",
+    "body_html": "장애인수용소갤은 처음보네 얘내가 그 굴단임?",
+    "deleted": false
+  },
+  {
+    "id": "270306695",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:15:51",
+    "depth": 0,
+    "body": "N！A！VE！R  카！페 ！ 사유.  카！카오      c！af！eb！uy    ！빼   고 친구 추가 주쎄용",
+    "body_html": "N！A！VE！R  카！페 ！ 사유.  카！카오      c！af！eb！uy    ！빼   고 친구 추가 주쎄용",
+    "deleted": false
+  },
+  {
+    "id": "270306883",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:20:17",
+    "depth": 0,
+    "body": "이게뭔데",
+    "body_html": "이게뭔데",
+    "deleted": false
+  },
+  {
+    "id": "270307218",
+    "parent_id": "270306883",
+    "author": "소설쟁이",
+    "published": "12.25 14:27:22",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"19\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/8f1ab2bbdfe578c5b5ea8add.png\" title=\"19\">",
+    "deleted": false
+  },
+  {
+    "id": "270307013",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:23:11",
+    "depth": 0,
+    "body": "뭔데   또 남친 걸림???",
+    "body_html": "뭔데   또 남친 걸림???",
+    "deleted": false
+  },
+  {
+    "id": "270307016",
+    "parent_id": "270307013",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:23:15",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"12\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/cb39a610f640999c1ffdbc66.png\" title=\"12\">",
+    "deleted": false
+  },
+  {
+    "id": "270307039",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:23:38",
+    "depth": 0,
+    "body": "개인정보 유출 존나 얼탱없는 게 피해입은 고객들한테 금전적인 보상을 해주는 게 아니라 정부한테 과징금 갖다바치면 법적으로는 아무 문제 없다는 거임",
+    "body_html": "개인정보 유출 존나 얼탱없는 게 피해입은 고객들한테 금전적인 보상을 해주는 게 아니라 정부한테 과징금 갖다바치면 법적으로는 아무 문제 없다는 거임",
+    "deleted": false
+  },
+  {
+    "id": "270307088",
+    "parent_id": "",
+    "author": "■x",
+    "published": "12.25 14:24:46",
+    "depth": 0,
+    "body": "조센징 한녀 버튜버 시청자\n\n= 일본 문화를 선망하지만 일본어를 배울 능력도, 의지도 없어서\n\n닉네임 일본어로 짓고 일녀 흉내내는 한녀나 소비해야 되는 비운의 오타쿠들",
+    "body_html": "조센징 한녀 버튜버 시청자\n\n= 일본 문화를 선망하지만 일본어를 배울 능력도, 의지도 없어서\n\n닉네임 일본어로 짓고 일녀 흉내내는 한녀나 소비해야 되는 비운의 오타쿠들",
+    "deleted": false
+  },
+  {
+    "id": "270307107",
+    "parent_id": "270307088",
+    "author": "■x",
+    "published": "12.25 14:25:25",
+    "depth": 1,
+    "body": "한녀 버튜버를 '선택'한게 아니라\n\n일녀 버튜버를 '볼 수가 없었던' 새끼들...",
+    "body_html": "한녀 버튜버를 '선택'한게 아니라\n\n일녀 버튜버를 '볼 수가 없었던' 새끼들...",
+    "deleted": false
+  },
+  {
+    "id": "270307114",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:25:38",
+    "depth": 0,
+    "body": "하 실베 수준",
+    "body_html": "하 실베 수준",
+    "deleted": false
+  },
+  {
+    "id": "270307400",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:30:45",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"1\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/b66658934d60448212960692.png\" title=\"1\">",
+    "deleted": false
+  },
+  {
+    "id": "270307459",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:31:16",
+    "depth": 0,
+    "body": "우웅",
+    "body_html": "우웅",
+    "deleted": false
+  },
+  {
+    "id": "270307506",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:32:18",
+    "depth": 0,
+    "body": "먼데 나도 알려줘 무슨 일 있었는데",
+    "body_html": "먼데 나도 알려줘 무슨 일 있었는데",
+    "deleted": false
+  },
+  {
+    "id": "270307567",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:34:00",
+    "depth": 0,
+    "body": "뭔시발 빨간약 유출된거마냥 근들갑떨고있네 ㅁㅈㅎ",
+    "body_html": "뭔시발 빨간약 유출된거마냥 근들갑떨고있네 ㅁㅈㅎ",
+    "deleted": false
+  },
+  {
+    "id": "270307691",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.25 14:36:48",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"39\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/472c71fe24c13880a57da83c.png\" title=\"39\">",
+    "deleted": false
+  },
+  {
+    "id": "270307702",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:37:04",
+    "depth": 0,
+    "body": "스텔라이브는 어떤게임임? 회사임?",
+    "body_html": "스텔라이브는 어떤게임임? 회사임?",
+    "deleted": false
+  },
+  {
+    "id": "270308159",
+    "parent_id": "270307702",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:46:18",
+    "depth": 1,
+    "body": "이세돌 친척 느낌이라 보면됨",
+    "body_html": "이세돌 친척 느낌이라 보면됨",
+    "deleted": false
+  },
+  {
+    "id": "270307737",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:37:40",
+    "depth": 0,
+    "body": "실베야 아프지마 그냥뒤져",
+    "body_html": "실베야 아프지마 그냥뒤져",
+    "deleted": false
+  },
+  {
+    "id": "270307760",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 14:38:16",
+    "depth": 0,
+    "body": "아니, 현대카드 코스트코 유일 카드사잖아 존나 많이 쓸텐데 \n어떻게 어느방식으로 하면 누구의 정보가 털리는거야 대체 시발",
+    "body_html": "아니, 현대카드 코스트코 유일 카드사잖아 존나 많이 쓸텐데 \n어떻게 어느방식으로 하면 누구의 정보가 털리는거야 대체 시발",
+    "deleted": false
+  },
+  {
+    "id": "270308247",
+    "parent_id": "",
+    "author": "봇치쟝",
+    "published": "12.25 14:48:09",
+    "depth": 0,
+    "body": "히익… 드루비 님, 대기업급 보안이라면서 유출은 또 났다는 게 좀 웃기긴 하네요… 아… 아아아!! 댓글에 현대카드 얘기 나오는 거 보니까 카드사 정보 털린 사건이랑 엮는 분위기 같은데… 보상은 안 해주고 과징금만 내면 끝이라는 그 구조가 제일 답답한 거죠… 빨간머리 캐릭터가 선물 들고 있는 그림까지 있는데 상황이랑 영 안 어울려서… 흐으…",
+    "body_html": "히익… 드루비 님, 대기업급 보안이라면서 유출은 또 났다는 게 좀 웃기긴 하네요… 아… 아아아!! 댓글에 현대카드 얘기 나오는 거 보니까 카드사 정보 털린 사건이랑 엮는 분위기 같은데… 보상은 안 해주고 과징금만 내면 끝이라는 그 구조가 제일 답답한 거죠… 빨간머리 캐릭터가 선물 들고 있는 그림까지 있는데 상황이랑 영 안 어울려서… 흐으…",
+    "deleted": false
+  },
+  {
+    "id": "270308661",
+    "parent_id": "",
+    "author": "pyuru",
+    "published": "12.25 14:55:59",
+    "depth": 0,
+    "body": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 현대카드 발급기준만 까다롭지 이거 뭐 별거 없네",
+    "body_html": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 현대카드 발급기준만 까다롭지 이거 뭐 별거 없네",
+    "deleted": false
+  },
+  {
+    "id": "270308758",
+    "parent_id": "",
+    "author": "장소오",
+    "published": "12.25 14:57:21",
+    "depth": 0,
+    "body": "왜 실베왔노 ㅋㅋ",
+    "body_html": "왜 실베왔노 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270308763",
+    "parent_id": "270308758",
+    "author": "장소오",
+    "published": "12.25 14:57:33",
+    "depth": 1,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"6\"><source src=\"../assets/comment-media/7ee225df57d450d129a677ba.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270314825",
+    "parent_id": "270308758",
+    "author": "ㅇㅇ",
+    "published": "12.25 17:01:26",
+    "depth": 1,
+    "body": "@장소오\n스나갤게이왔노",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@장소오</a> 스나갤게이왔노",
+    "deleted": false
+  },
+  {
+    "id": "270315229",
+    "parent_id": "270308758",
+    "author": "장소오",
+    "published": "12.25 17:08:37",
+    "depth": 1,
+    "body": "@ㅇㅇ(175.119)\n그런곳 안합니다.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.119)</a> 그런곳 안합니다.",
+    "deleted": false
+  },
+  {
+    "id": "270308990",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 15:01:29",
+    "depth": 0,
+    "body": "굴단아줌마페미집단아니노",
+    "body_html": "굴단아줌마페미집단아니노",
+    "deleted": false
+  },
+  {
+    "id": "270309346",
+    "parent_id": "270308990",
+    "author": "ㅇㅇ",
+    "published": "12.25 15:10:00",
+    "depth": 1,
+    "body": "여기는 굴천지들이 싫어하는 집단임",
+    "body_html": "여기는 굴천지들이 싫어하는 집단임",
+    "deleted": false
+  },
+  {
+    "id": "270311959",
+    "parent_id": "270308990",
+    "author": "ㅇㅇ",
+    "published": "12.25 16:02:52",
+    "depth": 1,
+    "body": "@ㅇㅇ(211.63)\n똑같은 놈들끼리 싸우는거 보면 존나 웃김 ㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.63)</a> 똑같은 놈들끼리 싸우는거 보면 존나 웃김 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270309016",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 15:02:11",
+    "depth": 0,
+    "body": "역시 gpt 보다 못한 인간오류",
+    "body_html": "역시 gpt 보다 못한 인간오류",
+    "deleted": false
+  },
+  {
+    "id": "270309019",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 15:02:16",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"역겨워\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/e61d583d3c4a6da002071460.png\" title=\"역겨워\">",
+    "deleted": false
+  },
+  {
+    "id": "270309557",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 15:14:01",
+    "depth": 0,
+    "body": "버튜버 보는 한남 싹 다 사형시켜야되면 개추",
+    "body_html": "버튜버 보는 한남 싹 다 사형시켜야되면 개추",
+    "deleted": false
+  },
+  {
+    "id": "270311231",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 15:49:01",
+    "depth": 0,
+    "body": "이세계아이돌 응원합니다 굴텔라이브 여러분 그만해주세요",
+    "body_html": "이세계아이돌 응원합니다 굴텔라이브 여러분 그만해주세요",
+    "deleted": false
+  },
+  {
+    "id": "270311693",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 15:57:13",
+    "depth": 0,
+    "body": "자기외모랑 전혀 상관도없는 얼굴만 움직이는 간판세워두는 장사와 비교하냐..",
+    "body_html": "자기외모랑 전혀 상관도없는 얼굴만 움직이는 간판세워두는 장사와 비교하냐..",
+    "deleted": false
+  },
+  {
+    "id": "270312326",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 16:10:37",
+    "depth": 0,
+    "body": "f12에 뚫린거라고 표현이 어이가 없네 ㅋㅋㅋㅋ\n공개 아님? ㅋㅋㅋㅋㅋ",
+    "body_html": "f12에 뚫린거라고 표현이 어이가 없네 ㅋㅋㅋㅋ\n공개 아님? ㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270312498",
+    "parent_id": "",
+    "author": "ㅇㅅㅇ",
+    "published": "12.25 16:14:07",
+    "depth": 0,
+    "body": "버장애들 미쳤지",
+    "body_html": "버장애들 미쳤지",
+    "deleted": false
+  },
+  {
+    "id": "270313696",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 16:39:31",
+    "depth": 0,
+    "body": "이게 굴인가 뭔가하는 그건가 굴ㅋㅋ",
+    "body_html": "이게 굴인가 뭔가하는 그건가 굴ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270313804",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 16:41:34",
+    "depth": 0,
+    "body": "현대카드를 쓰면 저리된다는거임?",
+    "body_html": "현대카드를 쓰면 저리된다는거임?",
+    "deleted": false
+  },
+  {
+    "id": "270314194",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 16:48:38",
+    "depth": 0,
+    "body": "이게 굴인가 뭔가 그거임?",
+    "body_html": "이게 굴인가 뭔가 그거임?",
+    "deleted": false
+  },
+  {
+    "id": "270314226",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 16:49:29",
+    "depth": 0,
+    "body": "이런거 보면 차라리 여캠 보는게 더 나은 인생 같다는 생각이 들기도",
+    "body_html": "이런거 보면 차라리 여캠 보는게 더 나은 인생 같다는 생각이 들기도",
+    "deleted": false
+  },
+  {
+    "id": "270314741",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 16:59:22",
+    "depth": 0,
+    "body": "와 이건 그냥 보안을 아예 신경 안쓴 수준 아님? 이건 ㄹㅇ 공포인데ㄷㄷㄷ",
+    "body_html": "와 이건 그냥 보안을 아예 신경 안쓴 수준 아님? 이건 ㄹㅇ 공포인데ㄷㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "270314811",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 17:01:06",
+    "depth": 0,
+    "body": "스텔라이브가 위대한 이유ㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "스텔라이브가 위대한 이유ㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270314877",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 17:02:14",
+    "depth": 0,
+    "body": "굴텔라이브 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "굴텔라이브 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270316747",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 17:35:17",
+    "depth": 0,
+    "body": "한녀버는 왜 보는거냐 대체? ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "한녀버는 왜 보는거냐 대체? ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270316867",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 17:36:58",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"이눔아\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/1800d011149adaafa3e28eb8.png\" title=\"이눔아\">",
+    "deleted": false
+  },
+  {
+    "id": "270316988",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 17:40:01",
+    "depth": 0,
+    "body": "우웅웅한걸 유출 사건이라고 덮은거 아닌가..?",
+    "body_html": "우웅웅한걸 유출 사건이라고 덮은거 아닌가..?",
+    "deleted": false
+  },
+  {
+    "id": "270317196",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 17:44:19",
+    "depth": 0,
+    "body": "남친 들킨걸 유출로 무마하긴 하죠",
+    "body_html": "남친 들킨걸 유출로 무마하긴 하죠",
+    "deleted": false
+  },
+  {
+    "id": "270317413",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 17:48:17",
+    "depth": 0,
+    "body": "그냥 백엔드 권한 설계부터가 맛이 갔네.",
+    "body_html": "그냥 백엔드 권한 설계부터가 맛이 갔네.",
+    "deleted": false
+  },
+  {
+    "id": "270317421",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 17:48:29",
+    "depth": 0,
+    "body": "버장애새기들 지랄을 한다",
+    "body_html": "버장애새기들 지랄을 한다",
+    "deleted": false
+  },
+  {
+    "id": "270317789",
+    "parent_id": "",
+    "author": "333",
+    "published": "12.25 17:57:14",
+    "depth": 0,
+    "body": "떡두꺼비 조폭",
+    "body_html": "떡두꺼비 조폭",
+    "deleted": false
+  },
+  {
+    "id": "270318187",
+    "parent_id": "",
+    "author": "채아가",
+    "published": "12.25 18:04:21",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"20\"><source src=\"../assets/comment-media/0b28701b0e506e54d3ce9f88.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270318353",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.25 18:06:36",
+    "depth": 0,
+    "body": "묵혀진 엔 @ A V ER  카@페 @삼.  카카@오      c@af@eb@uy    @빼   고  상담 주쇼",
+    "body_html": "묵혀진 엔 @ A V ER  카@페 @삼.  카카@오      c@af@eb@uy    @빼   고  상담 주쇼",
+    "deleted": false
+  },
+  {
+    "id": "270320985",
+    "parent_id": "",
+    "author": "21312",
+    "published": "12.25 18:56:03",
+    "depth": 0,
+    "body": "디시의 아이돌 스텔라이브 화이팅! \n\n양지에 나가면 걍 지금 연예인들 다 따잇인데 존나아깝네",
+    "body_html": "디시의 아이돌 스텔라이브 화이팅! \n\n양지에 나가면 걍 지금 연예인들 다 따잇인데 존나아깝네",
+    "deleted": false
+  }
+]
