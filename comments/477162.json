@@ -1000,6 +1000,76 @@
     "deleted": false
   },
   {
+    "id": "267539624",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 13:28:45",
+    "depth": 0,
+    "body": "왜 초등학교 운동회나 전전했는지 알거같네",
+    "body_html": "왜 초등학교 운동회나 전전했는지 알거같네",
+    "deleted": false
+  },
+  {
+    "id": "267539716",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 13:30:50",
+    "depth": 0,
+    "body": "실력은 개좆도 없고 무대, 곡은 1도 화제도 안되는데 유행어 몇개 처날리면 빨아주는 아이돌이 인기라니 케이팝의 종말이다",
+    "body_html": "실력은 개좆도 없고 무대, 곡은 1도 화제도 안되는데 유행어 몇개 처날리면 빨아주는 아이돌이 인기라니 케이팝의 종말이다",
+    "deleted": false
+  },
+  {
+    "id": "267539818",
+    "parent_id": "267539716",
+    "author": "ㅇㅇ",
+    "published": "11.09 13:32:31",
+    "depth": 1,
+    "body": "ㄱㅊ 일시적인 현상임 얼마 못감 그냥 한시적 유행 같은 거임",
+    "body_html": "ㄱㅊ 일시적인 현상임 얼마 못감 그냥 한시적 유행 같은 거임",
+    "deleted": false
+  },
+  {
+    "id": "267540414",
+    "parent_id": "267539716",
+    "author": "ㅇㅇ",
+    "published": "11.09 13:43:05",
+    "depth": 1,
+    "body": "이건 오만해진거라고 봐야 된다.k팝에서 안무가 틀린다는건 k팝이 아니고  유랑극단이지",
+    "body_html": "이건 오만해진거라고 봐야 된다.k팝에서 안무가 틀린다는건 k팝이 아니고  유랑극단이지",
+    "deleted": false
+  },
+  {
+    "id": "267541522",
+    "parent_id": "267539716",
+    "author": "ㅇㅇ",
+    "published": "11.09 13:57:40",
+    "depth": 1,
+    "body": "ㄹㅇ 리센느가 KPOP를 종말 시키고 있긴함ㅋㅋㅋ",
+    "body_html": "ㄹㅇ 리센느가 KPOP를 종말 시키고 있긴함ㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "267539884",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 13:33:56",
+    "depth": 0,
+    "body": "아줌마들이 현 1황임을 또 인증해주네ㅋㅋㅋㅋ",
+    "body_html": "아줌마들이 현 1황임을 또 인증해주네ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "267539940",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 13:35:13",
+    "depth": 0,
+    "body": "씹포티들이 환장하는 좆센좆이네?",
+    "body_html": "씹포티들이 환장하는 좆센좆이네?",
+    "deleted": false
+  },
+  {
     "id": "267539941",
     "parent_id": "",
     "author": "ㅇㅇ",
@@ -1270,16 +1340,6 @@
     "deleted": false
   },
   {
-    "id": "267547135",
-    "parent_id": "267542090",
-    "author": "ㅇㅇ",
-    "published": "11.09 15:36:43",
-    "depth": 1,
-    "body": "@ㅇㅇ(122.202)\n아이돌은 춤추고 노래하는게 본업이 아니고 대중에게 귀여움받고 우러름받는게 본업이에요 아줌마\n본질을 착각하면 안됨",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(122.202)</a> 아이돌은 춤추고 노래하는게 본업이 아니고 대중에게 귀여움받고 우러름받는게 본업이에요 아줌마\n본질을 착각하면 안됨",
-    "deleted": false
-  },
-  {
     "id": "267547380",
     "parent_id": "267542090",
     "author": "ㅇㅇ",
@@ -1287,16 +1347,6 @@
     "depth": 1,
     "body": "@ㅇㅇ\n센저씨들 ㄹㅇ 심각한 수준이네...",
     "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 센저씨들 ㄹㅇ 심각한 수준이네...",
-    "deleted": false
-  },
-  {
-    "id": "267547504",
-    "parent_id": "267542090",
-    "author": "ㅇㅇ",
-    "published": "11.09 15:44:39",
-    "depth": 1,
-    "body": "@ㅇㅇ(122.202)\n유튜버들한테 광고 다털리고 브랜드평판 이슈 다 털리니까 부들부들함?ㅋㅋㅋ",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(122.202)</a> 유튜버들한테 광고 다털리고 브랜드평판 이슈 다 털리니까 부들부들함?ㅋㅋㅋ",
     "deleted": false
   },
   {
@@ -1397,16 +1447,6 @@
     "depth": 0,
     "body": "얘네는 안원잘부 원툴임",
     "body_html": "얘네는 안원잘부 원툴임",
-    "deleted": false
-  },
-  {
-    "id": "267547391",
-    "parent_id": "267543457",
-    "author": "ㅇㅇ",
-    "published": "11.09 15:41:49",
-    "depth": 1,
-    "body": "아놀드 슈왈츠제네거도 터미네이터 원툴이긴 함",
-    "body_html": "아놀드 슈왈츠제네거도 터미네이터 원툴이긴 함",
     "deleted": false
   },
   {
@@ -1620,16 +1660,6 @@
     "deleted": false
   },
   {
-    "id": "267547357",
-    "parent_id": "267543809",
-    "author": "ㅇㅇ",
-    "published": "11.09 15:41:10",
-    "depth": 1,
-    "body": "@ㅇㅇ(118.235)\n근데 그 유튜버한테 긁히는 이유는 뭐임? 고고한 실력파 '아이돌그룹' 계속 빠시면 되는거 아님? \n왜 하류문화인 유튜버들한테 따여놓고 긁히는거임",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> 근데 그 유튜버한테 긁히는 이유는 뭐임? 고고한 실력파 '아이돌그룹' 계속 빠시면 되는거 아님? \n왜 하류문화인 유튜버들한테 따여놓고 긁히는거임",
-    "deleted": false
-  },
-  {
     "id": "267547627",
     "parent_id": "267543809",
     "author": "ㅇㅇ",
@@ -1637,16 +1667,6 @@
     "depth": 1,
     "body": "@ㅇㅇ\n? 대중의 시선으로 실력 부족이라고 평가하는 건데 내가 왜 긁혀.. 정작 긁힌 건 본인이면서...",
     "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> ? 대중의 시선으로 실력 부족이라고 평가하는 건데 내가 왜 긁혀.. 정작 긁힌 건 본인이면서...",
-    "deleted": false
-  },
-  {
-    "id": "267547715",
-    "parent_id": "267543809",
-    "author": "ㅇㅇ",
-    "published": "11.09 15:48:44",
-    "depth": 1,
-    "body": "@ㅇㅇ(118.235)\n느그돌들 광고 평판 다 털려서 긁혔으니까 부득부득 이악물고 평가를 하시잖아요\n... 붙이면서 한심하다는 말투 쓴다고 안 긁힌건 아니랍니다",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(118.235)</a> 느그돌들 광고 평판 다 털려서 긁혔으니까 부득부득 이악물고 평가를 하시잖아요\n... 붙이면서 한심하다는 말투 쓴다고 안 긁힌건 아니랍니다",
     "deleted": false
   },
   {
@@ -1780,16 +1800,6 @@
     "deleted": false
   },
   {
-    "id": "267547216",
-    "parent_id": "267546254",
-    "author": "ㅇㅇ",
-    "published": "11.09 15:38:42",
-    "depth": 1,
-    "body": "알빠임? 아이돌이 귀여우면 그만이지\n칼군무 보고싶으면 백조의 호수를 쳐보러가던 중국기예단 공연 보러가던지ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-    "body_html": "알빠임? 아이돌이 귀여우면 그만이지\n칼군무 보고싶으면 백조의 호수를 쳐보러가던 중국기예단 공연 보러가던지ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-    "deleted": false
-  },
-  {
     "id": "267573009",
     "parent_id": "267546254",
     "author": "ㅇㅇ",
@@ -1900,16 +1910,6 @@
     "deleted": false
   },
   {
-    "id": "267547418",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 15:42:27",
-    "depth": 0,
-    "body": "애초에 칼군무 타령하며 실력파 고고한 티내던 그 1타기획사 그룹들 몰락한게 도대체 몇년전인데 아직까지 칼군무타령하는 아줌마들은 도대체 무슨 자격지심으로 둘둘 말린거임\n요즘 아이돌은 대중하고 친근하고 애교부리고 귀여움받는게 1순위임\n열심히 칼각 맞춰서 브랜드평판 1위 따드시던가 ㅋㅋㅋㅋ",
-    "body_html": "애초에 칼군무 타령하며 실력파 고고한 티내던 그 1타기획사 그룹들 몰락한게 도대체 몇년전인데 아직까지 칼군무타령하는 아줌마들은 도대체 무슨 자격지심으로 둘둘 말린거임\n요즘 아이돌은 대중하고 친근하고 애교부리고 귀여움받는게 1순위임\n열심히 칼각 맞춰서 브랜드평판 1위 따드시던가 ㅋㅋㅋㅋ",
-    "deleted": false
-  },
-  {
     "id": "267547620",
     "parent_id": "",
     "author": "ㅇㅇ",
@@ -1997,6 +1997,106 @@
     "depth": 1,
     "body": "빅뱅은 춤을 잘추는데 자기 필대로 추는거고 저건 뚝딱이가 버벅 거리는거고 병신아 너도 대중이였을때는 나랑 같은 이야기 했을거다 근데 나이 처먹고 빠순이 짓 하느라 눈이 돌아벌인거임. 정신 차리면 존나 현타 올듯 ㅋㅋㅋㅋ",
     "body_html": "빅뱅은 춤을 잘추는데 자기 필대로 추는거고 저건 뚝딱이가 버벅 거리는거고 병신아 너도 대중이였을때는 나랑 같은 이야기 했을거다 근데 나이 처먹고 빠순이 짓 하느라 눈이 돌아벌인거임. 정신 차리면 존나 현타 올듯 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "267537203",
+    "parent_id": "267536094",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:50:14",
+    "depth": 1,
+    "body": "@ㅇㅇ(1.247)\n그 앨범 몇십 몇백장씩사고 쟤네한테 호구처럼 지갑여는애들은 다 포티횽처럼 생각안해요",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(1.247)</a> 그 앨범 몇십 몇백장씩사고 쟤네한테 호구처럼 지갑여는애들은 다 포티횽처럼 생각안해요",
+    "deleted": false
+  },
+  {
+    "id": "267538223",
+    "parent_id": "267536094",
+    "author": "ㅇㅇ",
+    "published": "11.09 13:01:32",
+    "depth": 1,
+    "body": "@ㅇㅇ(1.247)\n저게 어린애들이면 귀엽기라도 하는데 부녀회줌 같은 성형녀들이 저러고 있으니 불쾌하고 기괴해보이는 거예요",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(1.247)</a> 저게 어린애들이면 귀엽기라도 하는데 부녀회줌 같은 성형녀들이 저러고 있으니 불쾌하고 기괴해보이는 거예요",
+    "deleted": false
+  },
+  {
+    "id": "267538545",
+    "parent_id": "267536094",
+    "author": "ㅇㅇ",
+    "published": "11.09 13:07:09",
+    "depth": 1,
+    "body": "기분이 좋아지게 해주는 akb보면 되겠넹",
+    "body_html": "기분이 좋아지게 해주는 akb보면 되겠넹",
+    "deleted": false
+  },
+  {
+    "id": "267538686",
+    "parent_id": "267536094",
+    "author": "ㅇㅇ",
+    "published": "11.09 13:09:48",
+    "depth": 1,
+    "body": "@ㅇㅇ(1.247)\n패션쇼가는것도 끕이되야가는거지 지들이 가고싶어서 가는줄아나",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(1.247)</a> 패션쇼가는것도 끕이되야가는거지 지들이 가고싶어서 가는줄아나",
+    "deleted": false
+  },
+  {
+    "id": "267539389",
+    "parent_id": "267536094",
+    "author": "ㅇㅇ",
+    "published": "11.09 13:23:02",
+    "depth": 1,
+    "body": "에스파 윈터봐라 ㅈㄴ멋있긴하드라",
+    "body_html": "에스파 윈터봐라 ㅈㄴ멋있긴하드라",
+    "deleted": false
+  },
+  {
+    "id": "267536150",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:36:35",
+    "depth": 0,
+    "body": "저거 ai 영상 아닌거 인증 영상임.\n\n아무튼 그럼",
+    "body_html": "저거 ai 영상 아닌거 인증 영상임.\n\n아무튼 그럼",
+    "deleted": false
+  },
+  {
+    "id": "267536152",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:36:39",
+    "depth": 0,
+    "body": "웃음을 주는 퍼포먼스다 역시 1황 맞네",
+    "body_html": "웃음을 주는 퍼포먼스다 역시 1황 맞네",
+    "deleted": false
+  },
+  {
+    "id": "267536308",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:39:19",
+    "depth": 0,
+    "body": "원이는 아이돌 아니고 유튜버다",
+    "body_html": "원이는 아이돌 아니고 유튜버다",
+    "deleted": false
+  },
+  {
+    "id": "267536325",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:39:28",
+    "depth": 0,
+    "body": "정신병자들 득실대는 갤에서 까대는거보니 뜨긴 겁나 뜬게 사실인가보노",
+    "body_html": "정신병자들 득실대는 갤에서 까대는거보니 뜨긴 겁나 뜬게 사실인가보노",
+    "deleted": false
+  },
+  {
+    "id": "267537360",
+    "parent_id": "267536325",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:52:55",
+    "depth": 1,
+    "body": "못 하는건 사실이잖아...",
+    "body_html": "못 하는건 사실이잖아...",
     "deleted": false
   },
   {
@@ -2170,16 +2270,6 @@
     "deleted": false
   },
   {
-    "id": "267554675",
-    "parent_id": "267536749",
-    "author": "ㅇㅇ",
-    "published": "11.09 17:32:33",
-    "depth": 1,
-    "body": "그럼 그 중학생 학예회하는애들 데려다가 광고쓸어먹고 브랜드 다 쓸어먹으면 되는걸 왜안하고있음?\n대형소속사들은 다 븅신저능아들밖에 없음?",
-    "body_html": "그럼 그 중학생 학예회하는애들 데려다가 광고쓸어먹고 브랜드 다 쓸어먹으면 되는걸 왜안하고있음?\n대형소속사들은 다 븅신저능아들밖에 없음?",
-    "deleted": false
-  },
-  {
     "id": "267536755",
     "parent_id": "",
     "author": "ㅇㅇ",
@@ -2247,16 +2337,6 @@
     "depth": 0,
     "body": "역주행으로 반짝해야하는데 인기가 계속 유지하니까  발등에 불떨어짐 잘못하다가 즈그들이 빠는 병신들 지게생김 이악물고 지랄하기로 했나보네 ㅋㅋ",
     "body_html": "역주행으로 반짝해야하는데 인기가 계속 유지하니까  발등에 불떨어짐 잘못하다가 즈그들이 빠는 병신들 지게생김 이악물고 지랄하기로 했나보네 ㅋㅋ",
-    "deleted": false
-  },
-  {
-    "id": "267554700",
-    "parent_id": "267537135",
-    "author": "ㅇㅇ",
-    "published": "11.09 17:33:04",
-    "depth": 1,
-    "body": "ㄹㅇㅋㅋㅋㅋㅋㅋ",
-    "body_html": "ㄹㅇㅋㅋㅋㅋㅋㅋ",
     "deleted": false
   },
   {
@@ -2660,16 +2740,6 @@
     "deleted": false
   },
   {
-    "id": "267554762",
-    "parent_id": "267538435",
-    "author": "ㅇㅇ",
-    "published": "11.09 17:34:08",
-    "depth": 1,
-    "body": "@ㅇㅇ(211.235)\n리센느는 콘서트를 연적이 없어요 아줌마",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.235)</a> 리센느는 콘서트를 연적이 없어요 아줌마",
-    "deleted": false
-  },
-  {
     "id": "267574023",
     "parent_id": "267538435",
     "author": "ㅇㅇ",
@@ -2930,73 +3000,143 @@
     "deleted": false
   },
   {
-    "id": "267539624",
+    "id": "267534670",
     "parent_id": "",
     "author": "ㅇㅇ",
-    "published": "11.09 13:28:45",
+    "published": "11.09 11:39:29",
     "depth": 0,
-    "body": "왜 초등학교 운동회나 전전했는지 알거같네",
-    "body_html": "왜 초등학교 운동회나 전전했는지 알거같네",
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"34\"><source src=\"../assets/comment-media/0e72197c4dd9a072a5a1d44b.mp4\" type=\"video/mp4\"></video>",
     "deleted": false
   },
   {
-    "id": "267539716",
+    "id": "267534884",
     "parent_id": "",
     "author": "ㅇㅇ",
-    "published": "11.09 13:30:50",
+    "published": "11.09 12:17:21",
     "depth": 0,
-    "body": "실력은 개좆도 없고 무대, 곡은 1도 화제도 안되는데 유행어 몇개 처날리면 빨아주는 아이돌이 인기라니 케이팝의 종말이다",
-    "body_html": "실력은 개좆도 없고 무대, 곡은 1도 화제도 안되는데 유행어 몇개 처날리면 빨아주는 아이돌이 인기라니 케이팝의 종말이다",
+    "body": "",
+    "body_html": "<img alt=\"10\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/8740a5f176e623dade7c36f7.png\" title=\"10\">",
     "deleted": false
   },
   {
-    "id": "267539818",
-    "parent_id": "267539716",
+    "id": "267534903",
+    "parent_id": "",
     "author": "ㅇㅇ",
-    "published": "11.09 13:32:31",
+    "published": "11.09 12:17:40",
+    "depth": 0,
+    "body": "ㅋㅋㅋㅋㅋㅋㅋ안무가? 저여자짤개웃기네 ㅋㅋㅋ 적절하게잘썻노",
+    "body_html": "ㅋㅋㅋㅋㅋㅋㅋ안무가? 저여자짤개웃기네 ㅋㅋㅋ 적절하게잘썻노",
+    "deleted": false
+  },
+  {
+    "id": "267534920",
+    "parent_id": "",
+    "author": "04T",
+    "published": "11.09 12:18:04",
+    "depth": 0,
+    "body": "리센느 아직 인기 많음?",
+    "body_html": "리센느 아직 인기 많음?",
+    "deleted": false
+  },
+  {
+    "id": "267536500",
+    "parent_id": "267534920",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:41:49",
     "depth": 1,
-    "body": "ㄱㅊ 일시적인 현상임 얼마 못감 그냥 한시적 유행 같은 거임",
-    "body_html": "ㄱㅊ 일시적인 현상임 얼마 못감 그냥 한시적 유행 같은 거임",
+    "body": "그럼 없겠냐 개표독 한녀야 ㅋㅋㅋㅋㅋㅋㅋ\n브랜드 평판 1등이 개 ㅈ으로보이냐 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "그럼 없겠냐 개표독 한녀야 ㅋㅋㅋㅋㅋㅋㅋ\n브랜드 평판 1등이 개 ㅈ으로보이냐 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
     "deleted": false
   },
   {
-    "id": "267540414",
-    "parent_id": "267539716",
-    "author": "ㅇㅇ",
-    "published": "11.09 13:43:05",
-    "depth": 1,
-    "body": "이건 오만해진거라고 봐야 된다.k팝에서 안무가 틀린다는건 k팝이 아니고  유랑극단이지",
-    "body_html": "이건 오만해진거라고 봐야 된다.k팝에서 안무가 틀린다는건 k팝이 아니고  유랑극단이지",
-    "deleted": false
-  },
-  {
-    "id": "267541522",
-    "parent_id": "267539716",
-    "author": "ㅇㅇ",
-    "published": "11.09 13:57:40",
-    "depth": 1,
-    "body": "ㄹㅇ 리센느가 KPOP를 종말 시키고 있긴함ㅋㅋㅋ",
-    "body_html": "ㄹㅇ 리센느가 KPOP를 종말 시키고 있긴함ㅋㅋㅋ",
-    "deleted": false
-  },
-  {
-    "id": "267539884",
+    "id": "267534951",
     "parent_id": "",
     "author": "ㅇㅇ",
-    "published": "11.09 13:33:56",
+    "published": "11.09 12:18:39",
     "depth": 0,
-    "body": "아줌마들이 현 1황임을 또 인증해주네ㅋㅋㅋㅋ",
-    "body_html": "아줌마들이 현 1황임을 또 인증해주네ㅋㅋㅋㅋ",
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"?!!\"><source src=\"../assets/comment-media/0c622966bbce6c38cc3fe368.mp4\" type=\"video/mp4\"></video>",
     "deleted": false
   },
   {
-    "id": "267539940",
+    "id": "267534953",
     "parent_id": "",
     "author": "ㅇㅇ",
-    "published": "11.09 13:35:13",
+    "published": "11.09 12:18:43",
     "depth": 0,
-    "body": "씹포티들이 환장하는 좆센좆이네?",
-    "body_html": "씹포티들이 환장하는 좆센좆이네?",
+    "body": "시발 비율이 안좋네",
+    "body_html": "시발 비율이 안좋네",
+    "deleted": false
+  },
+  {
+    "id": "267534969",
+    "parent_id": "267534953",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:19:02",
+    "depth": 1,
+    "body": "인기왜많은거노 컼",
+    "body_html": "인기왜많은거노 컼",
+    "deleted": false
+  },
+  {
+    "id": "267534974",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:19:05",
+    "depth": 0,
+    "body": "춤실력 뭐임??",
+    "body_html": "춤실력 뭐임??",
+    "deleted": false
+  },
+  {
+    "id": "267534983",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:19:20",
+    "depth": 0,
+    "body": "리센노 칼군무 반성해",
+    "body_html": "리센노 칼군무 반성해",
+    "deleted": false
+  },
+  {
+    "id": "267534996",
+    "parent_id": "",
+    "author": "린잘알",
+    "published": "11.09 12:19:34",
+    "depth": 0,
+    "body": "역시 노력으로 뜬 아이돌답게 무대 퀄리티가 상당하노\n얼마나 노력했으면 저런 완벽한 무대와 춤선이 나오겠냐\n대기업 소속사믿고 게을러진 아이돌들이 배워야할 귀감이시다.",
+    "body_html": "역시 노력으로 뜬 아이돌답게 무대 퀄리티가 상당하노\n얼마나 노력했으면 저런 완벽한 무대와 춤선이 나오겠냐\n대기업 소속사믿고 게을러진 아이돌들이 배워야할 귀감이시다.",
+    "deleted": false
+  },
+  {
+    "id": "267535046",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:20:45",
+    "depth": 0,
+    "body": "억까하는거 보니까 흥하긴 했나보네",
+    "body_html": "억까하는거 보니까 흥하긴 했나보네",
+    "deleted": false
+  },
+  {
+    "id": "267535112",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "11.09 12:21:38",
+    "depth": 0,
+    "body": "미친...옥황상제가 내린 선녀가 춤추는줄 알았다...왜이리 곱냐...사랑한다...리샌느....",
+    "body_html": "미친...옥황상제가 내린 선녀가 춤추는줄 알았다...왜이리 곱냐...사랑한다...리샌느....",
+    "deleted": false
+  },
+  {
+    "id": "267535163",
+    "parent_id": "267535112",
+    "author": "야룽이",
+    "published": "11.09 12:22:40",
+    "depth": 1,
+    "body": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "body_html": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
     "deleted": false
   },
   {
@@ -3090,16 +3230,6 @@
     "deleted": false
   },
   {
-    "id": "267554447",
-    "parent_id": "267535144",
-    "author": "ㅇㅇ",
-    "published": "11.09 17:27:36",
-    "depth": 1,
-    "body": "@ㅇㅇ(211.235)\n어디에도 안나오는건 니가 밖에를 안다녀서 그런거아니노... 뭔 매장만 가면 허구한날 리센느노래만 나오는데",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.235)</a> 어디에도 안나오는건 니가 밖에를 안다녀서 그런거아니노... 뭔 매장만 가면 허구한날 리센느노래만 나오는데",
-    "deleted": false
-  },
-  {
     "id": "267535167",
     "parent_id": "",
     "author": "ㅇㅇ",
@@ -3177,16 +3307,6 @@
     "depth": 1,
     "body": "@크래용\n그게 젤 큰듯",
     "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@크래용</a> 그게 젤 큰듯",
-    "deleted": false
-  },
-  {
-    "id": "267554486",
-    "parent_id": "267535209",
-    "author": "ㅇㅇ",
-    "published": "11.09 17:28:36",
-    "depth": 1,
-    "body": "@크래용\n미안한데 조국이 숟가락 얹기 전에도 자컨 조회수 1주일만에 500만씩 찍던 애들이였음\n그러니까 조국이 숟가락을 얹지 ㅋㅋㅋㅋ 뭔 조국이 듣보 아이돌한테 숟가락 얹겠노?",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@크래용</a> 미안한데 조국이 숟가락 얹기 전에도 자컨 조회수 1주일만에 500만씩 찍던 애들이였음\n그러니까 조국이 숟가락을 얹지 ㅋㅋㅋㅋ 뭔 조국이 듣보 아이돌한테 숟가락 얹겠노?",
     "deleted": false
   },
   {
@@ -3307,16 +3427,6 @@
     "depth": 1,
     "body": "걔들은 중국 간첩이잖아  - dc App",
     "body_html": "걔들은 중국 간첩이잖아  - dc App",
-    "deleted": false
-  },
-  {
-    "id": "267554509",
-    "parent_id": "267535553",
-    "author": "ㅇㅇ",
-    "published": "11.09 17:29:06",
-    "depth": 1,
-    "body": "그럼 춤꾼하지 뭐하러 아이돌하노",
-    "body_html": "그럼 춤꾼하지 뭐하러 아이돌하노",
     "deleted": false
   },
   {
@@ -3477,16 +3587,6 @@
     "depth": 1,
     "body": "@ㅇㅇ(175.214)\n트와이스가 쟤네처럼 음방 사녹도 똑바로 못해서 망친 적은 없어요",
     "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(175.214)</a> 트와이스가 쟤네처럼 음방 사녹도 똑바로 못해서 망친 적은 없어요",
-    "deleted": false
-  },
-  {
-    "id": "267554529",
-    "parent_id": "267535653",
-    "author": "ㅇㅇ",
-    "published": "11.09 17:29:33",
-    "depth": 1,
-    "body": "@ㅇㅇ(211.235)\n아이돌의 기본은 대중한테 사랑받는거임 춤이 아니라 ㅋㅋㅋㅋ",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.235)</a> 아이돌의 기본은 대중한테 사랑받는거임 춤이 아니라 ㅋㅋㅋㅋ",
     "deleted": false
   },
   {
@@ -3887,256 +3987,6 @@
     "depth": 1,
     "body": "@ㅇㅇ(211.197)\n셀럽병걸려서 패션쇼 찾아다니는 애들보다 보기좋다...",
     "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.197)</a> 셀럽병걸려서 패션쇼 찾아다니는 애들보다 보기좋다...",
-    "deleted": false
-  },
-  {
-    "id": "267537203",
-    "parent_id": "267536094",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:50:14",
-    "depth": 1,
-    "body": "@ㅇㅇ(1.247)\n그 앨범 몇십 몇백장씩사고 쟤네한테 호구처럼 지갑여는애들은 다 포티횽처럼 생각안해요",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(1.247)</a> 그 앨범 몇십 몇백장씩사고 쟤네한테 호구처럼 지갑여는애들은 다 포티횽처럼 생각안해요",
-    "deleted": false
-  },
-  {
-    "id": "267538223",
-    "parent_id": "267536094",
-    "author": "ㅇㅇ",
-    "published": "11.09 13:01:32",
-    "depth": 1,
-    "body": "@ㅇㅇ(1.247)\n저게 어린애들이면 귀엽기라도 하는데 부녀회줌 같은 성형녀들이 저러고 있으니 불쾌하고 기괴해보이는 거예요",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(1.247)</a> 저게 어린애들이면 귀엽기라도 하는데 부녀회줌 같은 성형녀들이 저러고 있으니 불쾌하고 기괴해보이는 거예요",
-    "deleted": false
-  },
-  {
-    "id": "267538545",
-    "parent_id": "267536094",
-    "author": "ㅇㅇ",
-    "published": "11.09 13:07:09",
-    "depth": 1,
-    "body": "기분이 좋아지게 해주는 akb보면 되겠넹",
-    "body_html": "기분이 좋아지게 해주는 akb보면 되겠넹",
-    "deleted": false
-  },
-  {
-    "id": "267538686",
-    "parent_id": "267536094",
-    "author": "ㅇㅇ",
-    "published": "11.09 13:09:48",
-    "depth": 1,
-    "body": "@ㅇㅇ(1.247)\n패션쇼가는것도 끕이되야가는거지 지들이 가고싶어서 가는줄아나",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(1.247)</a> 패션쇼가는것도 끕이되야가는거지 지들이 가고싶어서 가는줄아나",
-    "deleted": false
-  },
-  {
-    "id": "267539389",
-    "parent_id": "267536094",
-    "author": "ㅇㅇ",
-    "published": "11.09 13:23:02",
-    "depth": 1,
-    "body": "에스파 윈터봐라 ㅈㄴ멋있긴하드라",
-    "body_html": "에스파 윈터봐라 ㅈㄴ멋있긴하드라",
-    "deleted": false
-  },
-  {
-    "id": "267554613",
-    "parent_id": "267536094",
-    "author": "ㅇㅇ",
-    "published": "11.09 17:31:16",
-    "depth": 1,
-    "body": "@ㅇㅇ(211.197)\n그 팬들은 느그 돌판아줌마들이고\n리센느 팬들은 일반인들이 새로 유입된거라서 느그들 떨어져나가봤자 신경 1도 안씀\n애초에 그리고 예전 돌판팬들은 리센느 팬은커녕 지 애들 파이갈라먹는다고 싫어하지 않음?ㅋㅋㅋㅋㅋㅋ 떨어져나가긴 뭘떨어져나가",
-    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(211.197)</a> 그 팬들은 느그 돌판아줌마들이고\n리센느 팬들은 일반인들이 새로 유입된거라서 느그들 떨어져나가봤자 신경 1도 안씀\n애초에 그리고 예전 돌판팬들은 리센느 팬은커녕 지 애들 파이갈라먹는다고 싫어하지 않음?ㅋㅋㅋㅋㅋㅋ 떨어져나가긴 뭘떨어져나가",
-    "deleted": false
-  },
-  {
-    "id": "267536150",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:36:35",
-    "depth": 0,
-    "body": "저거 ai 영상 아닌거 인증 영상임.\n\n아무튼 그럼",
-    "body_html": "저거 ai 영상 아닌거 인증 영상임.\n\n아무튼 그럼",
-    "deleted": false
-  },
-  {
-    "id": "267536152",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:36:39",
-    "depth": 0,
-    "body": "웃음을 주는 퍼포먼스다 역시 1황 맞네",
-    "body_html": "웃음을 주는 퍼포먼스다 역시 1황 맞네",
-    "deleted": false
-  },
-  {
-    "id": "267536308",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:39:19",
-    "depth": 0,
-    "body": "원이는 아이돌 아니고 유튜버다",
-    "body_html": "원이는 아이돌 아니고 유튜버다",
-    "deleted": false
-  },
-  {
-    "id": "267536325",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:39:28",
-    "depth": 0,
-    "body": "정신병자들 득실대는 갤에서 까대는거보니 뜨긴 겁나 뜬게 사실인가보노",
-    "body_html": "정신병자들 득실대는 갤에서 까대는거보니 뜨긴 겁나 뜬게 사실인가보노",
-    "deleted": false
-  },
-  {
-    "id": "267537360",
-    "parent_id": "267536325",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:52:55",
-    "depth": 1,
-    "body": "못 하는건 사실이잖아...",
-    "body_html": "못 하는건 사실이잖아...",
-    "deleted": false
-  },
-  {
-    "id": "267534670",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 11:39:29",
-    "depth": 0,
-    "body": "",
-    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"34\"><source src=\"../assets/comment-media/0e72197c4dd9a072a5a1d44b.mp4\" type=\"video/mp4\"></video>",
-    "deleted": false
-  },
-  {
-    "id": "267534884",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:17:21",
-    "depth": 0,
-    "body": "",
-    "body_html": "<img alt=\"10\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/8740a5f176e623dade7c36f7.png\" title=\"10\">",
-    "deleted": false
-  },
-  {
-    "id": "267534903",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:17:40",
-    "depth": 0,
-    "body": "ㅋㅋㅋㅋㅋㅋㅋ안무가? 저여자짤개웃기네 ㅋㅋㅋ 적절하게잘썻노",
-    "body_html": "ㅋㅋㅋㅋㅋㅋㅋ안무가? 저여자짤개웃기네 ㅋㅋㅋ 적절하게잘썻노",
-    "deleted": false
-  },
-  {
-    "id": "267534920",
-    "parent_id": "",
-    "author": "04T",
-    "published": "11.09 12:18:04",
-    "depth": 0,
-    "body": "리센느 아직 인기 많음?",
-    "body_html": "리센느 아직 인기 많음?",
-    "deleted": false
-  },
-  {
-    "id": "267536500",
-    "parent_id": "267534920",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:41:49",
-    "depth": 1,
-    "body": "그럼 없겠냐 개표독 한녀야 ㅋㅋㅋㅋㅋㅋㅋ\n브랜드 평판 1등이 개 ㅈ으로보이냐 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-    "body_html": "그럼 없겠냐 개표독 한녀야 ㅋㅋㅋㅋㅋㅋㅋ\n브랜드 평판 1등이 개 ㅈ으로보이냐 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-    "deleted": false
-  },
-  {
-    "id": "267534951",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:18:39",
-    "depth": 0,
-    "body": "",
-    "body_html": "<video autoplay class=\"written_dccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"?!!\"><source src=\"../assets/comment-media/0c622966bbce6c38cc3fe368.mp4\" type=\"video/mp4\"></video>",
-    "deleted": false
-  },
-  {
-    "id": "267534953",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:18:43",
-    "depth": 0,
-    "body": "시발 비율이 안좋네",
-    "body_html": "시발 비율이 안좋네",
-    "deleted": false
-  },
-  {
-    "id": "267534969",
-    "parent_id": "267534953",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:19:02",
-    "depth": 1,
-    "body": "인기왜많은거노 컼",
-    "body_html": "인기왜많은거노 컼",
-    "deleted": false
-  },
-  {
-    "id": "267534974",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:19:05",
-    "depth": 0,
-    "body": "춤실력 뭐임??",
-    "body_html": "춤실력 뭐임??",
-    "deleted": false
-  },
-  {
-    "id": "267534983",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:19:20",
-    "depth": 0,
-    "body": "리센노 칼군무 반성해",
-    "body_html": "리센노 칼군무 반성해",
-    "deleted": false
-  },
-  {
-    "id": "267534996",
-    "parent_id": "",
-    "author": "린잘알",
-    "published": "11.09 12:19:34",
-    "depth": 0,
-    "body": "역시 노력으로 뜬 아이돌답게 무대 퀄리티가 상당하노\n얼마나 노력했으면 저런 완벽한 무대와 춤선이 나오겠냐\n대기업 소속사믿고 게을러진 아이돌들이 배워야할 귀감이시다.",
-    "body_html": "역시 노력으로 뜬 아이돌답게 무대 퀄리티가 상당하노\n얼마나 노력했으면 저런 완벽한 무대와 춤선이 나오겠냐\n대기업 소속사믿고 게을러진 아이돌들이 배워야할 귀감이시다.",
-    "deleted": false
-  },
-  {
-    "id": "267535046",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:20:45",
-    "depth": 0,
-    "body": "억까하는거 보니까 흥하긴 했나보네",
-    "body_html": "억까하는거 보니까 흥하긴 했나보네",
-    "deleted": false
-  },
-  {
-    "id": "267535112",
-    "parent_id": "",
-    "author": "ㅇㅇ",
-    "published": "11.09 12:21:38",
-    "depth": 0,
-    "body": "미친...옥황상제가 내린 선녀가 춤추는줄 알았다...왜이리 곱냐...사랑한다...리샌느....",
-    "body_html": "미친...옥황상제가 내린 선녀가 춤추는줄 알았다...왜이리 곱냐...사랑한다...리샌느....",
-    "deleted": false
-  },
-  {
-    "id": "267535163",
-    "parent_id": "267535112",
-    "author": "야룽이",
-    "published": "11.09 12:22:40",
-    "depth": 1,
-    "body": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-    "body_html": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
     "deleted": false
   }
 ]
