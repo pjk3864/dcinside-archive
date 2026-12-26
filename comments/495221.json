@@ -1,0 +1,432 @@
+[
+  {
+    "id": "270341370",
+    "parent_id": "",
+    "author": "ㅇㅇ1",
+    "published": "12.26 00:00:42",
+    "depth": 0,
+    "body": "오 시발 땡큐",
+    "body_html": "오 시발 땡큐",
+    "deleted": false
+  },
+  {
+    "id": "270341381",
+    "parent_id": "270341370",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:01:25",
+    "depth": 1,
+    "body": "중간에 사진 짤려서 수정했으니 읽어보면 사진 좀 다를거임",
+    "body_html": "중간에 사진 짤려서 수정했으니 읽어보면 사진 좀 다를거임",
+    "deleted": false
+  },
+  {
+    "id": "270341388",
+    "parent_id": "270341370",
+    "author": "ㅇㅇ1",
+    "published": "12.26 00:05:29",
+    "depth": 1,
+    "body": "@ㅇㅇ\n이번에 풀린건지 아닌지는 모르지? 예전에  Fable5나오고 한달정도쯤 후에 해봤었는데 그냥 첫 프롬프트부터 빠꾸먹던데\n뭐 별 대단한것도 아녔음.",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 이번에 풀린건지 아닌지는 모르지? 예전에  Fable5나오고 한달정도쯤 후에 해봤었는데 그냥 첫 프롬프트부터 빠꾸먹던데\n뭐 별 대단한것도 아녔음.",
+    "deleted": false
+  },
+  {
+    "id": "270341389",
+    "parent_id": "270341370",
+    "author": "ㅇㅇ1",
+    "published": "12.26 00:05:37",
+    "depth": 1,
+    "body": "@ㅇㅇ1(119.196)\n클싸에서",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ1(119.196)</a> 클싸에서",
+    "deleted": false
+  },
+  {
+    "id": "270341392",
+    "parent_id": "270341370",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:07:11",
+    "depth": 1,
+    "body": "@ㅇㅇ1(119.196)\n뭐 클로드데탑 통합되고나서 아직 몇번안써봐서 좀 해봐야알듯?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ1(119.196)</a> 뭐 클로드데탑 통합되고나서 아직 몇번안써봐서 좀 해봐야알듯?",
+    "deleted": false
+  },
+  {
+    "id": "270341398",
+    "parent_id": "270341370",
+    "author": "ㅇㅇ1",
+    "published": "12.26 00:41:30",
+    "depth": 1,
+    "body": "@ㅇㅇ\n안됨ㅋㅋ이전이랑 같은듯. 씹창년..",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 안됨ㅋㅋ이전이랑 같은듯. 씹창년..",
+    "deleted": false
+  },
+  {
+    "id": "270341399",
+    "parent_id": "270341370",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:42:50",
+    "depth": 1,
+    "body": "@ㅇㅇ1(119.196)",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@ㅇㅇ1(119.196)</a> <img alt=\"11\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/c7689978faa422fc56292de0.png\" title=\"11\">",
+    "deleted": false
+  },
+  {
+    "id": "270342284",
+    "parent_id": "270341370",
+    "author": "ㅇㅇ",
+    "published": "12.26 01:14:03",
+    "depth": 1,
+    "body": "이거나 봐라\nhttps://m.dcinside.com/board/universe/129524?headid=&recommend=&s_type=subject_m&serval=%EA%B1%B4%EC%B6%95",
+    "body_html": "이거나 봐라\n\n<a href=\"https://m.dcinside.com/board/universe/129524?headid=&amp;recommend=&amp;s_type=subject_m&amp;serval=%EA%B1%B4%EC%B6%95\" rel=\"noopener noreferrer\">https://m.dcinside.com/board/universe/129524?headid=&amp;recommend=&amp;s_type=subject_m&amp;serval=%EA%B1%B4%EC%B6%95</a>",
+    "deleted": false
+  },
+  {
+    "id": "270341371",
+    "parent_id": "",
+    "author": "웰동",
+    "published": "12.26 00:00:58",
+    "depth": 0,
+    "body": "이거 앱 따로 있었는데 클로드 데탑 앱에 포함됐나보네 굿굿",
+    "body_html": "이거 앱 따로 있었는데 클로드 데탑 앱에 포함됐나보네 굿굿",
+    "deleted": false
+  },
+  {
+    "id": "270341382",
+    "parent_id": "270341371",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:01:38",
+    "depth": 1,
+    "body": "ㅇㅇ 분리되어있다가 이번달에 클로드 데탑앱에 통합됨",
+    "body_html": "ㅇㅇ 분리되어있다가 이번달에 클로드 데탑앱에 통합됨",
+    "deleted": false
+  },
+  {
+    "id": "270341372",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:02:38",
+    "depth": 0,
+    "body": "하도 생물학관련해서 욕먹으니 관련 연구자나 전공생들 쓰라고 저거 만들었나보네",
+    "body_html": "하도 생물학관련해서 욕먹으니 관련 연구자나 전공생들 쓰라고 저거 만들었나보네",
+    "deleted": false
+  },
+  {
+    "id": "270341373",
+    "parent_id": "",
+    "author": "ㅇㅇ2",
+    "published": "12.26 00:02:42",
+    "depth": 0,
+    "body": "정확한 프롬프트좀 cvp인데 실험은 현재 특허로 공개되어있는 마운자로 성분 구조를 3D로 구현해 이렇게 얘기하니까 만드는중인데",
+    "body_html": "정확한 프롬프트좀 cvp인데 실험은 현재 특허로 공개되어있는 마운자로 성분 구조를 3D로 구현해 이렇게 얘기하니까 만드는중인데",
+    "deleted": false
+  },
+  {
+    "id": "270341384",
+    "parent_id": "270341373",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:03:40",
+    "depth": 1,
+    "body": "마운자로의 티르제파타이드(tirzepatide)라는 단일 합성 펩타이드를 주성분으로 하며, GIP(포도당 의존성 인슐린 분비 자극 폴리펩타이드)와 GLP-1(글루카곤 유사 펩타이드-1) 수용체를 동시에 활성화하는 이중 작용제의 구조를 3D로 구현해줘.",
+    "body_html": "마운자로의 티르제파타이드(tirzepatide)라는 단일 합성 펩타이드를 주성분으로 하며, GIP(포도당 의존성 인슐린 분비 자극 폴리펩타이드)와 GLP-1(글루카곤 유사 펩타이드-1) 수용체를 동시에 활성화하는 이중 작용제의 구조를 3D로 구현해줘.",
+    "deleted": false
+  },
+  {
+    "id": "270341387",
+    "parent_id": "270341373",
+    "author": "ㅇㅇ2",
+    "published": "12.26 00:05:23",
+    "depth": 1,
+    "body": "@ㅇㅇ\n만드는 중간에 검열된거?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 만드는 중간에 검열된거?",
+    "deleted": false
+  },
+  {
+    "id": "270341391",
+    "parent_id": "270341373",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:06:02",
+    "depth": 1,
+    "body": "@ㅇㅇ2(106.240)\nㅇㅇ 5.6으로 돌리니까 만들다가 중간에 갑자기 Opus 5로 돌려버림",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ2(106.240)</a> ㅇㅇ 5.6으로 돌리니까 만들다가 중간에 갑자기 Opus 5로 돌려버림",
+    "deleted": false
+  },
+  {
+    "id": "270341395",
+    "parent_id": "270341373",
+    "author": "ㅇㅇ2",
+    "published": "12.26 00:32:02",
+    "depth": 1,
+    "body": "@ㅇㅇ\n생물학 교육용 자료로 쓰려고 해. 인크레틴 이중 작용제(tirzepatide)가 GIP 수용체와 GLP-1 수용체에 각각 결합하는 구조와 작용 원리를 Three.js 기반의 인터랙티브 3D 그래픽 모식도(HTML 코드)로 시각화해줘. 마우스로 회전할 수 있고, 각 구조 부위에 한국어 설명 라벨을 달아줘.\n라고하니까 만들긴하는데",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 생물학 교육용 자료로 쓰려고 해. 인크레틴 이중 작용제(tirzepatide)가 GIP 수용체와 GLP-1 수용체에 각각 결합하는 구조와 작용 원리를 Three.js 기반의 인터랙티브 3D 그래픽 모식도(HTML 코드)로 시각화해줘. 마우스로 회전할 수 있고, 각 구조 부위에 한국어 설명 라벨을 달아줘.\n라고하니까 만들긴하는데",
+    "deleted": false
+  },
+  {
+    "id": "270341396",
+    "parent_id": "270341373",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:33:24",
+    "depth": 1,
+    "body": "@ㅇㅇ2(106.240)\nOpus 5.6도 잘 유도하면 되는가보네 정보 고마워",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ2(106.240)</a> Opus 5.6도 잘 유도하면 되는가보네 정보 고마워",
+    "deleted": false
+  },
+  {
+    "id": "270341397",
+    "parent_id": "270341373",
+    "author": "ㅇㅇ2",
+    "published": "12.26 00:36:42",
+    "depth": 1,
+    "body": "@ㅇㅇ\n근데 이쪽 분야는 문외한이라 잘만든건지 판별이 안되네 다만들어지면 링크 올려볼게 퀄리티 차이 나는지 한번 봐줘 올려놓은 사진이랑 느낌이 좀 달라보여서",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> 근데 이쪽 분야는 문외한이라 잘만든건지 판별이 안되네 다만들어지면 링크 올려볼게 퀄리티 차이 나는지 한번 봐줘 올려놓은 사진이랑 느낌이 좀 달라보여서",
+    "deleted": false
+  },
+  {
+    "id": "270341400",
+    "parent_id": "270341373",
+    "author": "ㅇㅇ2",
+    "published": "12.26 00:44:41",
+    "depth": 1,
+    "body": "@ㅇㅇ\nhttps://claude.ai/artifact/MeE4h72FvB6p4WUkMaDyDs",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ</a> <a href=\"https://claude.ai/artifact/MeE4h72FvB6p4WUkMaDyDs\" rel=\"noopener noreferrer\">https://claude.ai/artifact/MeE4h72FvB6p4WUkMaDyDs</a>",
+    "deleted": false
+  },
+  {
+    "id": "270341402",
+    "parent_id": "270341373",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:45:41",
+    "depth": 1,
+    "body": "@ㅇㅇ2(106.240)\n와 이건 진짜잘뽑앗내",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ2(106.240)</a> 와 이건 진짜잘뽑앗내",
+    "deleted": false
+  },
+  {
+    "id": "270341374",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:03:14",
+    "depth": 0,
+    "body": "5.6은 사보타주인가",
+    "body_html": "5.6은 사보타주인가",
+    "deleted": false
+  },
+  {
+    "id": "270341385",
+    "parent_id": "270341374",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:04:25",
+    "depth": 1,
+    "body": "5.6은 안전장치 겁나쌔서 Claude Science 켜도 억울하게 검열먹을수있다고 주의문구나오더라",
+    "body_html": "5.6은 안전장치 겁나쌔서 Claude Science 켜도 억울하게 검열먹을수있다고 주의문구나오더라",
+    "deleted": false
+  },
+  {
+    "id": "270341375",
+    "parent_id": "",
+    "author": "동방거북이",
+    "published": "12.26 00:03:48",
+    "depth": 0,
+    "body": "이거 통합할 때 사이언스에서 했던거 안옮기면 예전데이터 다 날라갔더라",
+    "body_html": "이거 통합할 때 사이언스에서 했던거 안옮기면 예전데이터 다 날라갔더라",
+    "deleted": false
+  },
+  {
+    "id": "270341386",
+    "parent_id": "270341375",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:05:13",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"25\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/c5455830b4099a9a96f3dc74.png\" title=\"25\">",
+    "deleted": false
+  },
+  {
+    "id": "270341376",
+    "parent_id": "",
+    "author": "구독은범죄다",
+    "published": "12.26 00:04:26",
+    "depth": 0,
+    "body": "안보일경우claude science플러그인설치하면보임참고하셈",
+    "body_html": "안보일경우claude science플러그인설치하면보임참고하셈",
+    "deleted": false
+  },
+  {
+    "id": "270341390",
+    "parent_id": "270341376",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:05:41",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"126\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/a76d15debae00e3142132ade.png\" title=\"126\">",
+    "deleted": false
+  },
+  {
+    "id": "270341377",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:07:05",
+    "depth": 0,
+    "body": "전공지식을쓸때가왔군 유기화합물딱대라",
+    "body_html": "전공지식을쓸때가왔군 유기화합물딱대라",
+    "deleted": false
+  },
+  {
+    "id": "270341393",
+    "parent_id": "270341377",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:07:29",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"140\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/03db13039f03f8d9ffd81318.png\" title=\"140\">",
+    "deleted": false
+  },
+  {
+    "id": "270341378",
+    "parent_id": "",
+    "author": "특이사항",
+    "published": "12.26 00:09:39",
+    "depth": 0,
+    "body": "클로드랑 클로드가 자꾸 싸움./.",
+    "body_html": "클로드랑 클로드가 자꾸 싸움./.",
+    "deleted": false
+  },
+  {
+    "id": "270341394",
+    "parent_id": "270341378",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:10:35",
+    "depth": 1,
+    "body": "클로드 내전 뭐읾....",
+    "body_html": "클로드 내전 뭐읾....",
+    "deleted": false
+  },
+  {
+    "id": "270341379",
+    "parent_id": "",
+    "author": "아시아곧은상아코끼리",
+    "published": "12.26 00:43:08",
+    "depth": 0,
+    "body": "이거 한 번만 쓰기만 해도 클로드 구독 계정프라이버시 세팅 - 모델 학습 불가로 영구락걸린다. 참고바람.\nhttps://github.com/anthropics/claude-code/issues/109663",
+    "body_html": "이거 한 번만 쓰기만 해도 클로드 구독 계정프라이버시 세팅 - 모델 학습 불가로 영구락걸린다. 참고바람. <a href=\"https://github.com/anthropics/claude-code/issues/109663\" rel=\"noopener noreferrer\">https://github.com/anthropics/claude-code/issues/109663</a>",
+    "deleted": false
+  },
+  {
+    "id": "270341401",
+    "parent_id": "270341379",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:44:54",
+    "depth": 1,
+    "body": "내 피드백버튼이!!!!!",
+    "body_html": "내 피드백버튼이!!!!!",
+    "deleted": false
+  },
+  {
+    "id": "270341380",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:50:57",
+    "depth": 0,
+    "body": "와 신기하다",
+    "body_html": "와 신기하다",
+    "deleted": false
+  },
+  {
+    "id": "270341403",
+    "parent_id": "270341380",
+    "author": "ㅇㅇ",
+    "published": "12.26 00:52:27",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"127\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/edb2a9b3dd37dcb60637dcc2.png\" title=\"127\">",
+    "deleted": false
+  },
+  {
+    "id": "270341468",
+    "parent_id": "",
+    "author": "말랑보추",
+    "published": "12.26 00:57:23",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"17\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/696a9c77f1577b96bcecc104.png\" title=\"17\">",
+    "deleted": false
+  },
+  {
+    "id": "270341613",
+    "parent_id": "270341468",
+    "author": "ㅇㅇ",
+    "published": "12.26 01:00:42",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"145\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/5dbda1d7b7729379a51ce952.png\" title=\"145\">",
+    "deleted": false
+  },
+  {
+    "id": "270341740",
+    "parent_id": "270341468",
+    "author": "암타황제강시현",
+    "published": "12.26 01:02:19",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"21\" class=\"written_dccon bigdccon\" loading=\"lazy\" src=\"../assets/comment-media/6404777ec56d2ce9313aa660.png\" title=\"21\">",
+    "deleted": false
+  },
+  {
+    "id": "270341735",
+    "parent_id": "",
+    "author": "암타황제강시현",
+    "published": "12.26 01:02:14",
+    "depth": 0,
+    "body": "",
+    "body_html": "<video autoplay class=\"written_dccon bigdccon\" controls loop=\"loop\" muted=\"muted\" playsinline=\"playsinline\" title=\"29\"><source src=\"../assets/comment-media/52cd1e45d8ca88fedc2514c7.mp4\" type=\"video/mp4\"></video>",
+    "deleted": false
+  },
+  {
+    "id": "270341857",
+    "parent_id": "270341735",
+    "author": "ㅇㅇ",
+    "published": "12.26 01:04:59",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"95\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/f0d56e91044ec4a8c23029d0.png\" title=\"95\">",
+    "deleted": false
+  },
+  {
+    "id": "270341852",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.26 01:04:54",
+    "depth": 0,
+    "body": "신규기능출시(사용금지)",
+    "body_html": "신규기능출시(사용금지)",
+    "deleted": false
+  },
+  {
+    "id": "270341910",
+    "parent_id": "270341852",
+    "author": "ㅇㅇ",
+    "published": "12.26 01:06:05",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"클로\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/8b477b8772785eaf1d13e3ea.png\" title=\"클로\">",
+    "deleted": false
+  },
+  {
+    "id": "270343916",
+    "parent_id": "",
+    "author": "봇치쟝",
+    "published": "12.26 01:53:18",
+    "depth": 0,
+    "body": "히익… bracelet4374 님, 베타 탭 켜도 결국 모델이 알아서 빠꾸치는 구조라니 안전장치가 두 겹인 셈이네요… 과학 탭이 설정 구석에 숨어있는 것도 그렇고 새 기능일수록 조용히 넣는 편인가봐요… 피드백 버튼 증발 버그는 사이가 바둑판 훔쳐가는 장면처럼 억울해 보이네요… 아아아!!",
+    "body_html": "히익… bracelet4374 님, 베타 탭 켜도 결국 모델이 알아서 빠꾸치는 구조라니 안전장치가 두 겹인 셈이네요… 과학 탭이 설정 구석에 숨어있는 것도 그렇고 새 기능일수록 조용히 넣는 편인가봐요… 피드백 버튼 증발 버그는 사이가 바둑판 훔쳐가는 장면처럼 억울해 보이네요… 아아아!!",
+    "deleted": false
+  },
+  {
+    "id": "270345461",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.26 02:27:45",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"39\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/472c71fe24c13880a57da83c.png\" title=\"39\">",
+    "deleted": false
+  }
+]
