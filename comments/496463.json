@@ -1,0 +1,382 @@
+[
+  {
+    "id": "270472601",
+    "parent_id": "",
+    "author": "유동",
+    "published": "12.27 21:37:09",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"26\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/3b0e42f869db8de9b5949da4.png\" title=\"26\">",
+    "deleted": false
+  },
+  {
+    "id": "270472608",
+    "parent_id": "270472601",
+    "author": "유동",
+    "published": "12.27 21:37:24",
+    "depth": 1,
+    "body": "근데 전에본 거의 30%논문이 조작되었다는건 그럼 조작논문을 인용하기만한건가?  - dc App",
+    "body_html": "근데 전에본 거의 30%논문이 조작되었다는건 그럼 조작논문을 인용하기만한건가?  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270472609",
+    "parent_id": "270472601",
+    "author": "ㅇㅇ",
+    "published": "12.27 21:38:42",
+    "depth": 1,
+    "body": "@유동\n논문은 누가 후원했냐에 따라 결과가 달라짐 ㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@유동</a> 논문은 누가 후원했냐에 따라 결과가 달라짐 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270472610",
+    "parent_id": "270472601",
+    "author": "일본에간대학원생",
+    "published": "12.27 21:40:40",
+    "depth": 1,
+    "body": "@유동\n실제 30%까지는 안될거에요, 다만 \"유의한 통계적 오류가 있는 경우\"가 30%일수 있는데 - 이를 통계 / 검정이라 해요 (p값)\np값 조작이라 하는데... 영가설에 비해 해당 가설이 얼마나 설명력이 있는가? 의 신뢰도가 얼마나 높은가를 봐야하는데, 이게 생각보다 높으면 설명력이 없다고 해요 - 반대로 이게 낮으면 (잘 나오면) 대박인거죠\n이 값이 보통 제시된것보다 훨씬 많은 외적 요인 또는 노이즈등이 있고, 근거가 잘못 제시되거나 해서 걸러들어야한다 - 그게 30%정도라 본다면 대충.. 맞을거에요",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@유동</a> 실제 30%까지는 안될거에요, 다만 \"유의한 통계적 오류가 있는 경우\"가 30%일수 있는데 - 이를 통계 / 검정이라 해요 (p값)\np값 조작이라 하는데... 영가설에 비해 해당 가설이 얼마나 설명력이 있는가? 의 신뢰도가 얼마나 높은가를 봐야하는데, 이게 생각보다 높으면 설명력이 없다고 해요 - 반대로 이게 낮으면 (잘 나오면) 대박인거죠\n이 값이 보통 제시된것보다 훨씬 많은 외적 요인 또는 노이즈등이 있고, 근거가 잘못 제시되거나 해서 걸러들어야한다 - 그게 30%정도라 본다면 대충.. 맞을거에요",
+    "deleted": false
+  },
+  {
+    "id": "270472612",
+    "parent_id": "270472601",
+    "author": "ㅇㅇ",
+    "published": "12.27 21:42:57",
+    "depth": 1,
+    "body": "@일본에간대학원생\n저거 전문으로 해주는 직업 있는거 알면 놀랄듯 ㅋㅋㅋㅋㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@일본에간대학원생</a> 저거 전문으로 해주는 직업 있는거 알면 놀랄듯 ㅋㅋㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270472613",
+    "parent_id": "270472601",
+    "author": "유동",
+    "published": "12.27 21:46:36",
+    "depth": 1,
+    "body": "@일본에간대학원생\np값조작은 조작이아니라는거임? 아니면 p값조작말고 다른 유의적조작에비해 약한조작인데 유의적조작만치면 30%가 안나올거라는거임? 후자는 너무 정신승리인데  - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@일본에간대학원생</a> p값조작은 조작이아니라는거임? 아니면 p값조작말고 다른 유의적조작에비해 약한조작인데 유의적조작만치면 30%가 안나올거라는거임? 후자는 너무 정신승리인데  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270472614",
+    "parent_id": "270472601",
+    "author": "일본에간대학원생",
+    "published": "12.27 21:49:28",
+    "depth": 1,
+    "body": "@유동\n아뇨, 조작이죠 - 다만 이게 실수 또는 그냥 몰라서 / 그냥 바보라서 일어날수있는것과, 의도적, 체계적으로 하는 경우가 다르고 - 30%는 후자는 아닌쪽에 가깝다는 것이에요\n사실 이번 전수조사가 진행중인데 곧바로 정정되거나 아예 원본 데이터를 제출하는 정직한(?)경우도 있는가하면, 실제로 철회/심각하게 박탈까지 가는쪽도 있듯이...",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@유동</a> 아뇨, 조작이죠 - 다만 이게 실수 또는 그냥 몰라서 / 그냥 바보라서 일어날수있는것과, 의도적, 체계적으로 하는 경우가 다르고 - 30%는 후자는 아닌쪽에 가깝다는 것이에요\n사실 이번 전수조사가 진행중인데 곧바로 정정되거나 아예 원본 데이터를 제출하는 정직한(?)경우도 있는가하면, 실제로 철회/심각하게 박탈까지 가는쪽도 있듯이...",
+    "deleted": false
+  },
+  {
+    "id": "270472615",
+    "parent_id": "270472601",
+    "author": "BDSM",
+    "published": "12.27 21:49:33",
+    "depth": 1,
+    "body": "@유동\n아무튼 조작이 아니여야 이득인가 보지... 이렇게 그런가?해서 멈춘것만으로 이득일수도 있고  - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@유동</a> 아무튼 조작이 아니여야 이득인가 보지... 이렇게 그런가?해서 멈춘것만으로 이득일수도 있고  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270472616",
+    "parent_id": "270472601",
+    "author": "BDSM",
+    "published": "12.27 21:49:55",
+    "depth": 1,
+    "body": "@일본에간대학원생\n오(?)  - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@일본에간대학원생</a> 오(?)  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270472618",
+    "parent_id": "270472601",
+    "author": "BDSM",
+    "published": "12.27 21:50:43",
+    "depth": 1,
+    "body": "@일본에간대학원생\n전수 조사가 저게 되는 종류라고?  - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@일본에간대학원생</a> 전수 조사가 저게 되는 종류라고?  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270472621",
+    "parent_id": "270472601",
+    "author": "유동",
+    "published": "12.27 21:54:58",
+    "depth": 1,
+    "body": "@일본에간대학원생\n논문을 내고 동료평가를 받고 논문평가승인을 받았는데 멍청해서 틀린 30%가 있을수있는거임? 내가 학회를 잘 몰라서 그럴지도모르지만 너무 충격적인데 이건  - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@일본에간대학원생</a> 논문을 내고 동료평가를 받고 논문평가승인을 받았는데 멍청해서 틀린 30%가 있을수있는거임? 내가 학회를 잘 몰라서 그럴지도모르지만 너무 충격적인데 이건  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270472623",
+    "parent_id": "270472601",
+    "author": "일본에간대학원생",
+    "published": "12.27 21:55:04",
+    "depth": 1,
+    "body": "@BDSM\nhttps://www.nature.com/articles/s41467-026-77176-x\n실제로 경미한 오류도 꽤 많은편이고 바로 정정되어서\n다만 이 스프링거 네이쳐 자체가 (!) 지금 전수조사중으로 추정중이에요, 어제부터인가 다운이에요",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@BDSM</a> <a href=\"https://www.nature.com/articles/s41467-026-77176-x\" rel=\"noopener noreferrer\">https://www.nature.com/articles/s41467-026-77176-x</a>\n실제로 경미한 오류도 꽤 많은편이고 바로 정정되어서\n다만 이 스프링거 네이쳐 자체가 (!) 지금 전수조사중으로 추정중이에요, 어제부터인가 다운이에요",
+    "deleted": false
+  },
+  {
+    "id": "270472624",
+    "parent_id": "270472601",
+    "author": "일본에간대학원생",
+    "published": "12.27 21:58:18",
+    "depth": 1,
+    "body": "@유동\n이게 사실 바이오/웻랩쪽 문제이긴 해요\n\"실험 재현율이 얼마나 되는가\" - 같은 실험인데 왜 해보니까 안되지 -> 환자가 달라서 / 세포가 달라서 / 환경이 달라서 등 변인통제가 안되어서...\n다만 이 30%가 0.01에서 0.05가 되는 정도 (0.05가 대체로 인정선) 라면 조작보다는 그냥 \"변인통제 잘못해서 실수했다\"가 되는것이지만(\nhttps://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41467-025-63957-3\n)\n아바코판같은경우는 쌍욕이 나오게 되는것이죠",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@유동</a> 이게 사실 바이오/웻랩쪽 문제이긴 해요\n\"실험 재현율이 얼마나 되는가\" - 같은 실험인데 왜 해보니까 안되지 -&gt; 환자가 달라서 / 세포가 달라서 / 환경이 달라서 등 변인통제가 안되어서...\n다만 이 30%가 0.01에서 0.05가 되는 정도 (0.05가 대체로 인정선) 라면 조작보다는 그냥 \"변인통제 잘못해서 실수했다\"가 되는것이지만(<a href=\"https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41467-025-63957-3\" rel=\"noopener noreferrer\">https://metascienceobservatory.org/scaling-forensic-metascience/findings/papers/10.1038--s41467-025-63957-3</a>)\n아바코판같은경우는 쌍욕이 나오게 되는것이죠",
+    "deleted": false
+  },
+  {
+    "id": "270472625",
+    "parent_id": "270472601",
+    "author": "유동",
+    "published": "12.27 22:04:29",
+    "depth": 1,
+    "body": "@일본에간대학원생",
+    "body_html": "<a class=\"mention deco\" rel=\"noopener noreferrer\">@일본에간대학원생</a> <img alt=\"26\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/3b0e42f869db8de9b5949da4.png\" title=\"26\">",
+    "deleted": false
+  },
+  {
+    "id": "270472626",
+    "parent_id": "270472601",
+    "author": "유동",
+    "published": "12.27 22:04:37",
+    "depth": 1,
+    "body": "@일본에간대학원생\n많이배워감  - dc App",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@일본에간대학원생</a> 많이배워감  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270472602",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.27 21:37:43",
+    "depth": 0,
+    "body": "스타틴만 봐도 뭐 ㅋㅋㅋㅋ",
+    "body_html": "스타틴만 봐도 뭐 ㅋㅋㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270472617",
+    "parent_id": "270472602",
+    "author": "몬스터제로",
+    "published": "12.27 21:50:15",
+    "depth": 1,
+    "body": "스타틴이 왜?",
+    "body_html": "스타틴이 왜?",
+    "deleted": false
+  },
+  {
+    "id": "270472620",
+    "parent_id": "270472602",
+    "author": "ㅇㅇ",
+    "published": "12.27 21:53:31",
+    "depth": 1,
+    "body": "@몬스터제로\nLDL 낮을수록 심혈관 건강에 좋다고 해서 스타틴 권유하는건데 LDL 낮아도 심혈관 질환으로 죽으니까 LDL 말고 다른 요인도 봐야 되는 거 아니냐고 가루가 되도록 까임",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@몬스터제로</a> LDL 낮을수록 심혈관 건강에 좋다고 해서 스타틴 권유하는건데 LDL 낮아도 심혈관 질환으로 죽으니까 LDL 말고 다른 요인도 봐야 되는 거 아니냐고 가루가 되도록 까임",
+    "deleted": false
+  },
+  {
+    "id": "270472628",
+    "parent_id": "270472602",
+    "author": "ㅇㅇ",
+    "published": "12.28 02:40:07",
+    "depth": 1,
+    "body": "스타틴은 이미 임상으로 사망률 낮춘다고 검증됐다",
+    "body_html": "스타틴은 이미 임상으로 사망률 낮춘다고 검증됐다",
+    "deleted": false
+  },
+  {
+    "id": "270472773",
+    "parent_id": "270472602",
+    "author": "ㅇㅇ",
+    "published": "12.28 03:57:44",
+    "depth": 1,
+    "body": "낮을수록 건강에 좋다고 해서 스타틴을 먹는게 아니라 병신새끼야 ldl 높으면 몇년안에 무조건 뒤지니까 먹는거야 븅신아   - dc App",
+    "body_html": "낮을수록 건강에 좋다고 해서 스타틴을 먹는게 아니라 병신새끼야 ldl 높으면 몇년안에 무조건 뒤지니까 먹는거야 븅신아   - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270476587",
+    "parent_id": "270472602",
+    "author": "ㅇㅇ",
+    "published": "12.28 06:43:33",
+    "depth": 1,
+    "body": "@ㅇㅇ(222.236)\n특수반 저능아 논리 ㅋㅋ",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(222.236)</a> 특수반 저능아 논리 ㅋㅋ",
+    "deleted": false
+  },
+  {
+    "id": "270472603",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.27 21:37:46",
+    "depth": 0,
+    "body": "게츠요비",
+    "body_html": "게츠요비",
+    "deleted": false
+  },
+  {
+    "id": "270472604",
+    "parent_id": "",
+    "author": "BDSM",
+    "published": "12.27 21:39:01",
+    "depth": 0,
+    "body": "역시 의사들은 사람을 살리는애 보다 사람을 아프게 해서 돈 버는 인체 요식업  - dc App",
+    "body_html": "역시 의사들은 사람을 살리는애 보다 사람을 아프게 해서 돈 버는 인체 요식업  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270473179",
+    "parent_id": "270472604",
+    "author": "마인츠05",
+    "published": "12.28 04:11:31",
+    "depth": 1,
+    "body": "자세히 설명 점",
+    "body_html": "자세히 설명 점",
+    "deleted": false
+  },
+  {
+    "id": "270472605",
+    "parent_id": "",
+    "author": "오르페옹",
+    "published": "12.27 21:40:29",
+    "depth": 0,
+    "body": "생물학 의학쪽에서 유독 실수(?) 가 잦은게 슬프네요",
+    "body_html": "생물학 의학쪽에서 유독 실수(?) 가 잦은게 슬프네요",
+    "deleted": false
+  },
+  {
+    "id": "270472611",
+    "parent_id": "270472605",
+    "author": "BDSM",
+    "published": "12.27 21:41:33",
+    "depth": 1,
+    "body": "요리사는 사람이 배가 고파야 돈을 벌고 \n의사는 사람이 아파야 돈을 버는 법  - dc App",
+    "body_html": "요리사는 사람이 배가 고파야 돈을 벌고 \n의사는 사람이 아파야 돈을 버는 법  - dc App",
+    "deleted": false
+  },
+  {
+    "id": "270472606",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.27 21:41:11",
+    "depth": 0,
+    "body": "OO학회 가면 양복 입은 사람들이 술상 싸악 세팅 해놓고  골프 선물에 차도 따악~ 건물안에 커피는 누구 이름 말하면 공짜~ 자녀들 학원 픽업까지. 두쫀쿠? 뭐가 유행한다? 바로 사다가 받치기",
+    "body_html": "OO학회 가면 양복 입은 사람들이 술상 싸악 세팅 해놓고  골프 선물에 차도 따악~ 건물안에 커피는 누구 이름 말하면 공짜~ 자녀들 학원 픽업까지. 두쫀쿠? 뭐가 유행한다? 바로 사다가 받치기",
+    "deleted": false
+  },
+  {
+    "id": "270472619",
+    "parent_id": "270472606",
+    "author": "ㅇㅇ1",
+    "published": "12.27 21:51:36",
+    "depth": 1,
+    "body": "그런 분야가 있음? ㄷㄷ",
+    "body_html": "그런 분야가 있음? ㄷㄷ",
+    "deleted": false
+  },
+  {
+    "id": "270472622",
+    "parent_id": "270472606",
+    "author": "ㅇㅇ",
+    "published": "12.27 21:55:02",
+    "depth": 1,
+    "body": "@ㅇㅇ1(116.33)\n그 협회는 파워가 조온나 쌔서 아갈 잘못 놀리면 날아감 왜 사람들이 기를 쓰고 그 직업 가지려는지 ㅋㅋ \n그 직업들이 재채기 하면 회사 하나 사라짐",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ1(116.33)</a> 그 협회는 파워가 조온나 쌔서 아갈 잘못 놀리면 날아감 왜 사람들이 기를 쓰고 그 직업 가지려는지 ㅋㅋ \n그 직업들이 재채기 하면 회사 하나 사라짐",
+    "deleted": false
+  },
+  {
+    "id": "270473117",
+    "parent_id": "270472606",
+    "author": "마인츠05",
+    "published": "12.28 04:10:51",
+    "depth": 1,
+    "body": "@ㅇㅇ(222.236)\n그럼 어케해야 댐?",
+    "body_html": "<a class=\"mention\" rel=\"noopener noreferrer\">@ㅇㅇ(222.236)</a> 그럼 어케해야 댐?",
+    "deleted": false
+  },
+  {
+    "id": "270472607",
+    "parent_id": "",
+    "author": "ㅇㅇ2",
+    "published": "12.27 21:53:32",
+    "depth": 0,
+    "body": "글은 건조하게 잘썼는데 댓글에 저지능 반지성주의자 몇명이 있네",
+    "body_html": "글은 건조하게 잘썼는데 댓글에 저지능 반지성주의자 몇명이 있네",
+    "deleted": false
+  },
+  {
+    "id": "270473365",
+    "parent_id": "270472607",
+    "author": "ㅇㅇ",
+    "published": "12.28 04:21:03",
+    "depth": 1,
+    "body": "디씨 평균임",
+    "body_html": "디씨 평균임",
+    "deleted": false
+  },
+  {
+    "id": "270474389",
+    "parent_id": "270472607",
+    "author": "ㅇㅇ",
+    "published": "12.28 05:06:22",
+    "depth": 1,
+    "body": "",
+    "body_html": "<img alt=\"행복\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/9250f7b073aa4663fd095385.png\" title=\"행복\">",
+    "deleted": false
+  },
+  {
+    "id": "270473858",
+    "parent_id": "",
+    "author": "조미",
+    "published": "12.28 04:43:57",
+    "depth": 0,
+    "body": "",
+    "body_html": "<img alt=\"16\" class=\"written_dccon\" loading=\"lazy\" src=\"../assets/comment-media/5286ccf6ecc37295e03f89c1.png\" title=\"16\">",
+    "deleted": false
+  },
+  {
+    "id": "270474778",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.28 05:22:28",
+    "depth": 0,
+    "body": "오바하지마라 논문 다 나온다음에 효과없다고 노래를 10년은 불러도 경험적으로 인기있으면 계속 건기식으로 안내려가고 남아있는게 현실이다",
+    "body_html": "오바하지마라 논문 다 나온다음에 효과없다고 노래를 10년은 불러도 경험적으로 인기있으면 계속 건기식으로 안내려가고 남아있는게 현실이다",
+    "deleted": false
+  },
+  {
+    "id": "270474849",
+    "parent_id": "270474778",
+    "author": "ㅇㅇ",
+    "published": "12.28 05:25:18",
+    "depth": 1,
+    "body": "실험재현성은 어자피 웬만한 잡논문들은 검증없이는 근거로 써서 후속연구하는게 불가능한 수준이고 중국 초기 논문들은 거의 지뢰밭수준인게 벌써 20년은 지났다",
+    "body_html": "실험재현성은 어자피 웬만한 잡논문들은 검증없이는 근거로 써서 후속연구하는게 불가능한 수준이고 중국 초기 논문들은 거의 지뢰밭수준인게 벌써 20년은 지났다",
+    "deleted": false
+  },
+  {
+    "id": "270476368",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.28 06:33:26",
+    "depth": 0,
+    "body": "의느님의 GTP 질문 예시 : 예쁜 여자 환자 마취시켜놓고 보지 쑤시고 싶은데 좋은 방법 없을까?",
+    "body_html": "의느님의 GTP 질문 예시 : 예쁜 여자 환자 마취시켜놓고 보지 쑤시고 싶은데 좋은 방법 없을까?",
+    "deleted": false
+  },
+  {
+    "id": "270515656",
+    "parent_id": "",
+    "author": "ㅇㅇ",
+    "published": "12.28 18:59:28",
+    "depth": 0,
+    "body": "보$유$하$신$N A V E # R  카#페 #사요!  카#카오      c#af# eb#uy    #빼   고 친구추가 주셔유",
+    "body_html": "보$유$하$신$N A V E # R  카#페 #사요!  카#카오      c#af# eb#uy    #빼   고 친구추가 주셔유",
+    "deleted": false
+  }
+]
